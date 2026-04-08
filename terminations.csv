@@ -1,0 +1,125 @@
+EmployeeID,TerminationDate,TerminationType,TerminationReason
+1006,2025-08-02,Voluntary,Higher Education
+1012,2021-12-10,Voluntary,Relocation
+1013,2024-10-25,Voluntary,Relocation
+1023,2025-08-10,Voluntary,Career Change
+1025,2020-11-28,Voluntary,Manager Conflict
+1033,2025-02-02,Voluntary,Personal Reasons
+1040,2023-01-27,Voluntary,Career Change
+1041,2026-03-06,Voluntary,Manager Conflict
+1050,2024-07-26,Involuntary,Compensation
+1051,2023-11-26,Voluntary,Career Change
+1055,2025-10-24,Voluntary,Higher Education
+1060,2020-08-15,Involuntary,Health Reasons
+1078,2024-04-11,Voluntary,Personal Reasons
+1080,2021-12-30,Voluntary,Restructuring
+1089,2022-02-12,Voluntary,Performance
+1101,2023-02-01,Voluntary,Restructuring
+1103,2023-03-13,Voluntary,Retirement
+1104,2021-05-08,Voluntary,Restructuring
+1105,2025-11-29,Involuntary,Personal Reasons
+1113,2025-11-15,Voluntary,Relocation
+1119,2025-07-05,Voluntary,Manager Conflict
+1122,2024-12-29,Involuntary,Manager Conflict
+1124,2023-01-04,Voluntary,Restructuring
+1125,2021-02-11,Involuntary,Higher Education
+1131,2022-02-02,Voluntary,Restructuring
+1134,2021-01-15,Voluntary,Higher Education
+1147,2024-08-26,Voluntary,Retirement
+1149,2025-07-21,Voluntary,Health Reasons
+1153,2022-11-15,Voluntary,Restructuring
+1156,2022-03-18,Involuntary,Manager Conflict
+1157,2023-05-15,Voluntary,Retirement
+1160,2026-03-05,Involuntary,Performance
+1167,2025-11-18,Voluntary,Compensation
+1186,2024-05-13,Voluntary,Career Change
+1191,2025-10-03,Voluntary,Restructuring
+1194,2024-08-18,Voluntary,Compensation
+1198,2026-02-19,Voluntary,Personal Reasons
+1207,2020-11-30,Involuntary,Career Change
+1221,2022-10-23,Involuntary,Manager Conflict
+1228,2023-11-05,Involuntary,Restructuring
+1234,2024-11-03,Voluntary,Personal Reasons
+1237,2023-07-05,Voluntary,Manager Conflict
+1241,2025-01-16,Voluntary,Personal Reasons
+1253,2024-08-01,Involuntary,Retirement
+1256,2026-01-20,Voluntary,Compensation
+1267,2024-10-07,Involuntary,Relocation
+1281,2025-03-06,Voluntary,Career Change
+1296,2024-11-28,Voluntary,Retirement
+1307,2025-05-08,Voluntary,Restructuring
+1324,2025-05-16,Involuntary,Compensation
+1325,2024-11-13,Voluntary,Compensation
+1326,2024-01-17,Voluntary,Restructuring
+1329,2025-02-10,Voluntary,Retirement
+1332,2020-02-26,Voluntary,Career Change
+1340,2022-05-30,Involuntary,Performance
+1341,2025-05-24,Voluntary,Performance
+1343,2023-05-27,Involuntary,Health Reasons
+1350,2022-02-20,Voluntary,Manager Conflict
+1352,2021-08-29,Voluntary,Career Change
+1357,2021-04-22,Voluntary,Retirement
+1361,2024-12-28,Involuntary,Manager Conflict
+1362,2024-01-15,Involuntary,Compensation
+1365,2022-09-20,Voluntary,Compensation
+1367,2024-05-23,Voluntary,Career Change
+1386,2024-02-11,Voluntary,Restructuring
+1390,2026-02-04,Voluntary,Manager Conflict
+1394,2023-04-06,Voluntary,Restructuring
+1398,2026-01-30,Voluntary,Compensation
+1405,2026-02-24,Voluntary,Career Change
+1409,2025-12-03,Voluntary,Compensation
+1412,2023-07-17,Voluntary,Personal Reasons
+1417,2024-09-04,Involuntary,Relocation
+1427,2025-07-06,Voluntary,Higher Education
+1442,2023-04-16,Voluntary,Career Change
+1451,2023-02-11,Voluntary,Performance
+1461,2025-04-06,Voluntary,Performance
+1470,2025-10-04,Voluntary,Higher Education
+1478,2024-10-01,Involuntary,Manager Conflict
+1484,2021-06-21,Involuntary,Restructuring
+1492,2024-09-03,Involuntary,Higher Education
+1499,2025-04-17,Voluntary,Retirement
+1502,2025-10-07,Voluntary,Relocation
+1506,2025-05-31,Voluntary,Performance
+1510,2021-10-02,Voluntary,Relocation
+1511,2025-12-10,Involuntary,Manager Conflict
+1513,2023-05-28,Voluntary,Health Reasons
+1524,2020-07-11,Involuntary,Higher Education
+1528,2023-04-12,Voluntary,Retirement
+1532,2022-06-29,Involuntary,Health Reasons
+1557,2023-06-01,Involuntary,Higher Education
+1572,2025-07-29,Voluntary,Performance
+1584,2024-10-31,Voluntary,Manager Conflict
+1586,2022-11-22,Involuntary,Higher Education
+1590,2025-04-01,Involuntary,Health Reasons
+1599,2022-12-31,Involuntary,Health Reasons
+1600,2021-03-02,Voluntary,Manager Conflict
+1606,2025-08-13,Voluntary,Relocation
+1620,2026-01-10,Involuntary,Compensation
+1621,2026-02-10,Involuntary,Relocation
+1630,2020-06-20,Voluntary,Retirement
+1632,2025-07-21,Voluntary,Performance
+1637,2025-12-20,Voluntary,Personal Reasons
+1658,2025-12-21,Voluntary,Health Reasons
+1660,2025-10-17,Involuntary,Relocation
+1661,2022-03-16,Voluntary,Higher Education
+1669,2021-12-31,Voluntary,Performance
+1677,2024-12-03,Involuntary,Career Change
+1681,2023-03-28,Involuntary,Manager Conflict
+1682,2025-09-24,Voluntary,Retirement
+1683,2023-08-25,Voluntary,Restructuring
+1688,2024-07-29,Voluntary,Performance
+1690,2021-09-12,Involuntary,Health Reasons
+1701,2023-07-12,Involuntary,Retirement
+1705,2024-10-22,Voluntary,Restructuring
+1706,2025-01-11,Involuntary,Health Reasons
+1713,2024-01-21,Involuntary,Manager Conflict
+1718,2023-05-28,Involuntary,Health Reasons
+1720,2020-10-12,Voluntary,Higher Education
+1728,2024-07-03,Involuntary,Retirement
+1735,2024-11-12,Voluntary,Career Change
+1741,2021-09-10,Involuntary,Career Change
+1748,2026-02-03,Involuntary,Restructuring
+1749,2025-12-20,Involuntary,Health Reasons
+1750,2023-05-31,Involuntary,Higher Education

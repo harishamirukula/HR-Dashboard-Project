@@ -1,0 +1,751 @@
+EmployeeID,FirstName,LastName,Gender,BirthDate,HireDate,DepartmentID,LocationID,JobTitle,JobLevel,Status,CurrentSalary,ManagerID
+1001,Olivia,White,F,1982-05-04,2018-09-30,D04,L03,Software Engineer,L3,Active,92000,1571
+1002,Layla,Wilson,F,1971-06-05,2016-05-02,D02,L04,Data Analyst,L1,Active,51000,1268
+1003,Lucas,Anderson,M,1996-06-07,2019-02-13,D01,L03,HR Analyst,L3,Active,79500,1110
+1004,Abigail,Brown,F,1974-02-28,2020-04-05,D02,L06,Analytics Manager,L4,Active,120500,1420
+1005,Grace,Moore,F,1975-08-08,2020-03-30,D02,L05,Analytics Manager,L4,Active,122500,1222
+1006,Carter,Miller,M,2001-08-09,2016-10-11,D01,L04,HR Analyst,L3,Terminated,82000,1009
+1007,Luna,Rodriguez,F,1990-05-04,2023-02-16,D06,L03,SEO Specialist,L2,Active,66500,1092
+1008,Zoey,Lee,F,1977-09-04,2021-12-27,D04,L03,Data Engineer,L2,Active,78000,1304
+1009,Abigail,Clark,F,2004-06-19,2024-09-13,D01,L04,HR Manager,L4,Active,107500,1206
+1010,Oliver,Miller,M,1995-06-11,2025-10-29,D06,L04,Content Strategist,L3,Active,95500,1112
+1011,James,Rodriguez,M,1976-04-06,2018-10-07,D09,L05,Sourcing Specialist,L3,Active,93500,1379
+1012,Daniel,Davis,M,1976-03-16,2021-09-18,D08,L02,Contract Specialist,L3,Terminated,79500,1265
+1013,Nora,Martin,F,1972-11-06,2020-04-25,D07,L08,Account Executive,L2,Terminated,58000,1068
+1014,Scarlett,Harris,F,1981-12-20,2024-08-14,D06,L02,SEO Specialist,L2,Active,58000,1161
+1015,Joseph,Harris,M,1978-01-06,2021-09-10,D02,L05,Analytics Manager,L4,Active,101000,1005
+1016,Ella,Harris,F,1977-03-31,2022-01-18,D09,L01,Sourcing Specialist,L3,Active,78500,1062
+1017,Alexander,Davis,M,1972-08-07,2018-09-13,D10,L02,Customer Success Associate,L1,Active,47000,1493
+1018,Isabella,Perez,F,1991-04-28,2022-03-01,D03,L05,Senior Finance Analyst,L2,Active,64500,1269
+1019,Evelyn,Gonzalez,F,2000-02-17,2023-04-15,D06,L08,Marketing Manager,L4,Active,102500,1092
+1020,Ava,Hernandez,F,1970-12-11,2022-08-06,D09,L04,Buyer,L2,Active,78000,1038
+1021,Amelia,Williams,F,1971-05-30,2025-08-22,D06,L02,SEO Specialist,L2,Active,73500,1734
+1022,Scarlett,Jones,F,2002-06-13,2025-11-23,D10,L08,Customer Success Associate,L1,Active,58000,1493
+1023,Sophia,Brown,F,1999-07-24,2020-10-31,D06,L07,SEO Specialist,L2,Terminated,59500,1019
+1024,Emma,Gonzalez,F,2002-09-01,2019-10-21,D02,L04,Data Analyst,L1,Active,49000,1222
+1025,William,Rodriguez,M,1990-10-02,2018-10-20,D02,L08,BI Developer,L3,Terminated,78000,1005
+1026,Scarlett,Clark,F,1970-08-30,2017-01-17,D04,L03,Data Engineer,L2,Active,70500,1127
+1027,Mia,Gonzalez,F,1970-02-05,2020-05-18,D05,L08,Operations Specialist,L2,Active,75500,1729
+1028,James,Miller,M,1983-04-24,2018-06-10,D01,L01,HR Analyst,L3,Active,93500,1595
+1029,Joseph,Robinson,M,1993-10-28,2017-10-06,D01,L02,HR Manager,L4,Active,97000,1482
+1030,Luna,Brown,F,1995-07-22,2018-10-05,D10,L01,Implementation Analyst,L3,Active,93500,1640
+1031,Henry,Miller,M,2000-01-16,2024-01-12,D06,L04,Marketing Analyst,L1,Active,54500,1019
+1032,Michael,Robinson,M,2003-09-23,2016-10-24,D01,L08,HR Analyst,L3,Active,78000,1400
+1033,Scarlett,Miller,F,1992-09-10,2018-12-22,D03,L06,Finance Manager,L4,Terminated,106500,1269
+1034,William,Anderson,M,1994-05-15,2023-11-21,D05,L01,Operations Manager,L3,Active,96000,1284
+1035,Isabella,Rodriguez,F,1975-03-07,2017-03-14,D09,L03,Procurement Analyst,L1,Active,55500,1044
+1036,Harper,Taylor,F,1991-12-01,2018-10-25,D01,L02,HR Analyst,L3,Active,76000,1029
+1037,Abigail,Harris,F,1975-11-14,2023-02-22,D05,L03,Operations Manager,L3,Active,88500,1284
+1038,Sophia,Williams,F,2000-12-30,2017-09-02,D09,L01,Procurement Manager,L4,Active,99500,1044
+1039,James,Johnson,M,1983-10-30,2020-02-02,D01,L06,HR Coordinator,L1,Active,48000,1029
+1040,Samuel,Lewis,M,1988-03-25,2022-12-17,D03,L04,Finance Manager,L4,Terminated,120500,1269
+1041,Nora,Smith,F,1978-01-17,2024-04-04,D06,L07,Content Strategist,L3,Terminated,82500,1161
+1042,William,Sanchez,M,2001-06-16,2017-03-18,D07,L01,Sales Manager,L4,Active,121000,1675
+1043,Daniel,Martinez,M,1980-03-17,2018-07-02,D01,L04,HR Specialist,L2,Active,60000,1206
+1044,Daniel,Lee,M,1992-11-07,2020-06-25,D09,L06,Procurement Manager,L4,Active,103000,1354
+1045,Layla,Rodriguez,F,1971-09-19,2017-03-20,D10,L07,Customer Success Specialist,L2,Active,71500,1489
+1046,Luna,Lewis,F,1995-11-12,2018-02-17,D05,L01,Operations Manager,L3,Active,92000,1072
+1047,Ella,Wilson,F,1973-02-20,2023-06-13,D06,L06,Content Strategist,L3,Active,84500,1092
+1048,Jackson,Hernandez,M,1988-01-19,2023-10-26,D05,L03,Operations Analyst,L1,Active,57000,1095
+1049,Zoey,Jackson,F,1983-07-02,2020-07-21,D09,L01,Buyer,L2,Active,76500,1419
+1050,Sebastian,Anderson,M,1989-11-01,2023-07-30,D04,L08,Software Engineer,L3,Terminated,80000,1571
+1051,Evelyn,Taylor,F,1999-10-12,2023-02-05,D10,L06,Customer Success Associate,L1,Terminated,52500,1489
+1052,Lucas,Sanchez,M,1978-12-07,2017-08-26,D01,L01,HR Coordinator,L1,Active,47000,1260
+1053,Jackson,Lewis,M,1998-04-02,2022-06-15,D04,L07,Data Engineer,L2,Active,58000,1304
+1054,Nora,Davis,F,1977-11-21,2025-01-06,D09,L08,Procurement Analyst,L1,Active,48500,1684
+1055,James,Sanchez,M,1990-11-04,2023-06-27,D09,L06,Procurement Director,L5,Terminated,159000,
+1056,Samuel,Anderson,M,1977-02-20,2024-05-04,D08,L08,Legal Assistant,L1,Active,53500,1685
+1057,Lucas,Rodriguez,M,1989-09-24,2016-11-13,D05,L04,Operations Analyst,L1,Active,62000,1282
+1058,Isabella,Jones,F,1980-05-16,2020-04-17,D03,L04,Finance Analyst,L1,Active,62000,1721
+1059,Jackson,Johnson,M,1979-04-12,2025-05-04,D07,L07,Sales Manager,L4,Active,117000,1675
+1060,Layla,Gonzalez,F,1991-05-25,2016-01-25,D06,L05,Content Strategist,L3,Terminated,88000,1092
+1061,Chloe,Davis,F,1982-03-30,2020-11-20,D08,L01,Compliance Analyst,L2,Active,70500,1173
+1062,Grace,Robinson,F,1975-09-23,2022-12-23,D09,L01,Procurement Manager,L4,Active,116000,1038
+1063,Ava,Lee,F,1989-03-24,2017-07-09,D08,L03,Legal Assistant,L1,Active,51500,1535
+1064,Michael,Hernandez,M,2004-02-23,2025-11-12,D07,L05,Sales Analyst,L3,Active,83000,1099
+1065,Chloe,Smith,F,2003-08-08,2022-01-18,D01,L06,HR Coordinator,L1,Active,46000,1710
+1066,Amelia,Miller,F,1970-11-30,2022-12-19,D03,L04,Finance Analyst,L1,Active,51500,1422
+1067,Henry,Harris,M,1986-07-19,2017-11-18,D10,L02,Implementation Analyst,L3,Active,84500,1429
+1068,Layla,Smith,F,1983-12-30,2022-06-16,D07,L07,Sales Director,L5,Active,157500,
+1069,Sophia,Thompson,F,2004-08-26,2019-05-20,D10,L02,Implementation Analyst,L3,Active,76000,1351
+1070,Samuel,Wilson,M,1999-09-04,2020-02-26,D02,L06,Data Analyst,L1,Active,60500,1004
+1071,Nora,Lopez,F,1998-07-06,2025-04-17,D08,L03,Compliance Analyst,L2,Active,66500,1173
+1072,Sebastian,Wilson,M,2002-10-17,2022-08-23,D05,L06,Program Manager,L4,Active,97500,1284
+1073,Sebastian,Davis,M,2003-08-31,2021-03-18,D10,L07,Customer Success Specialist,L2,Active,68000,1615
+1074,Chloe,Miller,F,1985-12-01,2024-12-11,D05,L06,Operations Analyst,L1,Active,53500,1743
+1075,Aria,Miller,F,1973-11-03,2018-09-15,D07,L08,Account Executive,L2,Active,73000,1708
+1076,Sebastian,Sanchez,M,1970-10-10,2017-01-16,D05,L04,Operations Specialist,L2,Active,76500,1387
+1077,David,Moore,M,1993-10-25,2019-11-09,D07,L06,Account Executive,L2,Active,67500,1183
+1078,Lucas,Brown,M,2002-05-10,2018-02-27,D06,L02,Content Strategist,L3,Terminated,97000,1112
+1079,Charlotte,Miller,F,2003-02-18,2021-06-06,D05,L05,Operations Director,L5,Active,138500,
+1080,Ella,Garcia,F,1983-07-24,2016-02-27,D09,L03,Procurement Analyst,L1,Terminated,54000,1593
+1081,Chloe,Brown,F,1970-07-20,2022-06-09,D05,L08,Operations Specialist,L2,Active,59500,1449
+1082,David,Brown,M,1972-12-06,2020-06-29,D08,L02,Compliance Analyst,L2,Active,62500,1173
+1083,Layla,Martinez,F,1973-10-27,2018-10-13,D02,L07,BI Developer,L3,Active,82000,1015
+1084,Sebastian,Robinson,M,1989-11-10,2019-05-02,D10,L07,Customer Success Specialist,L2,Active,77500,1489
+1085,Charlotte,Lee,F,1979-06-20,2018-12-19,D02,L03,Data Analyst,L1,Active,50000,1420
+1086,Nora,Anderson,F,2000-12-03,2022-08-29,D08,L05,Legal Assistant,L1,Active,54000,1389
+1087,Oliver,Perez,M,1980-06-21,2018-12-19,D10,L04,Customer Success Specialist,L2,Active,62500,1359
+1088,James,Williams,M,1972-09-04,2017-11-10,D05,L05,Operations Specialist,L2,Active,67500,1444
+1089,Henry,Taylor,M,1994-03-23,2021-07-15,D08,L02,Contract Specialist,L3,Terminated,85000,1232
+1090,Liam,Williams,M,1980-04-08,2023-07-24,D10,L01,Customer Success Director,L5,Active,137000,
+1091,Mia,Thomas,F,1993-04-12,2023-04-22,D08,L05,Legal Assistant,L1,Active,60500,1389
+1092,Chloe,Lopez,F,1988-04-26,2019-09-27,D06,L02,Marketing Manager,L4,Active,117000,1019
+1093,Alexander,Perez,M,1987-12-19,2025-02-14,D09,L01,Buyer,L2,Active,68000,1443
+1094,Luna,Ramirez,F,1993-01-31,2025-04-01,D01,L08,HR Specialist,L2,Active,69500,1029
+1095,Sebastian,Harris,M,1972-04-25,2018-04-13,D05,L03,Program Manager,L4,Active,117000,1444
+1096,Elijah,Smith,M,1998-04-06,2022-10-29,D04,L03,Data Engineer,L2,Active,71000,1127
+1097,Amelia,Clark,F,1975-02-02,2021-03-05,D02,L03,Senior Data Analyst,L2,Active,74000,1015
+1098,Jackson,Clark,M,1991-08-24,2021-04-18,D04,L08,Data Engineer,L2,Active,77000,1551
+1099,Ava,Rodriguez,F,2004-08-29,2024-11-09,D07,L06,Sales Manager,L4,Active,121000,1530
+1100,Evelyn,White,F,1983-05-24,2025-05-23,D10,L08,Customer Success Manager,L4,Active,110000,1489
+1101,Michael,Moore,M,2004-03-21,2022-02-03,D07,L08,Sales Manager,L4,Terminated,117000,1653
+1102,Layla,Gonzalez,F,1980-06-23,2025-08-07,D07,L01,Account Executive,L2,Active,70000,1708
+1103,James,Thomas,M,1971-08-30,2017-06-01,D09,L06,Procurement Manager,L4,Terminated,109000,1044
+1104,Aria,Robinson,F,1990-07-01,2016-03-03,D03,L07,Finance Manager,L4,Terminated,97000,1269
+1105,Henry,Hernandez,M,1997-12-16,2023-10-08,D07,L02,Sales Manager,L4,Terminated,122000,1183
+1106,Michael,Lee,M,2002-03-29,2025-12-13,D08,L01,Contract Specialist,L3,Active,96500,1431
+1107,Lucas,White,M,1974-01-20,2020-11-12,D02,L02,Senior Data Analyst,L2,Active,58500,1005
+1108,Abigail,Sanchez,F,1972-07-08,2019-04-16,D06,L06,SEO Specialist,L2,Active,71000,1646
+1109,Mia,Garcia,F,1973-07-17,2022-11-01,D07,L04,Account Executive,L2,Active,65000,1123
+1110,Henry,Anderson,M,1981-06-15,2023-06-24,D01,L08,HR Manager,L4,Active,100000,1423
+1111,Grace,Lopez,F,1996-05-10,2019-05-10,D07,L05,Account Executive,L2,Active,70000,1655
+1112,Elijah,Davis,M,1987-02-09,2022-05-31,D06,L05,Marketing Director,L5,Active,162000,
+1113,Henry,Smith,M,1995-05-22,2025-09-13,D01,L08,HR Manager,L4,Terminated,119500,1710
+1114,Zoey,Sanchez,F,1985-10-21,2018-06-16,D04,L05,Software Engineer,L3,Active,96000,1305
+1115,Sophia,Lewis,F,1998-02-23,2023-04-01,D01,L05,HR Analyst,L3,Active,86500,1595
+1116,Ava,Robinson,F,1983-03-29,2019-08-31,D07,L03,Sales Associate,L1,Active,56500,1592
+1117,William,Rodriguez,M,1991-08-13,2025-01-16,D05,L06,Operations Manager,L3,Active,77000,1282
+1118,Amelia,Ramirez,F,2000-05-03,2024-02-14,D07,L06,Sales Associate,L1,Active,53000,1653
+1119,Grace,Lopez,F,2000-03-07,2024-05-25,D05,L07,Program Manager,L4,Terminated,98000,1384
+1120,Chloe,Smith,F,1997-10-16,2025-11-30,D09,L06,Procurement Manager,L4,Active,97000,1443
+1121,Alexander,Lee,M,1988-04-25,2017-04-22,D03,L01,Finance Director,L5,Active,151500,
+1122,Sophia,Davis,F,1994-02-11,2017-07-09,D07,L08,Account Executive,L2,Terminated,75000,1530
+1123,Carter,White,M,2002-08-05,2017-09-24,D07,L02,Sales Manager,L4,Active,125000,1099
+1124,Noah,Thompson,M,1986-08-15,2018-06-08,D08,L08,Associate Counsel,L5,Terminated,126000,
+1125,Samuel,Lewis,M,1998-12-04,2020-01-09,D01,L07,HR Coordinator,L1,Terminated,59500,1029
+1126,Charlotte,Lee,F,1998-09-08,2022-09-11,D01,L01,HR Analyst,L3,Active,79000,1400
+1127,Ava,Clark,F,2004-04-28,2022-03-20,D04,L04,Engineering Manager,L4,Active,119500,1551
+1128,Zoey,Smith,F,1982-06-09,2025-08-17,D03,L03,Senior Finance Analyst,L2,Active,61500,1411
+1129,Isabella,Smith,F,1986-01-26,2024-11-09,D04,L06,Systems Analyst,L1,Active,49000,1127
+1130,Joseph,Brown,M,2003-06-13,2016-09-17,D08,L08,Contract Specialist,L3,Active,78000,1431
+1131,Joseph,Davis,M,1997-08-04,2016-06-26,D09,L05,Buyer,L2,Terminated,59500,1120
+1132,Matthew,Wilson,M,2000-10-11,2017-03-18,D08,L08,Legal Assistant,L1,Active,49500,1389
+1133,Isabella,Rodriguez,F,1998-01-02,2023-02-06,D10,L06,Customer Success Specialist,L2,Active,67000,1494
+1134,Joseph,Martin,M,1989-04-19,2017-02-10,D02,L04,Senior Data Analyst,L2,Terminated,71000,1005
+1135,Sebastian,Gonzalez,M,1988-08-29,2024-03-07,D02,L06,Senior Data Analyst,L2,Active,69500,1005
+1136,Chloe,Williams,F,1974-02-03,2025-04-29,D02,L02,Senior Data Analyst,L2,Active,69500,1015
+1137,Scarlett,Johnson,F,1996-04-22,2022-04-19,D09,L06,Sourcing Specialist,L3,Active,96000,1527
+1138,Noah,Martinez,M,1996-12-07,2019-07-03,D06,L02,SEO Specialist,L2,Active,73000,1646
+1139,Sophia,Lopez,F,1994-12-14,2020-02-14,D02,L05,Senior Data Analyst,L2,Active,75500,1005
+1140,Zoey,Robinson,F,1999-07-05,2025-04-20,D05,L01,Operations Analyst,L1,Active,54500,1504
+1141,Daniel,Smith,M,1978-02-20,2025-10-02,D03,L07,Finance Analyst,L1,Active,45500,1411
+1142,Aria,Miller,F,1986-11-16,2020-09-15,D08,L06,Legal Assistant,L1,Active,55000,1173
+1143,Emma,Jones,F,1977-01-23,2024-06-17,D10,L01,Implementation Analyst,L3,Active,96000,1489
+1144,David,Martin,M,1989-10-30,2020-08-23,D05,L04,Operations Manager,L3,Active,88500,1282
+1145,Evelyn,Perez,F,2000-06-08,2022-08-26,D08,L05,Legal Assistant,L1,Active,46500,1314
+1146,Charlotte,Martinez,F,1979-06-23,2024-08-09,D03,L05,Senior Finance Analyst,L2,Active,73500,1422
+1147,William,Jones,M,1987-01-21,2021-12-21,D04,L06,Systems Analyst,L1,Terminated,46000,1571
+1148,Liam,Anderson,M,1973-06-29,2025-09-01,D06,L07,SEO Specialist,L2,Active,71000,1646
+1149,Elijah,Gonzalez,M,1970-12-08,2019-08-23,D03,L08,Finance Manager,L4,Terminated,97500,1269
+1150,Elijah,Davis,M,1989-07-18,2022-08-09,D07,L02,Account Executive,L2,Active,68500,1099
+1151,Abigail,Harris,F,1977-07-17,2016-11-08,D09,L02,Buyer,L2,Active,69000,1569
+1152,James,Davis,M,1974-08-12,2017-08-22,D05,L04,Operations Analyst,L1,Active,47000,1504
+1153,Chloe,Anderson,F,2003-11-04,2022-04-28,D10,L08,Implementation Analyst,L3,Terminated,95500,1494
+1154,Michael,Jones,M,1989-09-23,2016-10-06,D08,L08,Contract Specialist,L3,Active,93500,1265
+1155,Ella,Taylor,F,1973-04-30,2019-06-25,D08,L08,Legal Assistant,L1,Active,54000,1685
+1156,Ava,Martin,F,1996-08-25,2021-09-07,D07,L08,Account Executive,L2,Terminated,59000,1655
+1157,Carter,Lee,M,1978-06-12,2019-08-09,D10,L08,Customer Success Specialist,L2,Terminated,72000,1429
+1158,Abigail,Thompson,F,1973-10-13,2021-08-28,D03,L01,Finance Analyst,L1,Active,59000,1531
+1159,Ella,Lopez,F,1982-09-09,2020-05-05,D07,L06,Sales Analyst,L3,Active,95000,1183
+1160,Oliver,Hernandez,M,1974-03-29,2022-04-04,D07,L05,Sales Associate,L1,Terminated,49500,1592
+1161,Oliver,Jackson,M,1999-10-08,2017-08-02,D06,L05,Marketing Director,L5,Active,145000,
+1162,Zoey,Thompson,F,1973-10-20,2019-06-22,D09,L07,Sourcing Specialist,L3,Active,79000,1527
+1163,Nora,Taylor,F,1986-03-26,2016-03-15,D06,L05,Marketing Analyst,L1,Active,60500,1734
+1164,Amelia,Jones,F,1976-12-13,2016-11-12,D05,L02,Operations Specialist,L2,Active,74500,1444
+1165,Abigail,Lewis,F,2004-05-17,2022-12-06,D03,L07,Finance Analyst,L1,Active,50000,1488
+1166,Noah,Wilson,M,1986-05-05,2023-08-02,D04,L08,Software Engineer,L3,Active,89000,1304
+1167,Scarlett,Davis,F,1983-11-19,2025-01-25,D08,L04,Compliance Analyst,L2,Terminated,72000,1431
+1168,Alexander,Harris,M,1987-02-17,2021-08-21,D09,L07,Procurement Director,L5,Active,158500,
+1169,Harper,Johnson,F,1998-10-06,2021-05-22,D06,L02,Content Strategist,L3,Active,78500,1092
+1170,Oliver,Harris,M,1977-03-11,2019-01-22,D08,L03,Legal Manager,L4,Active,124000,1190
+1171,Grace,Lewis,F,1985-09-06,2016-04-19,D07,L01,Account Executive,L2,Active,70000,1123
+1172,Ella,Davis,F,1971-04-07,2019-07-29,D02,L06,BI Developer,L3,Active,84000,1731
+1173,James,Harris,M,2001-08-25,2021-04-05,D08,L01,Legal Manager,L4,Active,101500,1535
+1174,Scarlett,White,F,1997-04-24,2021-12-01,D07,L02,Sales Analyst,L3,Active,78500,1099
+1175,Amelia,Wilson,F,1998-08-30,2024-11-25,D10,L08,Customer Success Associate,L1,Active,60500,1351
+1176,Aria,Jackson,F,1980-11-07,2024-01-22,D03,L05,Senior Finance Analyst,L2,Active,65500,1121
+1177,William,Perez,M,1999-12-23,2016-12-16,D09,L06,Procurement Analyst,L1,Active,61000,1120
+1178,Luna,Ramirez,F,1991-02-02,2016-06-27,D07,L06,Sales Associate,L1,Active,47000,1708
+1179,Lucas,White,M,1999-06-23,2023-01-17,D02,L06,Data Analyst,L1,Active,55500,1004
+1180,Grace,Thompson,F,1991-06-20,2023-01-31,D03,L03,Finance Analyst,L1,Active,59500,1269
+1181,Evelyn,Miller,F,1971-12-19,2024-11-14,D04,L01,Data Engineer,L2,Active,70500,1551
+1182,Henry,Johnson,M,2003-10-16,2023-04-03,D04,L05,Data Engineer,L2,Active,68500,1638
+1183,Elijah,Sanchez,M,1986-07-05,2020-11-24,D07,L08,Sales Manager,L4,Active,100500,1042
+1184,David,Lopez,M,1993-04-17,2018-12-28,D02,L07,Data Analyst,L1,Active,50500,1015
+1185,Michael,Brown,M,1973-08-04,2019-09-05,D05,L05,Operations Specialist,L2,Active,63000,1384
+1186,Daniel,Anderson,M,1971-11-25,2024-02-25,D06,L07,Marketing Analyst,L1,Terminated,46500,1624
+1187,Luna,Lopez,F,1993-01-06,2024-12-25,D03,L01,Finance Analyst,L1,Active,59000,1411
+1188,Isabella,Williams,F,1980-08-02,2024-09-23,D06,L06,SEO Specialist,L2,Active,77000,1616
+1189,Grace,Lopez,F,1986-09-09,2020-12-23,D02,L03,Senior Data Analyst,L2,Active,66500,1005
+1190,Sophia,Smith,F,2003-01-01,2018-02-01,D08,L07,Legal Manager,L4,Active,119500,1173
+1191,Sebastian,Miller,M,1997-06-12,2019-03-15,D08,L04,Legal Assistant,L1,Terminated,59000,1535
+1192,Grace,Williams,F,2000-08-03,2025-06-25,D06,L06,Content Strategist,L3,Active,84000,1734
+1193,William,Thompson,M,2001-10-30,2023-11-08,D03,L06,Senior Finance Analyst,L2,Active,64000,1609
+1194,Amelia,Sanchez,F,1992-02-29,2016-04-17,D06,L06,SEO Specialist,L2,Terminated,62000,1161
+1195,Ava,Martinez,F,1987-11-11,2024-01-15,D08,L07,Contract Specialist,L3,Active,77000,1265
+1196,Abigail,Lee,F,1973-04-30,2021-01-17,D08,L06,Legal Assistant,L1,Active,50500,1431
+1197,Nora,Taylor,F,1972-06-26,2025-04-28,D02,L03,Senior Data Analyst,L2,Active,65000,1731
+1198,Joseph,Lewis,M,1982-09-28,2025-06-26,D02,L05,Data Analyst,L1,Terminated,53500,1254
+1199,Evelyn,Martin,F,1993-12-06,2017-01-17,D09,L03,Sourcing Specialist,L3,Active,80000,1443
+1200,Carter,Johnson,M,1971-04-10,2016-11-28,D01,L05,HR Analyst,L3,Active,88000,1423
+1201,Chloe,Lewis,F,1998-02-18,2022-02-12,D05,L05,Operations Specialist,L2,Active,70500,1444
+1202,Sebastian,Williams,M,2000-11-21,2016-09-02,D03,L08,Senior Finance Analyst,L2,Active,68500,1121
+1203,Abigail,Ramirez,F,2002-03-23,2019-07-31,D06,L07,Marketing Analyst,L1,Active,48000,1019
+1204,Lucas,Anderson,M,1975-07-01,2018-12-31,D08,L04,Legal Assistant,L1,Active,57000,1389
+1205,Lucas,Ramirez,M,1977-03-01,2025-02-14,D06,L06,Marketing Analyst,L1,Active,61000,1092
+1206,David,Lewis,M,1983-11-04,2021-07-30,D01,L02,HR Director,L5,Active,135000,
+1207,Layla,Lopez,F,1972-03-08,2016-07-26,D05,L08,Operations Manager,L3,Terminated,96500,1384
+1208,Alexander,Moore,M,1970-05-14,2025-07-02,D02,L07,Data Analyst,L1,Active,56500,1731
+1209,Daniel,Johnson,M,1987-12-21,2016-07-28,D10,L04,Customer Success Specialist,L2,Active,70000,1489
+1210,Samuel,Rodriguez,M,1997-12-16,2023-08-18,D10,L02,Customer Success Associate,L1,Active,56500,1493
+1211,Samuel,Lopez,M,2003-11-13,2017-08-13,D04,L07,Data Engineer,L2,Active,62000,1551
+1212,David,Taylor,M,1990-07-02,2017-09-02,D10,L03,Customer Success Specialist,L2,Active,63000,1494
+1213,Wyatt,White,M,1983-06-04,2022-08-28,D06,L08,Content Strategist,L3,Active,75500,1019
+1214,Michael,Perez,M,1974-12-01,2020-09-02,D10,L05,Implementation Analyst,L3,Active,97000,1090
+1215,Zoey,Thomas,F,1981-11-29,2023-05-09,D10,L04,Implementation Analyst,L3,Active,80000,1351
+1216,James,Clark,M,2000-07-15,2018-09-19,D01,L02,HR Coordinator,L1,Active,58000,1423
+1217,Nora,Thompson,F,1979-02-23,2020-08-07,D09,L08,Procurement Manager,L4,Active,96500,1443
+1218,Aria,Miller,F,1995-02-28,2019-08-24,D08,L07,Compliance Analyst,L2,Active,75000,1190
+1219,Samuel,Lopez,M,2000-04-26,2024-08-28,D05,L08,Operations Analyst,L1,Active,54500,1387
+1220,Evelyn,Harris,F,1982-12-19,2023-11-27,D04,L08,Data Engineer,L2,Active,66500,1551
+1221,Elijah,Jackson,M,2000-05-08,2022-02-02,D07,L07,Sales Manager,L4,Terminated,120500,1068
+1222,Evelyn,Johnson,F,1982-11-26,2024-01-04,D02,L06,Analytics Manager,L4,Active,118500,1015
+1223,Benjamin,Miller,M,1994-02-28,2019-01-15,D09,L05,Procurement Analyst,L1,Active,52500,1527
+1224,Emma,Perez,F,1993-10-27,2018-07-13,D04,L01,Systems Analyst,L1,Active,60000,1551
+1225,Isabella,Smith,F,1994-09-08,2017-10-08,D07,L08,Account Executive,L2,Active,67000,1059
+1226,Alexander,Lee,M,1972-08-27,2024-08-14,D02,L04,Senior Data Analyst,L2,Active,59000,1731
+1227,Nora,Lewis,F,1977-11-20,2016-05-28,D07,L08,Sales Associate,L1,Active,54000,1675
+1228,Olivia,Martinez,F,1995-06-24,2022-10-04,D02,L06,Senior Data Analyst,L2,Terminated,75000,1731
+1229,James,Ramirez,M,1992-08-14,2021-04-01,D05,L04,Operations Manager,L3,Active,98000,1387
+1230,Henry,Thompson,M,1978-05-09,2016-02-27,D06,L05,SEO Specialist,L2,Active,63500,1112
+1231,Jackson,Taylor,M,1984-09-16,2016-12-21,D07,L02,Sales Associate,L1,Active,55000,1653
+1232,Olivia,Rodriguez,F,1987-03-17,2018-08-22,D08,L05,Associate Counsel,L5,Active,156500,
+1233,Harper,Lee,F,1986-02-16,2023-10-08,D04,L01,Software Engineer,L3,Active,80000,1127
+1234,Joseph,Robinson,M,2001-07-24,2024-08-19,D05,L02,Operations Manager,L3,Terminated,86500,1384
+1235,Amelia,Jones,F,1991-06-14,2017-09-19,D08,L06,Compliance Analyst,L2,Active,73000,1265
+1236,Amelia,Perez,F,2003-11-09,2022-09-06,D02,L08,Senior Data Analyst,L2,Active,76000,1731
+1237,Emma,Clark,F,1994-07-26,2021-09-01,D04,L03,Systems Analyst,L1,Terminated,59000,1571
+1238,Charlotte,Thompson,F,1996-02-28,2021-06-25,D02,L08,BI Developer,L3,Active,91000,1420
+1239,Sebastian,Jackson,M,1972-08-03,2022-04-07,D08,L05,Contract Specialist,L3,Active,75000,1685
+1240,Layla,Williams,F,1972-01-13,2020-10-01,D06,L02,SEO Specialist,L2,Active,60000,1624
+1241,Noah,Martinez,M,1988-05-04,2018-01-07,D03,L07,Senior Finance Analyst,L2,Terminated,72000,1488
+1242,Matthew,Williams,M,2000-08-16,2023-06-03,D09,L03,Sourcing Specialist,L3,Active,80500,1443
+1243,Joseph,Jones,M,2002-08-26,2018-07-01,D01,L01,HR Director,L5,Active,154500,
+1244,Samuel,Gonzalez,M,1980-04-20,2018-10-10,D08,L06,Legal Assistant,L1,Active,48500,1170
+1245,Nora,Martin,F,2004-05-13,2025-11-28,D01,L04,HR Coordinator,L1,Active,46000,1009
+1246,Wyatt,Perez,M,2001-07-19,2025-10-12,D01,L04,HR Analyst,L3,Active,82000,1482
+1247,Emma,Jones,F,1992-08-08,2019-03-30,D04,L06,Data Engineer,L2,Active,68000,1127
+1248,Evelyn,Lewis,F,1976-06-05,2023-05-28,D09,L04,Buyer,L2,Active,75500,1168
+1249,Nora,Moore,F,1992-03-26,2016-07-11,D06,L07,Content Strategist,L3,Active,88000,1624
+1250,James,Martinez,M,1986-11-20,2018-01-23,D09,L08,Procurement Analyst,L1,Active,49500,1516
+1251,Noah,Moore,M,1988-07-06,2020-09-02,D09,L03,Buyer,L2,Active,68500,1038
+1252,Grace,Ramirez,F,1986-08-24,2017-01-13,D09,L04,Procurement Analyst,L1,Active,46000,1443
+1253,Charlotte,Sanchez,F,2004-03-02,2022-08-03,D09,L04,Buyer,L2,Terminated,68500,1527
+1254,Liam,Miller,M,1978-07-11,2024-04-25,D02,L08,Analytics Manager,L4,Active,117500,1004
+1255,Luna,Robinson,F,1980-09-26,2022-03-11,D06,L05,SEO Specialist,L2,Active,69000,1646
+1256,Henry,Lopez,M,1993-01-01,2025-11-24,D08,L08,Legal Assistant,L1,Terminated,60000,1314
+1257,Benjamin,Lopez,M,1984-01-14,2020-08-22,D01,L04,HR Analyst,L3,Active,92500,1260
+1258,Alexander,Jones,M,1978-10-20,2019-09-13,D04,L07,Data Engineer,L2,Active,75500,1551
+1259,Henry,Harris,M,1991-12-02,2024-02-11,D08,L08,Legal Assistant,L1,Active,50000,1314
+1260,Scarlett,Thomas,F,1978-04-04,2022-01-29,D01,L01,HR Manager,L4,Active,121000,1009
+1261,Olivia,Wilson,F,1976-03-02,2025-06-13,D04,L02,Software Engineer,L3,Active,91000,1638
+1262,Daniel,Johnson,M,1997-09-18,2023-02-25,D10,L08,Implementation Analyst,L3,Active,92000,1359
+1263,Liam,Smith,M,1993-09-30,2024-02-06,D05,L05,Operations Analyst,L1,Active,58500,1282
+1264,Sophia,Robinson,F,1974-04-28,2021-11-17,D03,L04,Finance Analyst,L1,Active,56000,1422
+1265,Matthew,Williams,M,1986-09-26,2020-07-21,D08,L04,Associate Counsel,L5,Active,163500,
+1266,Emma,Williams,F,1988-03-07,2020-04-02,D07,L08,Sales Associate,L1,Active,50000,1675
+1267,Chloe,Ramirez,F,1989-06-19,2023-03-26,D06,L02,Marketing Manager,L4,Terminated,102000,1616
+1268,Layla,Thomas,F,1982-02-28,2016-07-09,D02,L05,Analytics Manager,L4,Active,96000,1254
+1269,Abigail,Smith,F,1979-04-18,2022-08-01,D03,L07,Finance Manager,L4,Active,113000,1411
+1270,Layla,Clark,F,1987-06-16,2023-08-05,D09,L06,Buyer,L2,Active,60500,1062
+1271,Noah,Brown,M,1989-08-10,2018-08-08,D02,L06,BI Developer,L3,Active,94000,1254
+1272,Michael,Smith,M,1998-06-12,2019-01-24,D08,L08,Legal Assistant,L1,Active,57000,1173
+1273,William,Perez,M,1996-04-12,2023-05-30,D07,L02,Sales Analyst,L3,Active,82500,1183
+1274,Ava,Rodriguez,F,1976-12-01,2020-04-05,D03,L07,Senior Finance Analyst,L2,Active,58000,1411
+1275,Sebastian,Lopez,M,2004-02-25,2019-01-09,D02,L03,Data Analyst,L1,Active,61000,1004
+1276,Elijah,Smith,M,1974-01-08,2019-12-20,D09,L02,Sourcing Specialist,L3,Active,87000,1443
+1277,Evelyn,Wilson,F,1987-05-25,2024-09-26,D02,L04,Senior Data Analyst,L2,Active,70000,1004
+1278,Isabella,Rodriguez,F,1983-07-05,2019-01-04,D08,L03,Legal Assistant,L1,Active,58000,1431
+1279,David,Sanchez,M,1973-06-14,2020-01-19,D05,L04,Operations Manager,L3,Active,94500,1449
+1280,Grace,Brown,F,1976-01-29,2019-06-01,D01,L07,HR Specialist,L2,Active,68500,1372
+1281,Michael,Wilson,M,1999-03-16,2022-08-31,D03,L05,Senior Finance Analyst,L2,Terminated,64000,1746
+1282,Michael,Garcia,M,1987-11-12,2019-07-31,D05,L08,Operations Director,L5,Active,140500,
+1283,Henry,Clark,M,1987-08-17,2020-02-04,D02,L04,BI Developer,L3,Active,96500,1420
+1284,Grace,Thompson,F,1979-05-28,2020-11-30,D05,L02,Program Manager,L4,Active,108000,1312
+1285,James,Lee,M,1983-08-02,2018-09-18,D05,L03,Operations Manager,L3,Active,77000,1072
+1286,Wyatt,Thomas,M,1996-02-13,2020-06-29,D09,L07,Buyer,L2,Active,69500,1619
+1287,Sophia,Harris,F,1981-02-19,2023-05-17,D06,L03,Content Strategist,L3,Active,95500,1019
+1288,Michael,Sanchez,M,1989-04-23,2017-03-09,D01,L02,HR Coordinator,L1,Active,61500,1260
+1289,Grace,Lopez,F,1987-07-19,2021-03-11,D10,L03,Customer Success Specialist,L2,Active,61000,1493
+1290,Jackson,Robinson,M,1973-11-07,2017-04-20,D03,L06,Senior Finance Analyst,L2,Active,64500,1746
+1291,Daniel,Thomas,M,1974-05-19,2020-11-29,D08,L06,Legal Assistant,L1,Active,48500,1389
+1292,Abigail,Lee,F,1974-11-27,2023-08-05,D03,L04,Senior Finance Analyst,L2,Active,68500,1491
+1293,Sebastian,Davis,M,1988-03-03,2023-01-23,D03,L03,Accounting Analyst,L3,Active,75500,1746
+1294,Grace,Jackson,F,1989-04-08,2020-05-11,D01,L04,HR Coordinator,L1,Active,47000,1029
+1295,Scarlett,Garcia,F,1986-05-30,2019-08-28,D04,L08,Systems Analyst,L1,Active,60500,1551
+1296,Wyatt,Gonzalez,M,1997-06-03,2020-05-26,D10,L02,Customer Success Specialist,L2,Terminated,77500,1100
+1297,Evelyn,Robinson,F,1997-07-25,2022-08-14,D02,L03,Senior Data Analyst,L2,Active,61500,1222
+1298,Ella,Thompson,F,1976-05-05,2021-09-23,D07,L07,Sales Analyst,L3,Active,88500,1183
+1299,Chloe,Lee,F,1994-02-08,2023-10-11,D03,L03,Senior Finance Analyst,L2,Active,68000,1609
+1300,Wyatt,Johnson,M,1986-02-08,2016-02-09,D08,L03,Legal Assistant,L1,Active,61000,1535
+1301,Jackson,Perez,M,1992-01-22,2020-08-29,D08,L08,Legal Assistant,L1,Active,52000,1314
+1302,Noah,Rodriguez,M,1980-02-01,2022-01-11,D05,L03,Operations Manager,L3,Active,90500,1095
+1303,Layla,Brown,F,1982-01-07,2024-09-09,D09,L06,Buyer,L2,Active,72000,1434
+1304,Nora,Brown,F,2003-01-06,2025-04-22,D04,L05,Engineering Manager,L4,Active,103000,1551
+1305,Oliver,Anderson,M,1975-04-08,2024-09-11,D04,L04,Engineering Manager,L4,Active,106000,1571
+1306,William,Martin,M,1976-03-31,2024-10-19,D04,L04,Software Engineer,L3,Active,92000,1304
+1307,Wyatt,Moore,M,1977-07-21,2019-08-18,D05,L05,Operations Specialist,L2,Terminated,74000,1387
+1308,Isabella,Harris,F,1988-06-18,2016-08-30,D05,L03,Operations Manager,L3,Active,79500,1449
+1309,Lucas,Harris,M,2000-05-02,2020-05-27,D08,L03,Compliance Analyst,L2,Active,71000,1173
+1310,Sebastian,Williams,M,1998-06-04,2024-11-28,D02,L07,Senior Data Analyst,L2,Active,69500,1222
+1311,David,Hernandez,M,1996-02-08,2016-01-11,D02,L08,BI Developer,L3,Active,77000,1254
+1312,Benjamin,Wilson,M,1979-07-03,2021-07-19,D05,L06,Program Manager,L4,Active,113000,1284
+1313,Layla,Ramirez,F,1991-10-09,2024-11-02,D06,L01,Marketing Analyst,L1,Active,59500,1019
+1314,Sophia,Robinson,F,1977-02-01,2020-12-12,D08,L01,Associate Counsel,L5,Active,164000,
+1315,Evelyn,Garcia,F,1982-04-17,2017-01-17,D06,L05,Marketing Analyst,L1,Active,50000,1616
+1316,Luna,Lee,F,1983-09-15,2024-02-21,D04,L07,Software Engineer,L3,Active,75000,1571
+1317,Chloe,Williams,F,1975-12-15,2022-08-28,D04,L08,Systems Analyst,L1,Active,48500,1551
+1318,James,Thomas,M,1973-03-06,2018-07-26,D07,L02,Sales Analyst,L3,Active,85000,1099
+1319,Alexander,Jones,M,1987-03-03,2024-09-03,D03,L03,Finance Analyst,L1,Active,50000,1746
+1320,Daniel,White,M,1979-07-23,2023-01-16,D03,L07,Accounting Analyst,L3,Active,81500,1269
+1321,Sophia,Jones,F,2003-10-03,2017-05-19,D10,L07,Customer Success Specialist,L2,Active,62000,1640
+1322,Harper,Lee,F,1973-10-12,2018-10-13,D09,L05,Sourcing Specialist,L3,Active,96000,1120
+1323,Benjamin,Taylor,M,1997-03-23,2021-09-18,D04,L07,Data Engineer,L2,Active,65500,1571
+1324,Matthew,Brown,M,1980-10-24,2021-08-08,D10,L02,Customer Success Specialist,L2,Terminated,69500,1489
+1325,James,Gonzalez,M,1995-07-01,2020-09-19,D06,L03,Content Strategist,L3,Terminated,77000,1616
+1326,Layla,Williams,F,1970-08-14,2018-12-09,D04,L01,Engineering Manager,L4,Terminated,107500,1127
+1327,Joseph,Harris,M,1988-08-20,2020-09-30,D07,L02,Sales Analyst,L3,Active,79500,1655
+1328,Oliver,Martinez,M,1973-07-18,2021-09-25,D04,L03,Data Engineer,L2,Active,78000,1571
+1329,Evelyn,Thompson,F,1989-08-16,2024-03-08,D04,L01,Systems Analyst,L1,Terminated,48500,1551
+1330,Wyatt,Martin,M,1972-06-20,2019-06-20,D03,L02,Finance Analyst,L1,Active,45000,1531
+1331,Chloe,Lopez,F,1993-06-17,2021-10-19,D05,L03,Operations Specialist,L2,Active,66500,1282
+1332,Olivia,Hernandez,F,1989-04-05,2019-01-19,D09,L02,Procurement Analyst,L1,Terminated,47000,1516
+1333,Sebastian,Taylor,M,1986-02-26,2016-08-15,D08,L03,Compliance Analyst,L2,Active,61000,1173
+1334,Amelia,White,F,1992-10-28,2016-01-11,D01,L01,HR Coordinator,L1,Active,57000,1595
+1335,Mia,Robinson,F,1971-08-03,2022-03-14,D07,L04,Account Executive,L2,Active,68000,1123
+1336,Oliver,Jackson,M,1986-09-22,2017-05-04,D09,L01,Procurement Analyst,L1,Active,46000,1684
+1337,Oliver,Lewis,M,1990-11-12,2025-09-17,D05,L05,Operations Specialist,L2,Active,58000,1729
+1338,Benjamin,Martinez,M,1995-04-17,2024-10-18,D05,L04,Operations Specialist,L2,Active,73500,1284
+1339,Scarlett,Harris,F,1980-12-30,2017-09-08,D01,L07,HR Coordinator,L1,Active,45000,1372
+1340,Liam,Harris,M,1999-06-27,2020-03-21,D05,L02,Operations Analyst,L1,Terminated,58000,1449
+1341,Noah,Jones,M,2001-12-03,2019-02-20,D02,L01,Analytics Manager,L4,Terminated,111500,1268
+1342,Daniel,Anderson,M,2003-07-20,2016-12-13,D10,L02,Customer Success Specialist,L2,Active,70500,1359
+1343,Layla,Jackson,F,1972-10-17,2020-11-16,D03,L04,Senior Finance Analyst,L2,Terminated,70500,1531
+1344,Michael,Anderson,M,1982-03-14,2018-08-14,D02,L04,Data Analyst,L1,Active,48000,1420
+1345,Sophia,Garcia,F,1990-03-02,2021-03-23,D06,L07,Marketing Analyst,L1,Active,51500,1616
+1346,Alexander,Anderson,M,1981-11-20,2025-07-23,D02,L02,Data Analyst,L1,Active,46000,1731
+1347,Abigail,Jones,F,1974-02-03,2023-12-22,D04,L06,Data Engineer,L2,Active,67500,1638
+1348,William,Smith,M,1988-02-21,2025-08-01,D08,L04,Legal Assistant,L1,Active,49000,1535
+1349,Olivia,Johnson,F,1979-12-21,2017-06-19,D04,L07,Data Engineer,L2,Active,60500,1304
+1350,Oliver,Smith,M,1972-11-22,2018-03-20,D08,L03,Legal Assistant,L1,Terminated,55500,1170
+1351,Emma,Anderson,F,1972-04-09,2017-11-19,D10,L07,Customer Success Manager,L4,Active,95500,1640
+1352,Jackson,Garcia,M,1985-11-17,2018-05-29,D03,L05,Finance Analyst,L1,Terminated,46000,1411
+1353,Evelyn,Thomas,F,1988-06-25,2025-11-24,D09,L08,Procurement Analyst,L1,Active,49000,1619
+1354,Benjamin,Lee,M,1993-08-02,2018-10-17,D09,L01,Procurement Director,L5,Active,142500,
+1355,Samuel,Sanchez,M,1991-09-28,2019-11-10,D10,L06,Customer Success Specialist,L2,Active,68000,1359
+1356,Olivia,Lewis,F,2004-12-03,2019-02-24,D01,L08,HR Specialist,L2,Active,65000,1595
+1357,Sophia,Davis,F,1999-06-20,2018-09-14,D05,L01,Operations Manager,L3,Terminated,93000,1743
+1358,Daniel,Robinson,M,1977-10-17,2017-12-22,D04,L06,Software Engineer,L3,Active,93500,1638
+1359,Ella,Jackson,F,1995-04-14,2017-08-05,D10,L04,Customer Success Manager,L4,Active,110500,1615
+1360,William,Thomas,M,1971-09-14,2017-01-04,D01,L04,HR Analyst,L3,Active,90000,1243
+1361,Abigail,Robinson,F,1997-07-19,2018-04-05,D03,L06,Accounting Analyst,L3,Terminated,85000,1721
+1362,Olivia,Jones,F,1996-04-25,2023-11-26,D03,L02,Finance Manager,L4,Terminated,97000,1746
+1363,Matthew,Jackson,M,1974-07-14,2019-10-10,D05,L06,Operations Analyst,L1,Active,58500,1743
+1364,Michael,Garcia,M,2001-09-21,2022-04-20,D10,L06,Customer Success Associate,L1,Active,50500,1493
+1365,Alexander,White,M,2000-11-19,2019-04-21,D03,L03,Accounting Analyst,L3,Terminated,93000,1746
+1366,Carter,Johnson,M,1978-03-03,2022-10-03,D06,L04,Content Strategist,L3,Active,90500,1019
+1367,Abigail,White,F,1973-06-28,2018-09-01,D06,L06,Marketing Analyst,L1,Terminated,47500,1161
+1368,Sebastian,Smith,M,1981-11-24,2018-05-08,D04,L02,Data Engineer,L2,Active,58000,1305
+1369,Luna,Anderson,F,2002-11-11,2020-09-14,D03,L07,Senior Finance Analyst,L2,Active,75000,1609
+1370,Elijah,Clark,M,1991-07-05,2024-11-04,D10,L04,Customer Success Associate,L1,Active,46000,1351
+1371,Liam,Hernandez,M,1981-09-18,2017-03-04,D02,L06,Data Analyst,L1,Active,47000,1222
+1372,Abigail,Martin,F,1997-07-11,2021-05-31,D01,L07,HR Director,L5,Active,147500,
+1373,Emma,Brown,F,1984-11-07,2018-04-21,D04,L07,Software Engineer,L3,Active,98000,1304
+1374,Alexander,Martinez,M,1980-08-27,2017-01-27,D01,L07,HR Specialist,L2,Active,62500,1710
+1375,Ella,Smith,F,1989-03-07,2016-12-24,D05,L08,Operations Analyst,L1,Active,50000,1449
+1376,Oliver,Thomas,M,1975-03-08,2019-06-17,D07,L08,Account Executive,L2,Active,60500,1123
+1377,William,Lopez,M,1987-02-10,2020-02-22,D03,L08,Finance Analyst,L1,Active,53000,1531
+1378,Harper,Jackson,F,1972-10-06,2017-09-11,D02,L02,BI Developer,L3,Active,88000,1420
+1379,Scarlett,Johnson,F,1987-05-14,2025-03-06,D09,L07,Procurement Director,L5,Active,150000,
+1380,Chloe,Martinez,F,1973-07-17,2020-06-05,D01,L03,HR Coordinator,L1,Active,50500,1260
+1381,Charlotte,Sanchez,F,1978-08-24,2017-05-31,D01,L07,HR Coordinator,L1,Active,51000,1029
+1382,Zoey,Rodriguez,F,1984-05-05,2024-02-26,D02,L02,Senior Data Analyst,L2,Active,68000,1222
+1383,Joseph,Anderson,M,1970-07-22,2024-10-26,D10,L07,Customer Success Associate,L1,Active,48000,1493
+1384,Layla,Harris,F,1974-07-13,2024-10-23,D05,L06,Program Manager,L4,Active,115500,1284
+1385,Carter,Martin,M,1991-03-22,2016-06-02,D03,L05,Senior Finance Analyst,L2,Active,70500,1488
+1386,Luna,Lewis,F,1984-11-14,2023-09-29,D04,L01,Software Engineer,L3,Terminated,86500,1638
+1387,Abigail,Clark,F,1983-08-06,2019-06-27,D05,L08,Program Manager,L4,Active,122500,1095
+1388,Isabella,Martinez,F,2003-05-13,2020-12-19,D06,L05,Content Strategist,L3,Active,77500,1616
+1389,Grace,Miller,F,1988-04-07,2024-04-22,D08,L06,Legal Manager,L4,Active,100000,1232
+1390,Evelyn,Thompson,F,1992-09-25,2020-07-10,D03,L01,Finance Analyst,L1,Terminated,51000,1531
+1391,Amelia,Johnson,F,1990-06-23,2016-07-26,D06,L04,Marketing Analyst,L1,Active,61000,1161
+1392,Elijah,Perez,M,1971-05-16,2018-09-17,D06,L08,Content Strategist,L3,Active,90000,1092
+1393,Daniel,Garcia,M,1981-08-08,2024-05-25,D02,L05,Data Analyst,L1,Active,51500,1015
+1394,Amelia,Perez,F,1979-04-11,2019-01-07,D07,L01,Sales Manager,L4,Terminated,116500,1099
+1395,Chloe,Robinson,F,1975-12-08,2023-04-05,D03,L01,Finance Analyst,L1,Active,54500,1121
+1396,Jackson,Lewis,M,1986-11-21,2025-07-20,D06,L08,Marketing Analyst,L1,Active,61500,1161
+1397,Carter,Brown,M,1970-05-01,2021-09-26,D06,L05,SEO Specialist,L2,Active,60000,1616
+1398,Henry,Lee,M,1984-08-02,2025-08-29,D05,L05,Operations Manager,L3,Terminated,95500,1387
+1399,Benjamin,Jones,M,1993-03-16,2024-08-01,D04,L01,Software Engineer,L3,Active,94000,1551
+1400,Michael,Perez,M,1976-04-11,2024-02-02,D01,L08,HR Director,L5,Active,146500,
+1401,Matthew,White,M,1971-08-02,2022-07-16,D10,L04,Customer Success Specialist,L2,Active,75000,1615
+1402,Daniel,Taylor,M,1983-06-20,2025-06-24,D03,L03,Senior Finance Analyst,L2,Active,66000,1531
+1403,Abigail,Lee,F,1974-01-03,2018-06-29,D06,L04,Content Strategist,L3,Active,85500,1646
+1404,Henry,Jackson,M,1983-03-11,2021-03-14,D02,L08,Data Analyst,L1,Active,47000,1004
+1405,Benjamin,Taylor,M,1975-05-18,2025-09-23,D07,L05,Account Executive,L2,Terminated,62500,1099
+1406,Charlotte,Hernandez,F,1988-05-10,2022-05-21,D08,L03,Compliance Analyst,L2,Active,60500,1190
+1407,Michael,Lee,M,1977-12-07,2019-07-07,D01,L01,HR Specialist,L2,Active,63000,1243
+1408,Chloe,Sanchez,F,2004-04-02,2024-09-28,D02,L03,BI Developer,L3,Active,87500,1015
+1409,David,Gonzalez,M,1970-03-18,2016-06-03,D09,L04,Sourcing Specialist,L3,Terminated,85000,1038
+1410,Olivia,Perez,F,1970-03-09,2023-01-10,D04,L04,Software Engineer,L3,Active,79000,1305
+1411,Luna,Taylor,F,1996-05-28,2019-06-07,D03,L02,Finance Manager,L4,Active,104000,1491
+1412,Joseph,Martin,M,1993-07-06,2019-10-15,D07,L03,Account Executive,L2,Terminated,69000,1675
+1413,Mia,Robinson,F,1988-02-05,2016-03-19,D04,L04,Software Engineer,L3,Active,98000,1571
+1414,Layla,Taylor,F,1977-07-31,2017-05-19,D06,L01,SEO Specialist,L2,Active,75000,1112
+1415,Zoey,Johnson,F,1999-09-11,2017-03-18,D01,L01,HR Analyst,L3,Active,87000,1595
+1416,Scarlett,Rodriguez,F,1991-04-13,2023-11-14,D03,L04,Accounting Analyst,L3,Active,84500,1121
+1417,Elijah,Perez,M,1993-05-04,2019-01-10,D10,L03,Customer Success Specialist,L2,Terminated,74000,1494
+1418,Evelyn,Brown,F,1974-10-08,2021-07-31,D04,L04,Software Engineer,L3,Active,81000,1127
+1419,Jackson,Martinez,M,1977-03-12,2016-06-10,D09,L08,Procurement Manager,L4,Active,110000,1044
+1420,Lucas,Smith,M,1970-07-28,2023-07-14,D02,L02,Analytics Manager,L4,Active,99500,1731
+1421,Aria,Williams,F,2002-06-16,2024-02-11,D02,L05,BI Developer,L3,Active,84000,1005
+1422,Sebastian,Johnson,M,1974-06-24,2025-02-12,D03,L01,Finance Manager,L4,Active,116500,1531
+1423,Jackson,White,M,1975-03-14,2017-01-24,D01,L01,HR Manager,L4,Active,100000,1595
+1424,Daniel,Lewis,M,1989-08-20,2022-12-21,D05,L02,Operations Specialist,L2,Active,61500,1284
+1425,Matthew,Anderson,M,1982-03-12,2025-05-16,D07,L08,Sales Analyst,L3,Active,80000,1059
+1426,Isabella,Thompson,F,2002-08-02,2016-08-28,D03,L02,Senior Finance Analyst,L2,Active,76000,1531
+1427,William,Martin,M,1987-01-13,2024-09-26,D06,L01,Marketing Manager,L4,Terminated,118000,1624
+1428,Chloe,Robinson,F,1991-11-24,2017-04-07,D07,L08,Sales Associate,L1,Active,55000,1675
+1429,Aria,Harris,F,2003-05-11,2022-06-19,D10,L04,Customer Success Director,L5,Active,141500,
+1430,Nora,Perez,F,2002-08-06,2018-10-15,D08,L06,Contract Specialist,L3,Active,79500,1173
+1431,Olivia,Lee,F,1977-01-15,2021-09-01,D08,L08,Legal Manager,L4,Active,110500,1389
+1432,Lucas,Hernandez,M,1982-06-24,2016-07-25,D09,L04,Buyer,L2,Active,65500,1168
+1433,Grace,Anderson,F,1995-09-15,2021-01-09,D02,L08,Senior Data Analyst,L2,Active,73500,1222
+1434,Sophia,Gonzalez,F,1988-06-30,2016-05-26,D09,L01,Procurement Manager,L4,Active,114500,1120
+1435,Joseph,Moore,M,1979-04-13,2023-05-05,D08,L06,Compliance Analyst,L2,Active,65000,1685
+1436,Michael,Moore,M,2004-06-04,2022-12-13,D10,L08,Implementation Analyst,L3,Active,89000,1615
+1437,Sophia,Harris,F,1999-07-23,2018-06-27,D01,L06,HR Specialist,L2,Active,67000,1029
+1438,Elijah,Johnson,M,1977-05-13,2021-07-09,D03,L07,Finance Analyst,L1,Active,51000,1721
+1439,Luna,Miller,F,1990-07-03,2025-03-31,D04,L06,Systems Analyst,L1,Active,48500,1638
+1440,Sebastian,Perez,M,1996-06-08,2021-08-27,D03,L08,Finance Analyst,L1,Active,58500,1746
+1441,Joseph,Harris,M,1977-12-13,2023-10-04,D10,L03,Implementation Analyst,L3,Active,87000,1615
+1442,Joseph,Lewis,M,1987-04-04,2020-09-10,D10,L04,Customer Success Associate,L1,Terminated,54000,1429
+1443,James,Jones,M,1988-07-07,2022-10-03,D09,L05,Procurement Manager,L4,Active,105000,1684
+1444,Charlotte,Miller,F,1997-12-31,2024-01-05,D05,L06,Program Manager,L4,Active,117500,1079
+1445,Aria,Moore,F,2001-02-22,2023-02-21,D06,L02,Content Strategist,L3,Active,93500,1161
+1446,Samuel,Martinez,M,1988-12-12,2025-01-23,D01,L02,HR Coordinator,L1,Active,46500,1482
+1447,Harper,Harris,F,1977-03-21,2019-03-19,D05,L03,Program Manager,L4,Active,104000,1079
+1448,Scarlett,Johnson,F,1986-02-02,2025-02-16,D08,L02,Contract Specialist,L3,Active,92500,1314
+1449,Scarlett,Gonzalez,F,1980-08-28,2021-09-23,D05,L01,Program Manager,L4,Active,120000,1312
+1450,Samuel,Johnson,M,1970-08-01,2024-05-04,D05,L04,Operations Manager,L3,Active,89000,1743
+1451,Ella,Harris,F,1996-05-24,2022-02-16,D10,L04,Implementation Analyst,L3,Terminated,84000,1640
+1452,William,Perez,M,1973-05-05,2018-02-04,D03,L02,Senior Finance Analyst,L2,Active,75500,1531
+1453,James,Garcia,M,1996-03-13,2025-06-27,D05,L01,Operations Specialist,L2,Active,62500,1729
+1454,Isabella,Robinson,F,1984-06-21,2022-09-10,D01,L05,HR Specialist,L2,Active,69000,1710
+1455,Abigail,Taylor,F,1979-11-13,2018-01-23,D09,L02,Sourcing Specialist,L3,Active,92000,1379
+1456,Oliver,Lopez,M,1979-12-04,2025-11-27,D04,L06,Data Engineer,L2,Active,77500,1551
+1457,Samuel,Clark,M,2003-09-27,2023-04-13,D01,L02,HR Analyst,L3,Active,95500,1206
+1458,Emma,Perez,F,1984-05-25,2020-04-11,D02,L07,Data Analyst,L1,Active,45500,1015
+1459,Joseph,Sanchez,M,1992-10-27,2020-12-30,D08,L01,Compliance Analyst,L2,Active,68000,1173
+1460,Sophia,Garcia,F,2004-09-09,2022-01-12,D09,L01,Sourcing Specialist,L3,Active,95000,1217
+1461,Nora,Clark,F,1974-08-30,2018-04-22,D09,L07,Sourcing Specialist,L3,Terminated,96500,1354
+1462,Olivia,Anderson,F,2002-02-27,2019-09-20,D01,L02,HR Coordinator,L1,Active,53000,1243
+1463,Layla,Clark,F,1980-03-18,2018-11-25,D07,L07,Account Executive,L2,Active,68000,1592
+1464,Luna,Perez,F,1975-04-23,2021-12-30,D01,L02,HR Analyst,L3,Active,97000,1372
+1465,Ella,Robinson,F,1992-07-22,2017-03-10,D05,L05,Operations Manager,L3,Active,89000,1284
+1466,Matthew,Clark,M,1999-08-22,2016-05-06,D08,L03,Compliance Analyst,L2,Active,70500,1685
+1467,James,Martinez,M,2000-05-19,2025-12-12,D06,L01,SEO Specialist,L2,Active,61500,1019
+1468,Olivia,Jackson,F,1996-10-06,2020-06-02,D09,L02,Buyer,L2,Active,69000,1619
+1469,Nora,Lewis,F,1998-12-22,2025-07-19,D09,L03,Procurement Analyst,L1,Active,53000,1516
+1470,Sophia,Garcia,F,2000-02-06,2024-12-19,D10,L01,Customer Success Manager,L4,Terminated,112500,1100
+1471,Samuel,Williams,M,1983-01-15,2023-07-14,D02,L05,Data Analyst,L1,Active,60500,1268
+1472,Daniel,Jones,M,2000-02-11,2023-05-08,D04,L02,Data Engineer,L2,Active,64000,1571
+1473,David,Anderson,M,1984-09-23,2022-11-29,D05,L03,Operations Specialist,L2,Active,68000,1384
+1474,William,Smith,M,1984-01-19,2018-10-05,D04,L07,Systems Analyst,L1,Active,55500,1551
+1475,Sebastian,Anderson,M,1986-02-03,2024-09-08,D05,L08,Operations Specialist,L2,Active,77000,1449
+1476,Harper,Ramirez,F,1976-04-12,2022-01-15,D04,L05,Software Engineer,L3,Active,98000,1304
+1477,Olivia,Ramirez,F,1992-10-01,2023-01-31,D01,L07,HR Analyst,L3,Active,76000,1243
+1478,Samuel,Lewis,M,1994-03-18,2021-04-17,D03,L06,Senior Finance Analyst,L2,Terminated,76500,1411
+1479,James,Anderson,M,1992-06-24,2021-09-21,D02,L07,Senior Data Analyst,L2,Active,65500,1268
+1480,Aria,Jones,F,1990-01-06,2017-10-14,D03,L03,Accounting Analyst,L3,Active,86000,1609
+1481,Amelia,Harris,F,1991-11-16,2018-08-07,D02,L05,Senior Data Analyst,L2,Active,64500,1268
+1482,Matthew,Thomas,M,1990-05-24,2025-11-19,D01,L01,HR Director,L5,Active,165000,
+1483,Henry,Jackson,M,1994-06-02,2022-05-24,D03,L07,Accounting Analyst,L3,Active,95500,1488
+1484,Aria,Rodriguez,F,1986-11-18,2018-07-01,D09,L07,Buyer,L2,Terminated,73500,1038
+1485,Wyatt,Smith,M,1992-07-06,2025-11-21,D03,L08,Finance Analyst,L1,Active,53500,1746
+1486,Isabella,Garcia,F,1977-01-22,2020-01-23,D10,L02,Implementation Analyst,L3,Active,85500,1090
+1487,Chloe,Perez,F,1991-06-24,2021-05-16,D04,L03,Software Engineer,L3,Active,82500,1638
+1488,Isabella,Jackson,F,1996-07-28,2017-10-21,D03,L01,Finance Manager,L4,Active,100000,1121
+1489,William,Taylor,M,1988-03-09,2022-09-20,D10,L01,Customer Success Manager,L4,Active,121000,1359
+1490,Oliver,Miller,M,1990-02-24,2022-10-20,D08,L08,Legal Assistant,L1,Active,49500,1265
+1491,Zoey,Perez,F,1992-11-30,2018-12-19,D03,L06,Finance Manager,L4,Active,97000,1746
+1492,Luna,Gonzalez,F,1975-12-07,2017-03-20,D01,L04,HR Specialist,L2,Terminated,71000,1372
+1493,Zoey,Brown,F,1977-12-16,2021-05-03,D10,L01,Customer Success Manager,L4,Active,119000,1429
+1494,Ava,Thomas,F,1999-07-31,2017-06-17,D10,L01,Customer Success Manager,L4,Active,115500,1489
+1495,Joseph,Wilson,M,1986-08-13,2025-10-23,D01,L07,HR Coordinator,L1,Active,57000,1595
+1496,Carter,Sanchez,M,2003-04-04,2024-07-16,D10,L02,Customer Success Specialist,L2,Active,65000,1100
+1497,Evelyn,Martin,F,1994-05-23,2020-07-31,D05,L04,Operations Analyst,L1,Active,45000,1444
+1498,Aria,Smith,F,1986-10-28,2023-05-05,D04,L06,Data Engineer,L2,Active,71500,1304
+1499,Henry,Ramirez,M,1994-01-18,2020-09-30,D10,L06,Implementation Analyst,L3,Terminated,87500,1494
+1500,Nora,Moore,F,1995-01-05,2021-05-30,D03,L06,Senior Finance Analyst,L2,Active,67500,1531
+1501,Matthew,White,M,1976-03-12,2025-08-03,D02,L04,Senior Data Analyst,L2,Active,63000,1004
+1502,Charlotte,Taylor,F,1987-12-20,2024-10-24,D06,L01,Marketing Analyst,L1,Terminated,45000,1646
+1503,Isabella,Thomas,F,1996-12-04,2020-11-18,D02,L02,Data Analyst,L1,Active,46000,1254
+1504,Matthew,Martin,M,1999-06-08,2021-11-04,D05,L01,Operations Director,L5,Active,160500,
+1505,Sebastian,Smith,M,1979-01-18,2025-07-15,D09,L05,Procurement Analyst,L1,Active,61000,1434
+1506,Zoey,Garcia,F,2000-03-27,2016-05-27,D06,L04,Content Strategist,L3,Terminated,77500,1092
+1507,Matthew,Lopez,M,2000-01-15,2020-06-06,D07,L04,Account Executive,L2,Active,60000,1099
+1508,Scarlett,Martinez,F,2002-07-29,2025-04-21,D09,L06,Buyer,L2,Active,65000,1434
+1509,Grace,Robinson,F,1988-02-14,2022-06-12,D01,L05,HR Coordinator,L1,Active,47000,1206
+1510,Michael,Brown,M,1993-01-09,2018-11-21,D09,L05,Sourcing Specialist,L3,Terminated,93000,1217
+1511,Lucas,Harris,M,1985-03-28,2024-09-11,D08,L08,Legal Manager,L4,Terminated,110000,1431
+1512,Harper,Williams,F,1987-03-02,2023-02-08,D04,L04,Software Engineer,L3,Active,86000,1638
+1513,Harper,Davis,F,1982-11-20,2017-01-15,D07,L06,Sales Associate,L1,Terminated,60000,1183
+1514,Daniel,Miller,M,1995-09-26,2019-01-07,D03,L04,Senior Finance Analyst,L2,Active,65500,1531
+1515,Benjamin,Davis,M,1979-02-05,2025-05-12,D04,L06,Systems Analyst,L1,Active,47500,1127
+1516,Wyatt,Smith,M,2004-04-13,2025-08-11,D09,L01,Procurement Manager,L4,Active,105000,1419
+1517,Carter,Ramirez,M,1982-04-29,2021-07-03,D03,L05,Senior Finance Analyst,L2,Active,62000,1269
+1518,Aria,Sanchez,F,1988-12-25,2021-05-13,D09,L01,Buyer,L2,Active,63500,1619
+1519,Elijah,Thompson,M,1993-03-31,2021-02-27,D06,L01,Marketing Analyst,L1,Active,48000,1734
+1520,Daniel,Martin,M,1981-08-25,2018-02-05,D09,L05,Procurement Analyst,L1,Active,55500,1569
+1521,William,Thomas,M,1989-01-06,2018-05-12,D07,L06,Account Executive,L2,Active,72000,1183
+1522,Layla,Jones,F,1995-11-01,2023-09-10,D04,L02,Software Engineer,L3,Active,92500,1638
+1523,Matthew,Miller,M,1976-07-17,2024-12-20,D03,L08,Accounting Analyst,L3,Active,90500,1531
+1524,Aria,Moore,F,2002-04-28,2019-07-17,D08,L05,Legal Assistant,L1,Terminated,46500,1173
+1525,Elijah,Thompson,M,1977-04-30,2016-09-02,D04,L05,Data Engineer,L2,Active,72000,1304
+1526,Henry,Lopez,M,1986-03-01,2022-04-14,D09,L05,Buyer,L2,Active,69000,1419
+1527,Layla,Jackson,F,1999-02-25,2023-04-12,D09,L03,Procurement Director,L5,Active,140500,
+1528,Sebastian,Lewis,M,1973-07-08,2020-04-09,D10,L05,Customer Success Specialist,L2,Terminated,63000,1615
+1529,Jackson,Lee,M,1997-06-20,2022-05-30,D07,L02,Sales Associate,L1,Active,55000,1059
+1530,Alexander,Thompson,M,1981-12-31,2022-10-15,D07,L05,Sales Manager,L4,Active,125000,1183
+1531,Carter,Taylor,M,1990-03-14,2020-08-22,D03,L03,Finance Manager,L4,Active,102500,1609
+1532,Oliver,Miller,M,1977-06-27,2020-06-14,D02,L02,Data Analyst,L1,Terminated,46500,1268
+1533,Luna,Taylor,F,2004-04-25,2016-12-06,D02,L05,BI Developer,L3,Active,87000,1731
+1534,Lucas,Davis,M,2003-02-01,2019-03-09,D08,L03,Legal Assistant,L1,Active,45500,1170
+1535,Ella,Ramirez,F,1984-08-03,2025-09-09,D08,L08,Associate Counsel,L5,Active,137000,
+1536,James,Thompson,M,1994-03-11,2017-12-26,D10,L08,Implementation Analyst,L3,Active,93000,1090
+1537,Joseph,Lee,M,1998-09-09,2021-12-26,D05,L06,Operations Specialist,L2,Active,60500,1449
+1538,Alexander,Lopez,M,1988-06-28,2018-11-30,D03,L05,Finance Analyst,L1,Active,49000,1411
+1539,Alexander,Thomas,M,1994-01-02,2016-02-04,D08,L08,Compliance Analyst,L2,Active,67000,1431
+1540,Olivia,Moore,F,1986-10-05,2018-02-11,D07,L07,Account Executive,L2,Active,70000,1675
+1541,Lucas,Rodriguez,M,1973-07-21,2020-09-25,D04,L05,Data Engineer,L2,Active,66500,1304
+1542,Benjamin,Ramirez,M,1973-01-26,2018-01-17,D03,L05,Finance Analyst,L1,Active,59000,1121
+1543,Wyatt,Thomas,M,1978-06-04,2019-08-06,D01,L03,HR Coordinator,L1,Active,50500,1372
+1544,Evelyn,Rodriguez,F,1975-08-11,2024-01-08,D08,L01,Legal Assistant,L1,Active,60500,1232
+1545,Abigail,Wilson,F,1983-12-23,2024-10-23,D08,L06,Compliance Analyst,L2,Active,68500,1265
+1546,Isabella,Johnson,F,1981-12-15,2024-09-12,D07,L02,Account Executive,L2,Active,66000,1183
+1547,Liam,Brown,M,2004-06-16,2024-01-06,D04,L07,Software Engineer,L3,Active,76000,1571
+1548,Grace,White,F,2004-08-01,2017-01-19,D09,L04,Buyer,L2,Active,67500,1062
+1549,William,Lee,M,2002-09-01,2016-06-21,D09,L02,Procurement Analyst,L1,Active,51000,1120
+1550,Noah,Ramirez,M,1999-11-28,2018-06-11,D02,L04,BI Developer,L3,Active,80000,1015
+1551,Carter,Brown,M,1987-10-03,2024-11-06,D04,L01,Technology Director,L5,Active,164000,
+1552,Wyatt,Jones,M,1986-08-29,2024-08-23,D02,L04,Data Analyst,L1,Active,55500,1222
+1553,Emma,Lopez,F,1998-11-30,2017-09-22,D09,L02,Procurement Analyst,L1,Active,56000,1684
+1554,Benjamin,Smith,M,2000-12-01,2020-03-27,D06,L03,Marketing Analyst,L1,Active,59000,1112
+1555,Samuel,Thompson,M,1991-12-26,2018-02-16,D10,L03,Customer Success Specialist,L2,Active,72500,1640
+1556,Wyatt,Robinson,M,1994-11-16,2017-10-18,D02,L03,Senior Data Analyst,L2,Active,75000,1420
+1557,Sebastian,Smith,M,2004-10-21,2023-02-26,D09,L07,Sourcing Specialist,L3,Terminated,94500,1443
+1558,Wyatt,Davis,M,1984-05-21,2024-02-01,D02,L07,Data Analyst,L1,Active,49500,1731
+1559,Michael,Wilson,M,1998-10-01,2019-08-12,D02,L02,Senior Data Analyst,L2,Active,62000,1731
+1560,Emma,Miller,F,1974-10-20,2021-06-11,D04,L02,Systems Analyst,L1,Active,57000,1638
+1561,Joseph,Martin,M,2001-06-17,2022-08-14,D05,L01,Operations Specialist,L2,Active,60000,1095
+1562,Charlotte,Lee,F,1992-01-17,2025-05-01,D02,L08,BI Developer,L3,Active,92500,1254
+1563,Daniel,Sanchez,M,2001-10-11,2016-08-26,D10,L05,Customer Success Specialist,L2,Active,67500,1351
+1564,Charlotte,Taylor,F,1974-05-11,2017-02-18,D04,L07,Systems Analyst,L1,Active,52500,1638
+1565,Scarlett,White,F,1995-01-14,2020-08-27,D02,L06,BI Developer,L3,Active,88500,1268
+1566,Mia,Sanchez,F,1978-02-03,2022-03-02,D07,L06,Sales Analyst,L3,Active,94000,1123
+1567,Daniel,Lewis,M,1984-02-20,2022-03-03,D06,L06,SEO Specialist,L2,Active,68000,1161
+1568,Layla,Moore,F,1979-08-06,2020-03-16,D09,L05,Buyer,L2,Active,70500,1062
+1569,Emma,Martinez,F,1996-09-21,2016-03-07,D09,L03,Procurement Director,L5,Active,139000,
+1570,Charlotte,Ramirez,F,1984-02-16,2016-03-29,D05,L03,Operations Analyst,L1,Active,49500,1384
+1571,Harper,Lopez,F,1996-02-12,2018-10-20,D04,L05,Engineering Manager,L4,Active,107500,1305
+1572,Ava,White,F,1984-07-25,2024-11-21,D08,L03,Compliance Analyst,L2,Terminated,76000,1190
+1573,Zoey,Lee,F,1983-06-23,2016-06-02,D10,L07,Customer Success Associate,L1,Active,55500,1493
+1574,Jackson,Wilson,M,1975-05-29,2025-10-02,D04,L01,Software Engineer,L3,Active,76500,1551
+1575,Joseph,Johnson,M,1984-04-28,2022-01-20,D10,L03,Customer Success Specialist,L2,Active,62500,1640
+1576,Luna,Anderson,F,2003-10-09,2022-09-03,D10,L02,Customer Success Associate,L1,Active,57500,1359
+1577,Isabella,Hernandez,F,1973-09-14,2021-05-03,D10,L01,Customer Success Specialist,L2,Active,70500,1090
+1578,James,Harris,M,1976-01-19,2021-05-23,D09,L04,Buyer,L2,Active,64000,1038
+1579,Amelia,Williams,F,1981-12-11,2024-09-16,D07,L06,Sales Analyst,L3,Active,78500,1653
+1580,Jackson,Lopez,M,1985-08-16,2018-02-19,D06,L06,Content Strategist,L3,Active,84500,1161
+1581,Ella,Martin,F,1989-11-02,2022-12-27,D03,L08,Finance Analyst,L1,Active,51000,1269
+1582,James,Harris,M,2002-09-05,2025-07-24,D02,L02,BI Developer,L3,Active,94500,1731
+1583,Evelyn,Smith,F,1985-05-26,2023-10-12,D02,L05,Senior Data Analyst,L2,Active,64500,1222
+1584,Charlotte,Moore,F,1993-06-22,2024-05-31,D05,L08,Operations Manager,L3,Terminated,97000,1284
+1585,Luna,Jackson,F,1999-10-07,2021-11-27,D01,L05,HR Coordinator,L1,Active,53500,1710
+1586,Grace,Lee,F,1970-05-17,2016-09-29,D07,L05,Sales Analyst,L3,Terminated,86500,1068
+1587,Olivia,Martinez,F,1999-02-17,2020-05-02,D04,L07,Data Engineer,L2,Active,68000,1127
+1588,Wyatt,Moore,M,1973-12-13,2018-02-02,D04,L08,Data Engineer,L2,Active,59000,1551
+1589,Aria,Martinez,F,1984-12-18,2021-06-29,D07,L03,Sales Associate,L1,Active,56000,1655
+1590,Lucas,Taylor,M,1982-05-17,2025-02-07,D01,L05,HR Manager,L4,Terminated,121000,1372
+1591,Scarlett,Rodriguez,F,1980-02-13,2017-09-13,D06,L07,Content Strategist,L3,Active,87000,1616
+1592,Nora,Davis,F,1995-09-13,2017-09-17,D07,L05,Sales Manager,L4,Active,112000,1068
+1593,Charlotte,Lee,F,1976-03-20,2022-07-07,D09,L04,Procurement Manager,L4,Active,117500,1062
+1594,Nora,Robinson,F,2004-07-17,2017-08-17,D10,L03,Customer Success Specialist,L2,Active,61500,1489
+1595,Abigail,Clark,F,1976-07-12,2024-02-26,D01,L06,HR Manager,L4,Active,108000,1110
+1596,Sebastian,White,M,1998-07-27,2024-04-12,D05,L03,Operations Manager,L3,Active,80500,1447
+1597,Zoey,Martin,F,1981-12-21,2022-10-16,D10,L04,Implementation Analyst,L3,Active,75500,1100
+1598,Oliver,Thompson,M,2004-12-24,2021-05-06,D03,L08,Accounting Analyst,L3,Active,87000,1121
+1599,David,Jones,M,1977-05-07,2018-03-02,D04,L01,Data Engineer,L2,Terminated,66500,1638
+1600,Lucas,White,M,2000-02-12,2018-04-10,D04,L02,Systems Analyst,L1,Terminated,59000,1571
+1601,Michael,Ramirez,M,1990-07-11,2025-12-14,D04,L07,Data Engineer,L2,Active,70000,1551
+1602,Matthew,Martin,M,2003-04-22,2022-05-31,D10,L01,Customer Success Specialist,L2,Active,59000,1494
+1603,Aria,Moore,F,1987-09-30,2024-03-30,D01,L07,HR Specialist,L2,Active,59500,1595
+1604,Evelyn,Anderson,F,1987-11-09,2025-12-01,D05,L05,Operations Specialist,L2,Active,77500,1387
+1605,Aria,Lewis,F,1976-05-19,2021-03-13,D08,L02,Contract Specialist,L3,Active,93500,1173
+1606,Luna,Wilson,F,1984-07-05,2021-01-20,D01,L03,HR Specialist,L2,Terminated,64000,1206
+1607,Oliver,Rodriguez,M,1984-07-15,2023-10-04,D03,L02,Finance Analyst,L1,Active,56500,1422
+1608,Aria,Thompson,F,1987-03-25,2024-02-25,D09,L03,Buyer,L2,Active,63000,1354
+1609,Carter,Ramirez,M,1999-08-02,2025-09-03,D03,L03,Finance Manager,L4,Active,117500,1488
+1610,Nora,Martinez,F,1983-11-20,2024-03-09,D08,L05,Contract Specialist,L3,Active,79000,1265
+1611,Olivia,Martin,F,2004-05-02,2018-11-02,D01,L08,HR Specialist,L2,Active,58000,1710
+1612,Lucas,Miller,M,1996-05-31,2023-05-25,D08,L08,Compliance Analyst,L2,Active,77000,1431
+1613,Amelia,Lewis,F,1994-07-21,2019-02-13,D10,L04,Customer Success Associate,L1,Active,56000,1493
+1614,Isabella,Ramirez,F,1971-06-16,2023-06-25,D10,L05,Customer Success Specialist,L2,Active,61000,1351
+1615,William,Garcia,M,2000-02-24,2019-03-10,D10,L03,Customer Success Director,L5,Active,143000,
+1616,Ava,Harris,F,1983-06-05,2019-08-15,D06,L07,Marketing Manager,L4,Active,121500,1161
+1617,Evelyn,Thomas,F,1976-01-14,2017-05-14,D05,L06,Operations Specialist,L2,Active,64500,1743
+1618,Sophia,Jackson,F,2002-09-25,2023-01-20,D09,L02,Buyer,L2,Active,67000,1354
+1619,Wyatt,Ramirez,M,1984-03-13,2018-11-29,D09,L06,Procurement Manager,L4,Active,110500,1354
+1620,David,Sanchez,M,1978-01-26,2025-11-28,D10,L04,Implementation Analyst,L3,Terminated,75000,1429
+1621,Olivia,Anderson,F,1998-01-21,2024-12-07,D02,L04,BI Developer,L3,Terminated,88000,1222
+1622,Abigail,Lopez,F,1995-02-20,2025-01-14,D04,L01,Software Engineer,L3,Active,83000,1551
+1623,Evelyn,Martinez,F,1992-09-23,2022-03-02,D06,L01,Marketing Analyst,L1,Active,57500,1112
+1624,Mia,Miller,F,1984-10-29,2025-05-08,D06,L08,Marketing Manager,L4,Active,115500,1161
+1625,Chloe,Jones,F,1998-02-19,2021-03-01,D09,L06,Buyer,L2,Active,59500,1168
+1626,Carter,White,M,2000-06-03,2019-07-16,D09,L01,Procurement Analyst,L1,Active,56000,1038
+1627,Isabella,Rodriguez,F,1971-05-26,2019-10-21,D07,L03,Account Executive,L2,Active,77000,1123
+1628,Evelyn,Thompson,F,1984-02-09,2023-12-17,D01,L05,HR Specialist,L2,Active,65500,1243
+1629,Sebastian,Clark,M,1983-07-30,2018-06-04,D09,L05,Procurement Analyst,L1,Active,46000,1379
+1630,Ava,Anderson,F,1992-09-12,2016-04-12,D08,L03,Legal Assistant,L1,Terminated,61500,1685
+1631,Michael,Jones,M,2004-07-08,2025-10-10,D02,L03,Data Analyst,L1,Active,57000,1731
+1632,Olivia,Martinez,F,1971-12-23,2023-09-15,D10,L02,Customer Success Specialist,L2,Terminated,61000,1359
+1633,Liam,Jackson,M,2004-01-10,2019-07-02,D04,L06,Systems Analyst,L1,Active,62000,1305
+1634,Sebastian,Perez,M,1975-04-12,2019-01-21,D03,L03,Finance Analyst,L1,Active,61000,1746
+1635,Charlotte,Moore,F,1985-09-18,2022-02-28,D06,L05,Marketing Analyst,L1,Active,54000,1734
+1636,Mia,Williams,F,1983-12-20,2022-11-16,D06,L08,Marketing Analyst,L1,Active,46500,1092
+1637,Luna,Johnson,F,1973-11-11,2020-10-12,D07,L03,Sales Analyst,L3,Terminated,95000,1042
+1638,Wyatt,Lopez,M,1984-01-07,2019-09-23,D04,L02,Technology Director,L5,Active,149500,
+1639,Ava,Clark,F,2001-05-03,2021-04-02,D02,L08,Senior Data Analyst,L2,Active,72500,1731
+1640,Lucas,Davis,M,1976-06-12,2025-08-28,D10,L05,Customer Success Manager,L4,Active,117000,1351
+1641,Michael,Anderson,M,1991-11-14,2016-05-03,D02,L08,Data Analyst,L1,Active,50000,1268
+1642,Daniel,Martin,M,1995-10-12,2017-06-05,D09,L02,Buyer,L2,Active,61000,1527
+1643,Samuel,Lee,M,1973-03-08,2024-11-19,D05,L08,Operations Specialist,L2,Active,77500,1449
+1644,Scarlett,Garcia,F,1991-08-22,2020-04-21,D02,L06,Data Analyst,L1,Active,58500,1222
+1645,Carter,Sanchez,M,1985-05-08,2022-02-08,D04,L03,Software Engineer,L3,Active,97500,1638
+1646,Elijah,Jackson,M,1996-09-27,2021-03-11,D06,L02,Marketing Manager,L4,Active,107500,1161
+1647,Zoey,Brown,F,2000-10-01,2025-02-16,D10,L07,Customer Success Specialist,L2,Active,59500,1493
+1648,Charlotte,Clark,F,1976-03-26,2025-12-13,D10,L01,Implementation Analyst,L3,Active,89000,1640
+1649,Matthew,Martin,M,1995-12-04,2021-01-05,D04,L04,Software Engineer,L3,Active,93000,1305
+1650,Jackson,Thompson,M,1985-06-11,2016-12-31,D10,L01,Implementation Analyst,L3,Active,79000,1100
+1651,Noah,Lopez,M,1994-08-15,2016-08-05,D01,L06,HR Coordinator,L1,Active,45500,1029
+1652,Nora,Thompson,F,1996-06-22,2020-06-02,D06,L07,SEO Specialist,L2,Active,64500,1019
+1653,Chloe,Jones,F,1978-06-11,2022-03-25,D07,L06,Sales Manager,L4,Active,122500,1042
+1654,Isabella,Smith,F,1973-03-21,2023-04-09,D01,L03,HR Analyst,L3,Active,88500,1260
+1655,Ava,Jones,F,1998-10-23,2025-01-14,D07,L08,Sales Manager,L4,Active,124500,1099
+1656,Wyatt,Garcia,M,1990-05-20,2021-09-17,D07,L08,Account Executive,L2,Active,71500,1592
+1657,Layla,Thomas,F,2002-10-15,2018-08-27,D09,L05,Buyer,L2,Active,69500,1516
+1658,Emma,Jackson,F,1991-09-05,2023-11-27,D06,L02,SEO Specialist,L2,Terminated,60500,1019
+1659,Aria,Ramirez,F,2003-09-02,2024-09-25,D05,L08,Operations Specialist,L2,Active,77500,1072
+1660,Amelia,Thomas,F,1998-04-16,2024-04-25,D02,L05,BI Developer,L3,Terminated,92000,1254
+1661,Chloe,Anderson,F,1992-12-30,2021-04-05,D10,L06,Customer Success Specialist,L2,Terminated,67000,1615
+1662,William,Johnson,M,2001-03-06,2022-09-13,D05,L05,Operations Analyst,L1,Active,50000,1447
+1663,Evelyn,Sanchez,F,2003-01-29,2023-01-01,D01,L05,HR Specialist,L2,Active,60000,1372
+1664,Henry,Jones,M,1997-08-16,2019-02-24,D05,L05,Operations Analyst,L1,Active,50500,1284
+1665,Grace,Lopez,F,1977-11-13,2018-12-06,D04,L08,Systems Analyst,L1,Active,46000,1551
+1666,Oliver,Jones,M,1996-09-18,2025-03-19,D03,L08,Accounting Analyst,L3,Active,87000,1491
+1667,Grace,White,F,1998-08-08,2017-11-16,D04,L06,Systems Analyst,L1,Active,48500,1304
+1668,Mia,Anderson,F,1987-11-21,2021-05-04,D05,L08,Operations Manager,L3,Active,92000,1444
+1669,Luna,Perez,F,2001-08-26,2020-05-16,D08,L05,Legal Assistant,L1,Terminated,45000,1170
+1670,Sebastian,Gonzalez,M,2000-06-08,2019-07-17,D09,L01,Procurement Analyst,L1,Active,56000,1217
+1671,Wyatt,Robinson,M,1999-04-02,2025-08-16,D05,L06,Operations Analyst,L1,Active,53000,1284
+1672,Sebastian,Harris,M,2000-04-16,2024-05-26,D04,L04,Data Engineer,L2,Active,63500,1304
+1673,Samuel,Smith,M,2000-03-07,2016-02-04,D02,L01,Senior Data Analyst,L2,Active,72000,1731
+1674,Lucas,White,M,1982-09-16,2018-10-28,D04,L01,Systems Analyst,L1,Active,51500,1305
+1675,Sophia,Williams,F,1997-02-15,2017-06-16,D07,L03,Sales Manager,L4,Active,103000,1592
+1676,Sebastian,Perez,M,1973-05-25,2023-03-01,D08,L05,Contract Specialist,L3,Active,96000,1190
+1677,Henry,Garcia,M,1973-04-27,2019-02-09,D01,L07,HR Specialist,L2,Terminated,66000,1029
+1678,William,Anderson,M,1973-02-11,2021-07-07,D04,L07,Systems Analyst,L1,Active,49500,1305
+1679,Benjamin,Martin,M,1998-11-10,2017-03-11,D08,L05,Legal Assistant,L1,Active,53000,1535
+1680,Liam,Lewis,M,1992-04-29,2017-09-01,D01,L01,HR Analyst,L3,Active,97000,1372
+1681,Matthew,Jackson,M,1970-03-02,2021-10-12,D08,L08,Compliance Analyst,L2,Terminated,60000,1190
+1682,Olivia,Gonzalez,F,2000-12-01,2025-03-04,D08,L02,Compliance Analyst,L2,Terminated,69000,1265
+1683,Alexander,Gonzalez,M,1972-06-23,2023-02-02,D02,L06,Senior Data Analyst,L2,Terminated,60500,1005
+1684,Alexander,Lee,M,1979-02-10,2017-12-24,D09,L01,Procurement Director,L5,Active,139000,
+1685,Elijah,Lee,M,2000-11-24,2020-01-11,D08,L02,Legal Manager,L4,Active,101000,1314
+1686,Emma,Miller,F,1971-02-20,2024-01-27,D10,L04,Customer Success Specialist,L2,Active,75000,1090
+1687,David,Moore,M,1990-02-26,2016-03-08,D01,L06,HR Coordinator,L1,Active,46000,1110
+1688,Elijah,Miller,M,1999-05-01,2023-06-26,D09,L08,Procurement Director,L5,Terminated,154000,
+1689,Layla,Davis,F,1973-03-26,2016-05-31,D03,L08,Accounting Analyst,L3,Active,94500,1609
+1690,Amelia,Thompson,F,1999-02-07,2017-06-18,D01,L03,HR Analyst,L3,Terminated,78000,1243
+1691,Wyatt,Garcia,M,1996-07-06,2016-09-18,D02,L02,Senior Data Analyst,L2,Active,65000,1268
+1692,Charlotte,Wilson,F,1985-02-18,2025-02-05,D07,L06,Sales Associate,L1,Active,62000,1530
+1693,Abigail,Clark,F,1979-07-26,2024-07-27,D01,L03,HR Specialist,L2,Active,62500,1243
+1694,William,Thompson,M,1986-08-05,2022-03-16,D03,L08,Finance Analyst,L1,Active,49000,1488
+1695,Zoey,Gonzalez,F,2004-11-19,2017-10-08,D01,L08,HR Coordinator,L1,Active,47500,1482
+1696,Jackson,Thompson,M,2004-08-27,2021-05-03,D03,L04,Finance Analyst,L1,Active,59000,1488
+1697,Lucas,Garcia,M,1997-05-22,2023-10-04,D01,L03,HR Analyst,L3,Active,77500,1423
+1698,Daniel,Wilson,M,1970-03-16,2022-04-03,D04,L04,Systems Analyst,L1,Active,48000,1305
+1699,Samuel,Taylor,M,1979-11-02,2021-03-16,D04,L05,Systems Analyst,L1,Active,49500,1551
+1700,David,Garcia,M,1977-03-02,2023-07-07,D01,L01,HR Analyst,L3,Active,88500,1110
+1701,Michael,Martin,M,2004-01-08,2021-01-30,D01,L02,HR Analyst,L3,Terminated,80500,1260
+1702,Olivia,Thomas,F,1993-02-05,2017-04-20,D02,L04,BI Developer,L3,Active,85000,1731
+1703,Benjamin,White,M,2000-05-12,2019-08-27,D04,L02,Data Engineer,L2,Active,71000,1304
+1704,Luna,Lewis,F,1979-11-25,2016-10-28,D08,L08,Legal Assistant,L1,Active,51500,1535
+1705,William,Gonzalez,M,1986-10-03,2017-07-12,D08,L04,Contract Specialist,L3,Terminated,81000,1431
+1706,James,Johnson,M,2001-01-19,2022-05-18,D01,L05,HR Coordinator,L1,Terminated,59500,1009
+1707,William,Harris,M,1985-05-31,2018-06-19,D05,L03,Operations Manager,L3,Active,94500,1282
+1708,Layla,Moore,F,1980-04-21,2016-12-20,D07,L08,Sales Manager,L4,Active,110000,1068
+1709,Henry,Smith,M,2002-09-30,2020-10-19,D04,L04,Data Engineer,L2,Active,76500,1127
+1710,Layla,Lewis,F,1970-03-25,2020-09-07,D01,L01,HR Director,L5,Active,152000,
+1711,Nora,Taylor,F,1987-09-09,2021-05-17,D02,L08,Senior Data Analyst,L2,Active,58000,1222
+1712,Benjamin,Jones,M,1986-01-29,2019-04-26,D04,L02,Systems Analyst,L1,Active,50000,1304
+1713,Carter,White,M,1996-03-07,2016-04-09,D08,L08,Contract Specialist,L3,Terminated,87500,1170
+1714,Ella,Lee,F,1990-10-30,2023-11-23,D01,L02,HR Specialist,L2,Active,74500,1400
+1715,Evelyn,Wilson,F,2003-10-10,2019-01-10,D10,L04,Implementation Analyst,L3,Active,85500,1429
+1716,Aria,Robinson,F,2000-04-06,2020-01-30,D01,L02,HR Specialist,L2,Active,59000,1110
+1717,Daniel,Garcia,M,1999-01-28,2022-04-07,D02,L04,Data Analyst,L1,Active,62000,1731
+1718,Chloe,White,F,2003-09-30,2022-07-04,D04,L04,Data Engineer,L2,Terminated,74000,1551
+1719,Henry,Johnson,M,1972-11-04,2020-03-07,D06,L08,SEO Specialist,L2,Active,61500,1092
+1720,Samuel,Perez,M,1993-11-26,2019-04-12,D08,L06,Contract Specialist,L3,Terminated,77000,1431
+1721,Grace,Williams,F,1973-08-06,2020-05-19,D03,L05,Finance Director,L5,Active,130500,
+1722,Elijah,Thompson,M,1976-08-21,2021-07-25,D03,L04,Senior Finance Analyst,L2,Active,67000,1121
+1723,Samuel,Robinson,M,1975-12-04,2021-04-25,D06,L07,SEO Specialist,L2,Active,67000,1734
+1724,Ava,Smith,F,1980-06-03,2025-05-12,D09,L06,Buyer,L2,Active,68000,1516
+1725,Carter,Perez,M,2001-04-05,2021-12-11,D09,L08,Buyer,L2,Active,67500,1619
+1726,Harper,Davis,F,1991-09-21,2020-03-03,D05,L01,Operations Analyst,L1,Active,50000,1387
+1727,Scarlett,Martinez,F,1978-03-06,2017-12-19,D03,L03,Finance Analyst,L1,Active,55000,1609
+1728,Grace,Rodriguez,F,1986-08-01,2018-01-25,D04,L01,Software Engineer,L3,Terminated,79500,1127
+1729,Sebastian,Moore,M,1977-04-17,2021-12-25,D05,L02,Program Manager,L4,Active,110500,1504
+1730,Grace,Robinson,F,1984-05-13,2017-10-01,D01,L06,HR Analyst,L3,Active,84000,1110
+1731,Layla,White,F,1989-10-31,2019-10-19,D02,L08,Analytics Manager,L4,Active,112500,1004
+1732,Evelyn,Smith,F,1988-01-07,2022-12-04,D04,L08,Data Engineer,L2,Active,77000,1305
+1733,Layla,Taylor,F,1979-12-19,2024-10-05,D05,L04,Operations Analyst,L1,Active,59000,1079
+1734,Aria,Gonzalez,F,1978-09-21,2021-07-01,D06,L01,Marketing Manager,L4,Active,99500,1092
+1735,Daniel,Gonzalez,M,1986-09-22,2016-02-19,D05,L06,Operations Specialist,L2,Terminated,75500,1743
+1736,Charlotte,White,F,1989-12-05,2024-04-25,D07,L08,Account Executive,L2,Active,71500,1123
+1737,James,Clark,M,1996-05-04,2022-09-15,D02,L03,Data Analyst,L1,Active,61500,1015
+1738,Oliver,Robinson,M,1996-06-30,2024-06-24,D07,L02,Sales Associate,L1,Active,53500,1068
+1739,William,Moore,M,1990-09-24,2023-12-19,D10,L03,Customer Success Associate,L1,Active,54000,1615
+1740,Noah,Clark,M,1983-07-19,2025-05-11,D10,L05,Customer Success Specialist,L2,Active,65000,1429
+1741,Olivia,Jones,F,1981-10-13,2019-05-14,D08,L02,Contract Specialist,L3,Terminated,88000,1685
+1742,Chloe,Robinson,F,2000-11-08,2023-03-26,D04,L01,Systems Analyst,L1,Active,47000,1638
+1743,Carter,Thomas,M,1995-05-16,2020-11-21,D05,L08,Operations Director,L5,Active,143500,
+1744,Harper,Garcia,F,1996-02-03,2016-08-27,D03,L06,Senior Finance Analyst,L2,Active,69000,1746
+1745,Emma,Rodriguez,F,1986-03-15,2020-09-14,D06,L01,SEO Specialist,L2,Active,60000,1161
+1746,Mia,Harris,F,1974-03-29,2022-09-18,D03,L06,Finance Manager,L4,Active,116500,1121
+1747,Henry,Perez,M,2001-04-23,2023-09-20,D06,L02,SEO Specialist,L2,Active,62500,1112
+1748,Isabella,Taylor,F,1982-08-16,2020-03-07,D08,L07,Compliance Analyst,L2,Terminated,61000,1389
+1749,Isabella,Taylor,F,1979-12-02,2025-04-29,D04,L02,Data Engineer,L2,Terminated,61500,1127
+1750,Olivia,Thomas,F,1985-08-15,2019-06-30,D06,L03,Marketing Manager,L4,Terminated,114000,1161

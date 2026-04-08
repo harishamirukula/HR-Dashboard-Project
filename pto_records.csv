@@ -1,0 +1,2524 @@
+EmployeeID,PTODate,PTOHours,LeaveType
+1001,2025-04-23,4,Personal
+1001,2025-11-29,16,Personal
+1001,2025-01-23,4,Sick
+1001,2025-07-30,8,Floating Holiday
+1001,2025-09-13,4,Floating Holiday
+1002,2025-03-29,8,Vacation
+1002,2025-11-04,8,Bereavement
+1002,2025-12-14,8,Personal
+1002,2025-03-31,8,Bereavement
+1002,2025-02-04,8,Vacation
+1002,2025-11-08,16,Bereavement
+1003,2025-09-19,8,Floating Holiday
+1003,2025-10-28,4,Sick
+1003,2025-01-11,16,Vacation
+1003,2025-06-08,8,Bereavement
+1003,2026-01-23,8,Floating Holiday
+1004,2025-01-31,8,Personal
+1004,2025-09-13,8,Sick
+1005,2025-07-12,8,Vacation
+1005,2025-05-02,16,Bereavement
+1005,2026-01-14,8,Sick
+1007,2025-06-12,4,Floating Holiday
+1007,2026-02-10,8,Personal
+1007,2026-01-20,4,Sick
+1007,2026-03-10,8,Personal
+1008,2025-04-16,16,Vacation
+1008,2025-12-07,8,Sick
+1008,2025-11-08,8,Floating Holiday
+1009,2025-04-04,8,Vacation
+1009,2025-02-03,8,Vacation
+1009,2025-04-09,4,Sick
+1009,2025-04-15,8,Vacation
+1010,2025-10-31,16,Sick
+1010,2025-05-01,16,Vacation
+1010,2025-08-07,8,Personal
+1011,2026-01-05,8,Sick
+1011,2025-08-06,8,Floating Holiday
+1011,2025-05-08,8,Personal
+1014,2025-08-18,8,Personal
+1014,2026-03-18,8,Vacation
+1014,2025-07-04,8,Bereavement
+1014,2025-03-27,8,Bereavement
+1014,2025-08-05,16,Floating Holiday
+1014,2026-01-12,8,Sick
+1015,2025-01-11,8,Bereavement
+1015,2026-03-14,4,Personal
+1015,2025-11-01,16,Sick
+1015,2025-10-11,8,Personal
+1015,2025-07-14,8,Personal
+1016,2025-05-26,8,Floating Holiday
+1016,2025-11-07,8,Vacation
+1016,2025-06-20,8,Bereavement
+1016,2025-04-11,8,Sick
+1016,2025-01-03,4,Floating Holiday
+1017,2025-09-09,8,Bereavement
+1017,2025-07-22,8,Bereavement
+1017,2025-09-08,8,Floating Holiday
+1017,2025-02-06,8,Vacation
+1018,2025-07-17,16,Sick
+1018,2025-04-10,8,Personal
+1019,2025-09-18,8,Personal
+1019,2025-12-23,4,Bereavement
+1019,2025-08-06,8,Sick
+1019,2025-09-02,4,Personal
+1020,2025-12-24,8,Personal
+1020,2025-11-06,8,Sick
+1021,2025-05-07,16,Floating Holiday
+1021,2025-12-06,8,Vacation
+1021,2025-03-01,4,Bereavement
+1021,2025-07-23,16,Vacation
+1022,2025-04-07,8,Sick
+1022,2026-03-01,8,Personal
+1022,2025-12-21,8,Floating Holiday
+1022,2025-09-30,8,Floating Holiday
+1022,2025-06-07,8,Vacation
+1022,2025-02-25,16,Personal
+1024,2025-05-18,8,Bereavement
+1024,2025-12-24,8,Vacation
+1024,2025-03-28,8,Vacation
+1026,2025-02-05,8,Floating Holiday
+1026,2025-08-02,8,Bereavement
+1027,2025-04-01,8,Sick
+1027,2025-12-27,8,Sick
+1027,2025-09-07,8,Floating Holiday
+1028,2025-08-19,16,Sick
+1028,2025-04-06,8,Vacation
+1029,2026-02-19,8,Personal
+1029,2026-03-23,8,Bereavement
+1029,2025-11-17,16,Vacation
+1030,2025-02-10,8,Vacation
+1030,2025-07-13,4,Personal
+1030,2025-02-02,8,Vacation
+1031,2025-05-01,8,Bereavement
+1031,2025-12-11,4,Vacation
+1031,2025-02-01,8,Vacation
+1031,2025-12-07,16,Vacation
+1031,2025-02-19,8,Floating Holiday
+1031,2026-02-10,4,Bereavement
+1032,2025-09-24,8,Bereavement
+1032,2025-08-31,8,Floating Holiday
+1032,2025-08-08,8,Personal
+1032,2025-12-16,8,Personal
+1032,2026-02-23,8,Personal
+1032,2025-12-07,8,Bereavement
+1034,2025-01-30,8,Personal
+1034,2026-02-17,4,Vacation
+1034,2025-08-22,8,Sick
+1034,2025-01-14,16,Vacation
+1034,2026-03-21,16,Personal
+1034,2025-12-25,8,Personal
+1035,2025-11-13,8,Floating Holiday
+1035,2025-07-31,8,Vacation
+1035,2025-11-23,8,Vacation
+1035,2025-11-21,8,Vacation
+1035,2026-02-18,8,Bereavement
+1036,2025-11-07,8,Bereavement
+1036,2026-01-14,16,Vacation
+1036,2025-06-28,8,Bereavement
+1037,2026-01-11,8,Personal
+1037,2025-11-07,8,Sick
+1038,2026-03-25,16,Floating Holiday
+1038,2025-01-17,8,Bereavement
+1038,2026-02-12,4,Personal
+1038,2026-03-03,16,Bereavement
+1038,2025-03-28,8,Vacation
+1038,2025-09-04,16,Sick
+1039,2025-04-19,8,Vacation
+1039,2025-02-24,8,Vacation
+1039,2025-03-24,8,Bereavement
+1042,2025-04-23,8,Bereavement
+1042,2025-12-10,4,Sick
+1042,2025-10-01,8,Vacation
+1042,2026-02-12,8,Sick
+1043,2026-01-28,16,Vacation
+1043,2025-11-26,8,Bereavement
+1043,2026-01-03,8,Floating Holiday
+1043,2026-03-15,8,Sick
+1043,2025-04-25,8,Vacation
+1043,2025-05-29,4,Vacation
+1044,2025-06-24,16,Sick
+1044,2026-01-17,4,Floating Holiday
+1045,2025-03-07,8,Bereavement
+1045,2025-10-23,4,Personal
+1045,2025-02-01,16,Floating Holiday
+1045,2025-04-08,8,Bereavement
+1046,2026-01-30,8,Sick
+1046,2025-09-24,16,Floating Holiday
+1046,2025-04-24,4,Bereavement
+1046,2025-01-05,16,Bereavement
+1047,2025-03-16,8,Sick
+1047,2025-09-13,8,Sick
+1047,2025-11-04,8,Sick
+1047,2026-01-18,4,Floating Holiday
+1048,2025-06-08,16,Vacation
+1048,2025-05-21,16,Bereavement
+1048,2025-11-20,8,Bereavement
+1048,2025-05-30,8,Vacation
+1049,2025-03-20,8,Sick
+1049,2025-12-25,4,Sick
+1049,2026-03-15,8,Bereavement
+1049,2025-06-03,8,Vacation
+1052,2025-07-20,8,Bereavement
+1052,2025-12-14,8,Personal
+1052,2026-01-23,8,Bereavement
+1052,2025-02-06,16,Personal
+1052,2025-05-25,8,Floating Holiday
+1052,2025-07-21,4,Sick
+1053,2026-01-21,16,Vacation
+1053,2026-03-12,8,Bereavement
+1053,2025-12-02,8,Floating Holiday
+1053,2025-03-12,8,Bereavement
+1054,2025-03-16,8,Sick
+1054,2026-02-16,8,Vacation
+1054,2025-07-05,16,Vacation
+1054,2025-12-14,8,Bereavement
+1056,2025-12-14,8,Vacation
+1056,2025-02-19,8,Bereavement
+1056,2025-04-02,4,Vacation
+1056,2025-09-21,8,Floating Holiday
+1056,2025-08-11,8,Bereavement
+1057,2025-01-18,4,Sick
+1057,2025-07-23,8,Personal
+1057,2025-12-19,16,Sick
+1058,2026-02-02,4,Bereavement
+1058,2026-03-19,8,Personal
+1058,2025-11-20,8,Personal
+1058,2025-01-06,4,Vacation
+1058,2025-02-12,4,Bereavement
+1059,2025-04-26,4,Floating Holiday
+1059,2025-10-21,16,Bereavement
+1059,2025-05-21,4,Floating Holiday
+1059,2025-04-03,8,Bereavement
+1059,2025-11-27,8,Personal
+1059,2025-10-20,8,Vacation
+1061,2025-02-02,16,Sick
+1061,2025-07-27,4,Bereavement
+1061,2025-10-12,16,Floating Holiday
+1061,2025-09-08,4,Floating Holiday
+1062,2025-10-03,4,Sick
+1062,2025-12-04,4,Sick
+1062,2026-03-18,16,Sick
+1062,2025-01-03,16,Bereavement
+1062,2026-02-14,8,Vacation
+1062,2025-01-21,8,Floating Holiday
+1063,2025-12-01,8,Vacation
+1063,2025-10-15,8,Vacation
+1063,2025-02-13,4,Floating Holiday
+1064,2025-07-06,16,Sick
+1064,2025-08-05,4,Sick
+1064,2025-06-03,4,Floating Holiday
+1064,2026-02-05,8,Floating Holiday
+1065,2025-03-13,16,Bereavement
+1065,2025-12-22,8,Floating Holiday
+1065,2025-06-30,16,Floating Holiday
+1065,2025-09-19,8,Vacation
+1065,2025-12-06,4,Sick
+1066,2025-04-07,8,Personal
+1066,2026-03-15,8,Sick
+1067,2025-10-10,8,Floating Holiday
+1067,2025-07-03,8,Sick
+1067,2026-01-09,16,Bereavement
+1067,2025-02-08,16,Personal
+1067,2025-05-14,8,Sick
+1067,2025-07-24,8,Vacation
+1068,2025-12-13,8,Sick
+1068,2025-10-02,8,Vacation
+1068,2025-11-19,8,Sick
+1068,2026-01-01,8,Floating Holiday
+1069,2025-11-06,8,Bereavement
+1069,2026-02-25,8,Personal
+1069,2026-02-08,8,Bereavement
+1069,2025-01-14,16,Sick
+1069,2025-02-09,8,Vacation
+1069,2025-09-30,4,Floating Holiday
+1070,2025-02-03,8,Vacation
+1070,2025-07-05,8,Personal
+1070,2025-03-16,8,Personal
+1070,2025-01-06,4,Bereavement
+1070,2025-04-24,8,Vacation
+1071,2025-03-31,16,Personal
+1071,2025-10-29,8,Vacation
+1072,2025-06-28,16,Personal
+1072,2025-10-10,8,Floating Holiday
+1072,2025-02-20,4,Sick
+1072,2025-06-12,8,Sick
+1072,2025-06-26,16,Floating Holiday
+1072,2025-11-01,8,Bereavement
+1073,2025-03-07,8,Vacation
+1073,2025-12-18,16,Sick
+1073,2025-12-03,8,Sick
+1073,2025-07-13,16,Personal
+1073,2025-01-28,8,Sick
+1073,2025-12-14,16,Bereavement
+1074,2025-04-04,8,Personal
+1074,2026-02-13,8,Floating Holiday
+1074,2025-05-27,8,Bereavement
+1074,2025-09-24,8,Personal
+1074,2025-11-22,4,Personal
+1075,2026-01-30,8,Vacation
+1075,2025-11-21,4,Vacation
+1075,2026-01-09,8,Vacation
+1075,2025-03-26,16,Vacation
+1075,2025-02-13,8,Floating Holiday
+1076,2026-02-18,4,Bereavement
+1076,2025-12-13,16,Sick
+1076,2025-09-03,8,Floating Holiday
+1076,2025-12-17,16,Vacation
+1076,2025-07-27,4,Floating Holiday
+1077,2026-03-02,4,Bereavement
+1077,2025-12-26,16,Personal
+1077,2025-05-06,16,Floating Holiday
+1079,2025-11-07,8,Sick
+1079,2025-12-12,16,Sick
+1081,2025-02-08,8,Sick
+1081,2025-09-21,8,Vacation
+1081,2025-08-05,8,Bereavement
+1082,2025-07-11,4,Personal
+1082,2025-12-14,8,Floating Holiday
+1082,2026-03-12,4,Personal
+1083,2025-09-05,8,Personal
+1083,2025-04-20,4,Floating Holiday
+1083,2025-07-21,8,Personal
+1083,2025-11-26,16,Vacation
+1084,2025-11-13,8,Vacation
+1084,2025-07-02,4,Floating Holiday
+1084,2025-08-24,8,Personal
+1084,2025-07-01,4,Vacation
+1084,2025-06-29,8,Bereavement
+1085,2025-01-05,4,Bereavement
+1085,2025-09-09,8,Vacation
+1085,2025-09-28,16,Sick
+1085,2025-07-30,4,Bereavement
+1086,2025-03-21,8,Sick
+1086,2025-08-29,8,Personal
+1087,2025-07-06,8,Sick
+1087,2025-10-02,8,Vacation
+1087,2025-08-13,8,Sick
+1087,2025-03-13,8,Bereavement
+1088,2025-07-03,8,Vacation
+1088,2025-04-08,8,Vacation
+1090,2025-07-22,8,Personal
+1090,2025-01-17,8,Sick
+1090,2025-09-03,8,Vacation
+1091,2025-09-08,16,Bereavement
+1091,2026-02-14,8,Personal
+1091,2026-01-20,8,Floating Holiday
+1091,2026-01-07,8,Sick
+1091,2025-02-26,4,Vacation
+1092,2025-03-21,8,Floating Holiday
+1092,2025-01-07,8,Vacation
+1092,2025-12-14,8,Bereavement
+1093,2026-01-13,4,Bereavement
+1093,2025-09-03,8,Personal
+1093,2025-09-06,4,Bereavement
+1093,2025-05-07,16,Sick
+1093,2026-01-09,16,Sick
+1093,2025-05-08,8,Vacation
+1094,2025-12-25,8,Bereavement
+1094,2025-04-12,8,Vacation
+1094,2025-12-25,16,Floating Holiday
+1094,2025-04-03,8,Floating Holiday
+1095,2025-04-28,4,Sick
+1095,2025-07-25,4,Personal
+1095,2025-04-09,8,Bereavement
+1096,2025-11-12,8,Vacation
+1096,2026-03-19,4,Bereavement
+1097,2025-09-26,8,Sick
+1097,2025-04-24,8,Bereavement
+1097,2025-09-03,4,Floating Holiday
+1097,2025-08-07,4,Personal
+1097,2025-02-26,8,Personal
+1098,2025-06-29,8,Sick
+1098,2025-06-13,4,Sick
+1098,2025-01-21,4,Vacation
+1098,2025-12-05,8,Sick
+1099,2025-08-30,8,Floating Holiday
+1099,2025-02-21,8,Sick
+1099,2025-05-10,8,Personal
+1099,2025-06-21,8,Vacation
+1100,2025-12-09,4,Floating Holiday
+1100,2026-01-30,8,Personal
+1102,2026-01-15,8,Floating Holiday
+1102,2025-09-28,16,Personal
+1102,2025-05-02,8,Sick
+1102,2025-10-27,8,Vacation
+1106,2025-03-08,16,Vacation
+1106,2025-01-22,16,Sick
+1107,2025-12-27,8,Vacation
+1107,2025-02-08,16,Floating Holiday
+1107,2025-06-25,8,Bereavement
+1108,2025-10-01,8,Vacation
+1108,2025-03-07,8,Bereavement
+1108,2025-10-09,8,Floating Holiday
+1109,2025-07-07,8,Vacation
+1109,2025-08-12,4,Bereavement
+1109,2025-08-03,16,Floating Holiday
+1109,2026-02-09,4,Sick
+1110,2025-05-21,8,Personal
+1110,2025-01-24,16,Vacation
+1110,2026-02-11,8,Bereavement
+1110,2025-09-11,16,Floating Holiday
+1110,2025-02-08,8,Bereavement
+1110,2026-01-20,16,Bereavement
+1111,2026-02-04,8,Bereavement
+1111,2025-11-07,8,Sick
+1111,2025-04-05,4,Sick
+1111,2025-10-20,8,Floating Holiday
+1111,2025-12-23,4,Floating Holiday
+1111,2025-08-22,16,Floating Holiday
+1112,2025-06-05,8,Personal
+1112,2025-12-29,8,Floating Holiday
+1112,2025-03-02,8,Sick
+1112,2025-01-24,16,Sick
+1114,2025-01-21,8,Personal
+1114,2025-03-10,8,Vacation
+1114,2025-11-25,8,Sick
+1114,2025-10-01,4,Vacation
+1115,2025-11-20,16,Personal
+1115,2025-06-16,4,Floating Holiday
+1115,2025-05-16,8,Bereavement
+1115,2025-11-10,8,Personal
+1116,2025-11-17,4,Personal
+1116,2025-04-23,8,Sick
+1117,2025-01-09,16,Floating Holiday
+1117,2025-02-24,8,Personal
+1117,2026-03-22,16,Floating Holiday
+1117,2025-04-16,8,Sick
+1118,2025-05-18,8,Floating Holiday
+1118,2025-11-19,8,Sick
+1118,2025-08-17,8,Bereavement
+1118,2025-07-08,8,Bereavement
+1120,2025-09-11,8,Bereavement
+1120,2025-04-05,8,Sick
+1121,2025-09-09,8,Personal
+1121,2025-01-11,8,Sick
+1121,2026-03-30,8,Bereavement
+1121,2025-12-18,16,Sick
+1121,2025-02-05,8,Vacation
+1121,2025-08-07,8,Bereavement
+1123,2025-02-21,16,Sick
+1123,2026-01-08,4,Floating Holiday
+1123,2025-02-21,8,Bereavement
+1123,2025-01-11,4,Vacation
+1123,2026-01-26,4,Sick
+1126,2026-01-30,4,Personal
+1126,2025-03-15,16,Vacation
+1126,2026-02-10,4,Vacation
+1127,2026-01-12,8,Vacation
+1127,2025-04-14,8,Bereavement
+1127,2026-01-24,16,Bereavement
+1127,2026-02-22,8,Personal
+1127,2025-06-19,8,Sick
+1127,2025-05-05,4,Floating Holiday
+1128,2025-11-18,16,Vacation
+1128,2025-01-11,4,Vacation
+1128,2025-10-06,8,Vacation
+1128,2025-09-19,8,Sick
+1129,2025-04-25,4,Sick
+1129,2025-08-07,8,Sick
+1130,2025-12-02,8,Sick
+1130,2026-03-27,8,Vacation
+1130,2025-09-09,8,Vacation
+1130,2025-04-25,4,Personal
+1132,2025-02-09,16,Personal
+1132,2025-03-02,8,Vacation
+1132,2025-01-23,16,Sick
+1132,2025-04-02,8,Floating Holiday
+1133,2025-11-04,8,Bereavement
+1133,2025-03-18,8,Floating Holiday
+1133,2026-02-23,8,Personal
+1133,2026-03-25,4,Personal
+1135,2025-12-05,8,Personal
+1135,2026-02-20,4,Vacation
+1135,2026-03-18,8,Sick
+1135,2025-06-13,8,Bereavement
+1135,2025-08-17,8,Vacation
+1136,2025-10-23,8,Personal
+1136,2025-03-16,4,Personal
+1137,2025-04-04,8,Personal
+1137,2025-06-13,8,Bereavement
+1137,2025-09-04,8,Floating Holiday
+1138,2025-03-12,8,Bereavement
+1138,2025-08-03,16,Bereavement
+1138,2025-10-03,16,Bereavement
+1138,2025-09-30,16,Sick
+1139,2025-02-12,16,Bereavement
+1139,2025-09-27,16,Sick
+1139,2025-12-26,4,Sick
+1139,2025-07-05,4,Sick
+1139,2026-03-12,4,Personal
+1140,2025-08-31,8,Vacation
+1140,2025-01-31,8,Personal
+1140,2026-03-11,8,Personal
+1140,2025-08-24,8,Floating Holiday
+1140,2025-08-04,8,Sick
+1140,2026-02-28,8,Vacation
+1141,2025-03-02,8,Bereavement
+1141,2026-01-11,4,Bereavement
+1141,2025-07-10,4,Vacation
+1142,2025-02-07,8,Floating Holiday
+1142,2026-03-22,8,Vacation
+1142,2025-03-17,8,Sick
+1142,2025-02-10,8,Vacation
+1142,2025-01-07,16,Bereavement
+1142,2025-03-18,8,Bereavement
+1143,2026-01-19,16,Personal
+1143,2025-08-29,8,Personal
+1143,2025-08-16,4,Personal
+1144,2025-03-21,4,Vacation
+1144,2025-11-06,8,Floating Holiday
+1145,2025-01-06,8,Bereavement
+1145,2025-12-15,8,Floating Holiday
+1145,2025-12-31,8,Floating Holiday
+1146,2025-06-06,8,Bereavement
+1146,2025-03-22,8,Vacation
+1146,2025-09-25,8,Sick
+1146,2026-01-16,8,Bereavement
+1146,2025-11-13,4,Sick
+1146,2025-07-20,8,Floating Holiday
+1148,2026-03-07,4,Bereavement
+1148,2025-09-02,8,Bereavement
+1148,2026-02-28,8,Sick
+1148,2025-01-28,8,Bereavement
+1148,2025-04-10,8,Vacation
+1148,2025-02-23,4,Personal
+1150,2026-02-03,8,Vacation
+1150,2025-05-03,8,Sick
+1150,2025-10-05,4,Vacation
+1150,2025-04-19,16,Vacation
+1150,2026-01-23,8,Sick
+1150,2025-10-10,8,Vacation
+1151,2025-05-18,4,Floating Holiday
+1151,2025-10-17,4,Floating Holiday
+1151,2026-02-09,8,Vacation
+1152,2025-06-11,4,Personal
+1152,2025-01-05,8,Personal
+1154,2025-09-14,8,Personal
+1154,2026-01-20,8,Personal
+1154,2025-03-08,4,Personal
+1154,2025-07-28,16,Vacation
+1154,2025-09-15,8,Vacation
+1155,2026-02-12,8,Bereavement
+1155,2025-10-28,4,Personal
+1155,2025-03-24,8,Bereavement
+1155,2025-02-10,4,Sick
+1155,2026-03-29,8,Sick
+1155,2026-01-29,8,Floating Holiday
+1158,2026-01-09,16,Floating Holiday
+1158,2026-01-29,8,Bereavement
+1158,2026-02-07,8,Personal
+1158,2025-05-29,8,Floating Holiday
+1158,2026-03-15,8,Vacation
+1158,2025-12-31,8,Sick
+1159,2025-11-09,16,Vacation
+1159,2025-03-20,16,Bereavement
+1159,2025-02-19,4,Sick
+1161,2025-10-08,4,Bereavement
+1161,2025-02-18,8,Personal
+1161,2025-03-28,8,Sick
+1161,2025-02-04,8,Floating Holiday
+1162,2025-06-30,4,Vacation
+1162,2025-04-02,8,Personal
+1162,2025-08-31,8,Bereavement
+1162,2025-11-29,8,Vacation
+1163,2025-09-07,4,Personal
+1163,2026-03-16,8,Bereavement
+1163,2025-07-29,16,Sick
+1163,2025-08-14,8,Floating Holiday
+1163,2026-03-09,16,Personal
+1163,2025-07-11,4,Bereavement
+1164,2025-08-19,8,Vacation
+1164,2025-11-14,4,Sick
+1164,2025-12-25,16,Vacation
+1164,2025-03-21,4,Personal
+1164,2025-07-12,8,Floating Holiday
+1164,2025-07-24,4,Sick
+1165,2026-03-24,8,Vacation
+1165,2025-06-28,8,Bereavement
+1165,2025-11-25,16,Bereavement
+1165,2025-02-25,4,Sick
+1165,2026-01-10,4,Bereavement
+1166,2025-04-13,8,Personal
+1166,2025-02-03,8,Personal
+1166,2025-11-06,8,Sick
+1166,2025-12-26,8,Vacation
+1166,2025-05-23,8,Vacation
+1168,2025-03-21,8,Sick
+1168,2025-11-24,8,Personal
+1168,2025-10-18,4,Floating Holiday
+1168,2026-02-01,8,Vacation
+1168,2026-02-18,8,Bereavement
+1168,2025-08-31,8,Vacation
+1169,2026-03-21,4,Bereavement
+1169,2025-05-19,8,Sick
+1169,2025-02-12,8,Vacation
+1170,2025-07-27,4,Personal
+1170,2026-03-24,8,Bereavement
+1170,2025-09-26,8,Personal
+1170,2025-04-05,4,Vacation
+1171,2025-06-25,8,Sick
+1171,2025-04-12,8,Bereavement
+1171,2025-09-04,8,Floating Holiday
+1171,2025-12-19,8,Bereavement
+1171,2025-07-01,16,Bereavement
+1172,2025-10-15,16,Sick
+1172,2025-02-09,16,Floating Holiday
+1173,2025-06-15,8,Vacation
+1173,2025-03-19,8,Sick
+1173,2025-09-13,8,Vacation
+1174,2025-05-15,16,Vacation
+1174,2025-08-19,8,Bereavement
+1174,2025-11-24,16,Vacation
+1174,2025-01-19,8,Sick
+1174,2025-08-04,16,Sick
+1175,2025-07-13,8,Personal
+1175,2025-04-18,8,Floating Holiday
+1175,2025-01-08,8,Personal
+1175,2025-01-09,8,Personal
+1175,2025-09-15,4,Bereavement
+1175,2025-11-29,8,Bereavement
+1176,2025-06-30,8,Floating Holiday
+1176,2025-08-07,16,Personal
+1176,2025-02-28,8,Bereavement
+1176,2025-08-08,8,Sick
+1176,2025-10-11,16,Sick
+1177,2025-08-12,8,Personal
+1177,2026-03-09,8,Personal
+1177,2025-12-26,16,Vacation
+1177,2025-02-14,4,Vacation
+1177,2025-11-29,4,Floating Holiday
+1177,2025-07-30,4,Bereavement
+1178,2025-10-06,4,Bereavement
+1178,2025-09-15,16,Vacation
+1178,2025-12-08,8,Bereavement
+1178,2025-04-19,8,Bereavement
+1178,2025-10-10,8,Vacation
+1178,2025-04-11,8,Vacation
+1179,2026-02-11,8,Bereavement
+1179,2026-02-25,8,Vacation
+1179,2025-07-11,8,Floating Holiday
+1179,2025-05-26,8,Personal
+1180,2026-03-06,8,Sick
+1180,2025-01-03,8,Vacation
+1180,2025-01-08,4,Sick
+1180,2026-02-09,8,Floating Holiday
+1181,2025-06-12,8,Sick
+1181,2025-10-20,8,Sick
+1181,2025-10-12,8,Sick
+1181,2025-11-12,8,Vacation
+1181,2026-02-15,16,Bereavement
+1181,2025-03-07,8,Sick
+1182,2025-06-12,16,Sick
+1182,2025-08-12,8,Vacation
+1182,2025-12-30,8,Floating Holiday
+1182,2025-03-02,16,Bereavement
+1182,2026-03-08,8,Floating Holiday
+1183,2025-06-15,8,Vacation
+1183,2025-02-17,4,Bereavement
+1183,2025-01-06,16,Sick
+1184,2025-11-13,16,Vacation
+1184,2025-10-20,8,Vacation
+1185,2025-08-21,8,Sick
+1185,2025-05-03,8,Personal
+1185,2025-04-10,16,Sick
+1187,2026-01-30,8,Vacation
+1187,2025-05-21,4,Sick
+1187,2025-11-18,4,Floating Holiday
+1187,2026-03-20,4,Vacation
+1187,2025-08-24,16,Vacation
+1188,2025-03-14,8,Personal
+1188,2025-04-03,4,Vacation
+1189,2026-03-09,8,Sick
+1189,2025-07-20,4,Bereavement
+1189,2026-02-12,4,Bereavement
+1189,2025-02-07,8,Vacation
+1189,2025-04-18,8,Bereavement
+1190,2025-11-21,8,Sick
+1190,2025-04-03,8,Vacation
+1190,2025-04-02,16,Floating Holiday
+1190,2026-03-14,4,Vacation
+1192,2025-06-27,8,Floating Holiday
+1192,2025-11-04,16,Vacation
+1192,2025-03-23,16,Personal
+1192,2025-03-04,8,Floating Holiday
+1193,2025-10-02,4,Floating Holiday
+1193,2025-09-20,8,Sick
+1195,2025-02-28,8,Vacation
+1195,2025-06-17,8,Sick
+1195,2025-02-12,8,Personal
+1195,2025-05-21,8,Sick
+1196,2025-06-28,16,Personal
+1196,2025-08-28,8,Bereavement
+1197,2025-07-24,8,Personal
+1197,2025-03-30,8,Personal
+1197,2025-07-21,4,Floating Holiday
+1197,2026-02-11,16,Personal
+1197,2025-03-26,8,Bereavement
+1197,2025-08-10,8,Bereavement
+1199,2026-01-18,8,Personal
+1199,2025-11-15,4,Floating Holiday
+1199,2025-07-16,8,Sick
+1199,2025-10-18,8,Personal
+1199,2025-11-20,4,Bereavement
+1199,2025-03-27,4,Floating Holiday
+1200,2025-10-28,8,Personal
+1200,2025-11-06,16,Personal
+1200,2025-07-23,4,Vacation
+1200,2025-04-03,8,Bereavement
+1201,2025-07-03,8,Vacation
+1201,2025-04-21,8,Personal
+1201,2025-03-16,8,Vacation
+1202,2025-06-13,4,Personal
+1202,2025-04-20,8,Floating Holiday
+1203,2025-04-30,16,Vacation
+1203,2025-07-17,8,Floating Holiday
+1203,2025-04-19,16,Sick
+1203,2025-02-22,16,Personal
+1204,2026-03-29,4,Floating Holiday
+1204,2025-11-27,8,Bereavement
+1204,2025-06-12,8,Sick
+1204,2025-04-11,4,Bereavement
+1204,2025-09-13,4,Personal
+1204,2025-08-04,4,Vacation
+1205,2025-03-29,16,Personal
+1205,2025-10-30,8,Sick
+1205,2025-10-23,4,Personal
+1205,2025-01-10,16,Vacation
+1205,2025-08-25,8,Sick
+1206,2025-01-19,16,Floating Holiday
+1206,2025-01-21,8,Vacation
+1206,2025-02-05,8,Vacation
+1206,2026-03-01,8,Personal
+1206,2025-05-21,8,Personal
+1208,2025-02-10,16,Personal
+1208,2025-09-10,16,Vacation
+1208,2025-07-21,8,Bereavement
+1208,2025-09-10,4,Personal
+1208,2025-11-13,4,Vacation
+1209,2025-01-25,4,Sick
+1209,2025-02-23,8,Bereavement
+1209,2025-04-26,8,Vacation
+1210,2026-01-06,8,Floating Holiday
+1210,2025-01-03,4,Personal
+1210,2026-03-29,4,Vacation
+1211,2025-06-05,4,Personal
+1211,2025-06-18,16,Bereavement
+1212,2025-12-24,8,Sick
+1212,2025-10-26,8,Vacation
+1212,2025-03-06,8,Sick
+1212,2026-01-21,16,Bereavement
+1213,2025-12-09,4,Floating Holiday
+1213,2025-09-28,8,Floating Holiday
+1213,2025-09-02,8,Personal
+1213,2025-06-14,8,Sick
+1213,2025-02-17,8,Personal
+1214,2025-06-30,16,Sick
+1214,2025-12-04,8,Vacation
+1215,2025-09-11,4,Sick
+1215,2025-01-07,8,Bereavement
+1216,2025-04-07,8,Vacation
+1216,2025-06-24,8,Floating Holiday
+1216,2026-01-25,16,Floating Holiday
+1216,2026-03-16,8,Personal
+1216,2025-12-29,8,Sick
+1217,2025-02-24,8,Sick
+1217,2025-07-06,8,Bereavement
+1217,2026-03-21,16,Floating Holiday
+1217,2025-04-14,8,Sick
+1217,2025-02-05,8,Bereavement
+1217,2025-03-26,8,Floating Holiday
+1218,2025-03-17,8,Vacation
+1218,2026-01-17,4,Sick
+1219,2025-08-24,8,Personal
+1219,2025-01-15,8,Floating Holiday
+1220,2025-06-30,8,Vacation
+1220,2025-10-09,4,Personal
+1220,2025-08-09,8,Sick
+1220,2025-07-23,16,Bereavement
+1220,2025-09-18,8,Vacation
+1222,2025-05-20,8,Vacation
+1222,2025-01-26,8,Bereavement
+1222,2025-04-10,8,Sick
+1222,2025-07-26,8,Floating Holiday
+1222,2025-05-22,16,Floating Holiday
+1223,2025-09-23,8,Vacation
+1223,2025-12-15,4,Sick
+1223,2025-02-26,8,Vacation
+1223,2025-01-28,4,Floating Holiday
+1223,2025-05-17,8,Vacation
+1224,2025-02-21,8,Sick
+1224,2026-03-28,16,Bereavement
+1224,2025-07-20,8,Vacation
+1224,2025-04-23,8,Bereavement
+1224,2025-04-16,8,Sick
+1224,2025-06-27,8,Floating Holiday
+1225,2026-01-11,4,Vacation
+1225,2025-04-05,16,Floating Holiday
+1225,2025-09-02,8,Sick
+1225,2025-03-29,8,Vacation
+1226,2025-04-06,8,Bereavement
+1226,2025-03-14,4,Bereavement
+1226,2025-08-08,8,Vacation
+1227,2025-05-16,4,Sick
+1227,2025-12-14,4,Floating Holiday
+1227,2025-06-30,8,Floating Holiday
+1229,2025-09-08,8,Bereavement
+1229,2025-02-26,4,Vacation
+1230,2025-12-15,8,Sick
+1230,2025-09-26,16,Sick
+1230,2026-01-22,8,Vacation
+1230,2025-02-21,8,Personal
+1230,2025-08-20,8,Personal
+1230,2025-10-07,8,Bereavement
+1231,2025-07-06,8,Vacation
+1231,2026-02-28,8,Personal
+1231,2025-12-30,8,Floating Holiday
+1231,2026-02-01,16,Bereavement
+1232,2025-05-19,16,Vacation
+1232,2025-03-17,8,Sick
+1233,2025-07-02,8,Vacation
+1233,2025-05-06,16,Bereavement
+1233,2025-07-04,8,Vacation
+1235,2025-07-13,4,Personal
+1235,2026-03-26,16,Bereavement
+1235,2026-03-25,16,Sick
+1236,2025-12-14,8,Personal
+1236,2025-07-20,16,Bereavement
+1236,2025-05-22,8,Sick
+1236,2025-01-22,16,Floating Holiday
+1238,2026-03-04,16,Vacation
+1238,2025-08-10,8,Floating Holiday
+1238,2026-02-10,8,Personal
+1238,2025-02-26,4,Bereavement
+1239,2025-08-27,8,Floating Holiday
+1239,2025-05-29,16,Floating Holiday
+1239,2025-12-07,8,Personal
+1240,2025-05-28,4,Personal
+1240,2025-01-08,8,Vacation
+1240,2025-04-22,8,Floating Holiday
+1240,2025-03-05,4,Bereavement
+1240,2025-06-06,4,Bereavement
+1242,2025-12-05,4,Vacation
+1242,2025-05-09,8,Personal
+1242,2026-03-26,8,Floating Holiday
+1242,2025-12-07,16,Sick
+1243,2026-01-01,8,Sick
+1243,2026-01-11,8,Bereavement
+1244,2025-02-11,8,Sick
+1244,2025-01-17,8,Personal
+1244,2025-05-08,8,Bereavement
+1244,2025-07-24,4,Personal
+1244,2025-06-04,16,Personal
+1244,2025-03-30,16,Bereavement
+1245,2026-02-16,16,Sick
+1245,2025-12-16,8,Personal
+1245,2025-03-11,8,Floating Holiday
+1245,2025-04-13,8,Personal
+1246,2025-06-02,16,Bereavement
+1246,2025-10-07,8,Bereavement
+1247,2025-02-19,8,Floating Holiday
+1247,2025-08-15,8,Floating Holiday
+1247,2025-12-17,8,Bereavement
+1247,2025-07-01,8,Bereavement
+1247,2025-08-04,8,Bereavement
+1248,2025-10-14,4,Bereavement
+1248,2025-02-15,8,Floating Holiday
+1249,2026-02-07,8,Floating Holiday
+1249,2025-09-20,8,Sick
+1249,2025-11-14,16,Floating Holiday
+1249,2026-03-26,8,Vacation
+1250,2025-03-06,8,Vacation
+1250,2025-08-25,16,Bereavement
+1250,2026-03-06,4,Vacation
+1250,2025-01-29,8,Vacation
+1250,2025-06-20,16,Vacation
+1251,2025-10-17,8,Personal
+1251,2026-03-19,4,Vacation
+1251,2026-01-15,16,Floating Holiday
+1251,2026-01-14,4,Sick
+1252,2025-03-15,16,Bereavement
+1252,2025-03-11,8,Sick
+1252,2025-06-04,8,Vacation
+1252,2026-02-17,8,Floating Holiday
+1252,2025-12-19,8,Vacation
+1252,2025-02-04,4,Sick
+1254,2026-03-27,4,Floating Holiday
+1254,2025-02-19,8,Sick
+1254,2025-02-23,8,Vacation
+1254,2026-03-03,16,Bereavement
+1254,2025-07-20,4,Vacation
+1254,2025-06-03,8,Bereavement
+1255,2026-02-24,8,Floating Holiday
+1255,2025-05-14,16,Bereavement
+1255,2026-03-16,16,Vacation
+1257,2025-03-16,4,Sick
+1257,2025-03-14,8,Sick
+1257,2025-09-19,16,Sick
+1257,2025-09-01,8,Personal
+1257,2025-05-29,4,Floating Holiday
+1258,2025-07-08,8,Bereavement
+1258,2025-07-17,4,Bereavement
+1258,2025-08-02,8,Sick
+1258,2025-01-15,8,Bereavement
+1258,2025-03-03,16,Bereavement
+1259,2025-10-25,8,Vacation
+1259,2025-11-27,16,Bereavement
+1260,2025-07-01,8,Bereavement
+1260,2026-03-28,8,Personal
+1261,2025-03-23,8,Floating Holiday
+1261,2026-03-15,16,Sick
+1262,2025-12-28,16,Bereavement
+1262,2025-09-20,4,Sick
+1262,2025-12-02,8,Personal
+1262,2025-12-02,16,Personal
+1263,2026-01-02,8,Personal
+1263,2026-02-06,8,Bereavement
+1263,2025-02-04,8,Bereavement
+1263,2025-08-30,16,Sick
+1263,2025-10-22,16,Floating Holiday
+1264,2025-03-08,8,Floating Holiday
+1264,2025-10-25,8,Floating Holiday
+1264,2025-11-13,8,Vacation
+1264,2025-01-24,4,Sick
+1265,2025-02-19,4,Bereavement
+1265,2025-12-14,8,Personal
+1265,2026-01-25,8,Sick
+1266,2026-03-27,8,Bereavement
+1266,2026-01-22,8,Vacation
+1268,2025-11-10,8,Vacation
+1268,2025-01-20,4,Bereavement
+1269,2025-11-07,4,Sick
+1269,2025-06-14,4,Bereavement
+1269,2025-07-13,8,Floating Holiday
+1269,2025-10-12,8,Sick
+1270,2025-09-09,8,Personal
+1270,2025-04-26,8,Sick
+1270,2025-08-11,16,Sick
+1270,2025-02-14,16,Vacation
+1271,2025-04-15,4,Sick
+1271,2025-01-03,8,Bereavement
+1272,2025-10-07,4,Personal
+1272,2025-04-05,16,Bereavement
+1272,2025-04-08,8,Floating Holiday
+1272,2026-02-28,8,Floating Holiday
+1272,2025-06-30,8,Floating Holiday
+1272,2025-10-14,8,Vacation
+1273,2025-08-07,8,Vacation
+1273,2025-10-19,4,Sick
+1273,2026-02-05,16,Personal
+1273,2025-02-21,4,Bereavement
+1273,2025-04-29,4,Floating Holiday
+1274,2025-06-19,4,Sick
+1274,2026-02-25,8,Personal
+1274,2025-07-19,8,Vacation
+1274,2026-03-23,8,Personal
+1274,2025-02-08,16,Floating Holiday
+1274,2025-05-04,16,Floating Holiday
+1275,2025-06-09,8,Floating Holiday
+1275,2025-01-30,16,Vacation
+1275,2025-10-26,8,Personal
+1275,2025-12-01,4,Vacation
+1275,2025-06-23,8,Personal
+1275,2025-04-13,8,Vacation
+1276,2025-04-15,16,Personal
+1276,2026-01-23,4,Sick
+1276,2025-09-10,4,Floating Holiday
+1277,2025-12-26,4,Personal
+1277,2025-02-06,8,Floating Holiday
+1277,2026-01-14,16,Vacation
+1277,2026-03-31,16,Bereavement
+1277,2025-03-08,8,Vacation
+1277,2025-02-23,4,Bereavement
+1278,2025-04-26,8,Bereavement
+1278,2025-09-02,8,Sick
+1278,2025-01-11,4,Vacation
+1278,2026-02-01,8,Floating Holiday
+1278,2025-11-08,8,Vacation
+1278,2025-10-10,8,Vacation
+1279,2026-01-28,8,Sick
+1279,2025-08-09,8,Floating Holiday
+1279,2025-03-12,4,Bereavement
+1279,2025-03-02,16,Personal
+1279,2025-06-30,8,Personal
+1280,2025-01-30,8,Sick
+1280,2025-02-17,16,Vacation
+1280,2025-04-27,8,Floating Holiday
+1280,2025-10-18,4,Vacation
+1280,2026-03-24,8,Vacation
+1282,2025-01-30,8,Bereavement
+1282,2025-04-03,8,Vacation
+1283,2025-06-29,16,Sick
+1283,2025-05-30,8,Floating Holiday
+1283,2025-07-23,8,Vacation
+1283,2025-12-03,4,Vacation
+1284,2025-10-06,8,Bereavement
+1284,2025-12-28,8,Sick
+1284,2025-08-16,8,Personal
+1284,2026-02-04,16,Personal
+1285,2025-09-27,8,Personal
+1285,2025-12-24,16,Floating Holiday
+1285,2025-02-23,4,Personal
+1286,2025-12-28,16,Bereavement
+1286,2025-05-24,4,Sick
+1286,2025-03-12,16,Sick
+1286,2025-06-06,16,Sick
+1286,2025-03-04,8,Sick
+1287,2025-05-01,8,Bereavement
+1287,2025-02-28,4,Bereavement
+1288,2025-05-19,8,Floating Holiday
+1288,2025-07-16,8,Vacation
+1289,2025-05-23,16,Bereavement
+1289,2025-09-11,4,Bereavement
+1290,2025-08-16,4,Sick
+1290,2025-04-16,8,Sick
+1290,2025-12-04,8,Floating Holiday
+1290,2025-01-27,8,Vacation
+1290,2025-10-05,8,Vacation
+1291,2026-01-22,8,Personal
+1291,2026-02-19,16,Sick
+1291,2026-01-23,4,Personal
+1291,2026-01-07,16,Bereavement
+1291,2026-03-20,8,Vacation
+1291,2026-02-18,4,Floating Holiday
+1292,2026-01-05,8,Floating Holiday
+1292,2025-08-26,8,Floating Holiday
+1292,2026-01-04,16,Floating Holiday
+1292,2025-05-14,8,Bereavement
+1292,2025-08-28,8,Sick
+1293,2025-05-24,8,Vacation
+1293,2025-05-08,16,Personal
+1294,2025-10-20,8,Vacation
+1294,2025-11-12,8,Personal
+1294,2025-05-18,8,Floating Holiday
+1294,2025-01-07,4,Personal
+1295,2025-12-05,8,Personal
+1295,2026-03-10,8,Bereavement
+1295,2025-08-25,4,Bereavement
+1295,2025-01-05,8,Vacation
+1295,2025-07-03,8,Floating Holiday
+1295,2025-04-22,8,Vacation
+1297,2025-02-10,8,Floating Holiday
+1297,2025-10-10,8,Vacation
+1297,2025-08-14,8,Personal
+1297,2026-01-28,8,Personal
+1297,2026-03-21,8,Sick
+1297,2025-04-27,8,Sick
+1298,2025-12-02,4,Sick
+1298,2025-02-28,4,Sick
+1298,2025-12-17,16,Bereavement
+1298,2025-10-24,8,Vacation
+1298,2025-10-11,8,Vacation
+1298,2026-01-01,8,Personal
+1299,2025-12-14,8,Floating Holiday
+1299,2026-01-03,4,Floating Holiday
+1300,2025-06-29,4,Vacation
+1300,2025-09-17,8,Vacation
+1300,2025-09-19,4,Sick
+1301,2025-06-16,16,Personal
+1301,2026-03-01,8,Vacation
+1301,2025-11-25,8,Personal
+1302,2025-01-13,8,Floating Holiday
+1302,2026-02-08,8,Personal
+1302,2025-07-28,8,Bereavement
+1303,2025-11-15,4,Sick
+1303,2025-07-08,4,Personal
+1303,2025-03-18,16,Vacation
+1303,2025-02-24,16,Sick
+1304,2025-09-19,16,Floating Holiday
+1304,2025-12-31,8,Sick
+1304,2025-07-13,16,Vacation
+1304,2025-12-03,8,Bereavement
+1305,2025-02-09,8,Floating Holiday
+1305,2025-09-15,16,Floating Holiday
+1306,2025-10-03,4,Floating Holiday
+1306,2026-02-13,4,Floating Holiday
+1306,2025-08-30,16,Floating Holiday
+1306,2025-08-14,8,Personal
+1306,2025-04-10,16,Personal
+1308,2025-06-18,8,Personal
+1308,2025-04-29,8,Personal
+1308,2026-01-19,4,Sick
+1309,2026-01-11,8,Personal
+1309,2025-02-10,8,Floating Holiday
+1309,2025-09-16,4,Personal
+1309,2025-12-01,8,Floating Holiday
+1309,2025-04-28,8,Bereavement
+1310,2025-10-19,8,Floating Holiday
+1310,2025-05-06,8,Floating Holiday
+1310,2025-12-07,8,Floating Holiday
+1311,2026-02-12,8,Personal
+1311,2025-06-10,4,Vacation
+1311,2025-07-29,8,Floating Holiday
+1311,2025-03-17,16,Bereavement
+1312,2025-04-03,8,Vacation
+1312,2025-03-27,4,Bereavement
+1312,2025-05-15,16,Bereavement
+1313,2025-03-06,4,Bereavement
+1313,2025-01-13,8,Vacation
+1314,2025-09-21,16,Bereavement
+1314,2025-08-05,8,Sick
+1314,2025-07-25,16,Sick
+1315,2025-03-02,8,Personal
+1315,2025-10-30,16,Floating Holiday
+1315,2025-02-25,4,Vacation
+1315,2026-01-14,8,Bereavement
+1316,2025-11-19,8,Bereavement
+1316,2025-05-29,8,Sick
+1316,2026-01-11,8,Floating Holiday
+1316,2026-02-24,16,Vacation
+1316,2025-03-19,4,Floating Holiday
+1317,2025-07-09,8,Bereavement
+1317,2025-06-14,8,Sick
+1317,2025-09-18,16,Personal
+1317,2026-01-31,4,Sick
+1317,2025-06-02,8,Personal
+1317,2025-01-25,16,Floating Holiday
+1318,2025-10-24,16,Bereavement
+1318,2025-05-27,8,Bereavement
+1318,2025-06-13,8,Sick
+1318,2025-01-22,8,Bereavement
+1318,2025-09-23,8,Floating Holiday
+1318,2026-03-27,16,Personal
+1319,2025-06-27,8,Sick
+1319,2025-03-02,8,Personal
+1320,2025-08-13,8,Sick
+1320,2025-05-28,8,Floating Holiday
+1320,2026-01-21,4,Sick
+1320,2025-12-08,8,Sick
+1320,2025-02-19,8,Floating Holiday
+1321,2026-01-22,8,Vacation
+1321,2025-11-03,4,Floating Holiday
+1321,2025-10-03,8,Vacation
+1321,2025-09-08,4,Personal
+1321,2025-04-15,8,Floating Holiday
+1321,2025-08-07,8,Floating Holiday
+1322,2026-03-02,8,Personal
+1322,2025-02-26,4,Bereavement
+1322,2025-08-10,8,Personal
+1323,2026-03-19,8,Personal
+1323,2026-01-10,4,Personal
+1327,2026-01-17,8,Vacation
+1327,2025-06-17,8,Floating Holiday
+1328,2025-05-22,8,Floating Holiday
+1328,2025-12-11,4,Personal
+1328,2025-01-20,8,Vacation
+1328,2025-12-28,16,Personal
+1330,2026-03-07,16,Vacation
+1330,2025-11-21,4,Sick
+1330,2025-03-12,16,Bereavement
+1331,2025-12-11,8,Personal
+1331,2025-08-29,8,Bereavement
+1331,2026-02-21,8,Bereavement
+1333,2025-03-09,8,Vacation
+1333,2025-09-22,8,Vacation
+1333,2025-08-11,4,Bereavement
+1333,2025-10-13,16,Sick
+1334,2025-01-20,8,Personal
+1334,2025-11-11,8,Floating Holiday
+1334,2025-05-01,8,Bereavement
+1335,2025-12-03,8,Personal
+1335,2026-03-07,8,Personal
+1335,2025-12-09,8,Bereavement
+1335,2026-02-12,8,Floating Holiday
+1335,2025-07-02,16,Bereavement
+1335,2025-06-01,4,Sick
+1336,2026-03-28,8,Bereavement
+1336,2025-08-17,8,Sick
+1337,2025-03-01,8,Bereavement
+1337,2025-06-13,4,Personal
+1337,2025-12-23,8,Sick
+1337,2026-02-01,8,Bereavement
+1337,2025-11-04,8,Sick
+1338,2025-05-29,8,Floating Holiday
+1338,2025-04-21,8,Vacation
+1339,2026-01-31,8,Personal
+1339,2025-12-12,8,Bereavement
+1339,2025-07-20,8,Bereavement
+1339,2025-07-24,8,Vacation
+1339,2025-05-18,8,Sick
+1339,2025-06-23,4,Personal
+1342,2025-07-29,8,Floating Holiday
+1342,2026-03-25,8,Floating Holiday
+1342,2025-04-16,4,Floating Holiday
+1342,2025-11-09,8,Sick
+1342,2025-11-06,16,Vacation
+1344,2026-02-15,8,Vacation
+1344,2026-02-04,8,Personal
+1345,2025-02-02,4,Floating Holiday
+1345,2025-04-18,8,Floating Holiday
+1345,2025-04-12,8,Floating Holiday
+1345,2025-07-22,8,Personal
+1345,2026-02-15,8,Personal
+1345,2025-06-19,8,Sick
+1346,2026-01-11,8,Vacation
+1346,2025-01-19,4,Floating Holiday
+1346,2025-02-22,16,Bereavement
+1346,2026-02-10,8,Vacation
+1346,2025-03-22,8,Personal
+1346,2025-01-13,8,Sick
+1347,2025-05-20,4,Bereavement
+1347,2025-12-02,8,Sick
+1348,2026-03-18,4,Vacation
+1348,2025-02-07,16,Bereavement
+1348,2025-01-11,4,Floating Holiday
+1348,2025-11-06,8,Vacation
+1349,2026-02-10,8,Sick
+1349,2026-03-02,16,Personal
+1349,2026-02-06,8,Bereavement
+1349,2025-09-20,4,Personal
+1349,2025-05-21,8,Sick
+1349,2025-02-21,8,Floating Holiday
+1351,2025-07-12,8,Bereavement
+1351,2025-02-17,8,Bereavement
+1351,2025-10-15,8,Bereavement
+1351,2025-05-26,16,Floating Holiday
+1351,2025-05-06,8,Vacation
+1353,2026-01-08,8,Personal
+1353,2026-01-26,16,Vacation
+1353,2025-08-20,8,Floating Holiday
+1353,2025-01-13,8,Sick
+1353,2025-08-17,8,Bereavement
+1354,2025-02-25,8,Personal
+1354,2025-03-15,4,Vacation
+1354,2025-10-15,8,Sick
+1354,2026-03-19,8,Floating Holiday
+1354,2025-05-08,4,Sick
+1354,2025-07-26,16,Bereavement
+1355,2026-01-06,16,Sick
+1355,2025-01-31,8,Personal
+1355,2025-07-30,8,Personal
+1355,2026-03-04,8,Vacation
+1355,2025-06-14,16,Floating Holiday
+1355,2025-07-28,4,Personal
+1356,2026-01-22,16,Bereavement
+1356,2025-10-07,8,Personal
+1356,2025-11-30,8,Personal
+1358,2025-12-29,8,Floating Holiday
+1358,2025-10-12,4,Vacation
+1358,2025-08-06,4,Bereavement
+1358,2025-03-07,4,Sick
+1358,2025-09-24,4,Sick
+1359,2025-08-13,4,Vacation
+1359,2026-03-30,8,Bereavement
+1359,2025-03-29,16,Bereavement
+1360,2026-01-19,16,Bereavement
+1360,2025-07-24,4,Personal
+1360,2025-03-02,8,Personal
+1363,2025-09-25,8,Floating Holiday
+1363,2025-07-10,16,Sick
+1363,2025-03-14,8,Floating Holiday
+1363,2025-12-17,8,Floating Holiday
+1364,2025-09-23,16,Personal
+1364,2025-08-30,8,Sick
+1364,2025-06-19,8,Sick
+1364,2025-09-26,8,Vacation
+1366,2025-08-02,8,Sick
+1366,2025-08-29,4,Vacation
+1366,2025-06-09,8,Sick
+1366,2025-12-22,4,Floating Holiday
+1368,2025-06-19,4,Vacation
+1368,2025-11-16,8,Floating Holiday
+1368,2025-03-22,4,Personal
+1368,2025-11-22,16,Sick
+1368,2025-06-26,4,Sick
+1369,2025-05-26,8,Floating Holiday
+1369,2026-01-09,8,Personal
+1369,2025-11-16,8,Personal
+1369,2025-10-15,16,Sick
+1370,2025-10-31,8,Vacation
+1370,2026-01-10,8,Personal
+1371,2025-05-15,16,Vacation
+1371,2025-03-06,16,Floating Holiday
+1371,2025-11-27,8,Personal
+1372,2026-01-31,16,Floating Holiday
+1372,2025-05-22,16,Bereavement
+1372,2025-04-18,8,Vacation
+1372,2026-02-06,8,Sick
+1372,2025-02-16,16,Sick
+1372,2025-03-15,8,Bereavement
+1373,2025-06-15,4,Vacation
+1373,2025-03-12,16,Bereavement
+1374,2025-12-07,8,Personal
+1374,2025-06-04,16,Vacation
+1374,2025-05-04,16,Bereavement
+1374,2025-07-13,8,Bereavement
+1374,2025-07-01,8,Floating Holiday
+1375,2025-09-29,4,Floating Holiday
+1375,2026-03-08,8,Sick
+1375,2025-11-21,8,Sick
+1375,2026-03-07,8,Floating Holiday
+1376,2025-09-08,8,Vacation
+1376,2025-10-13,8,Personal
+1376,2025-04-02,4,Personal
+1376,2026-03-14,8,Personal
+1376,2026-01-08,8,Sick
+1377,2025-10-14,8,Bereavement
+1377,2025-07-11,8,Vacation
+1377,2025-04-11,8,Personal
+1377,2025-09-27,8,Vacation
+1377,2025-10-28,8,Personal
+1377,2025-02-18,8,Personal
+1378,2025-01-07,16,Personal
+1378,2025-01-18,8,Bereavement
+1378,2025-07-23,4,Personal
+1378,2025-05-21,4,Floating Holiday
+1378,2026-02-26,4,Bereavement
+1378,2025-11-08,8,Bereavement
+1379,2025-08-31,16,Vacation
+1379,2025-01-20,8,Vacation
+1379,2025-11-10,8,Sick
+1380,2025-02-12,8,Vacation
+1380,2025-01-29,8,Vacation
+1380,2025-06-10,4,Floating Holiday
+1381,2026-03-13,8,Floating Holiday
+1381,2026-01-13,4,Personal
+1381,2026-03-05,8,Sick
+1381,2025-10-28,8,Floating Holiday
+1382,2025-12-07,8,Bereavement
+1382,2026-03-05,4,Vacation
+1383,2026-02-27,16,Sick
+1383,2026-01-09,8,Vacation
+1383,2025-03-30,8,Vacation
+1384,2025-11-08,8,Floating Holiday
+1384,2025-07-29,8,Vacation
+1384,2025-06-09,8,Floating Holiday
+1384,2025-06-29,4,Personal
+1385,2025-10-18,4,Floating Holiday
+1385,2025-08-26,4,Vacation
+1385,2025-02-16,8,Vacation
+1385,2025-04-06,8,Floating Holiday
+1385,2025-11-17,4,Sick
+1387,2025-04-22,8,Bereavement
+1387,2025-02-11,8,Personal
+1388,2026-01-18,8,Personal
+1388,2025-01-28,8,Personal
+1388,2025-04-02,8,Sick
+1389,2025-06-11,8,Sick
+1389,2026-03-04,8,Personal
+1389,2026-03-29,8,Sick
+1389,2025-06-01,8,Bereavement
+1389,2025-05-16,4,Bereavement
+1389,2025-07-01,16,Personal
+1391,2026-01-31,16,Bereavement
+1391,2026-03-01,8,Vacation
+1391,2026-03-04,16,Bereavement
+1391,2025-03-21,16,Floating Holiday
+1392,2025-12-26,8,Personal
+1392,2025-11-27,8,Sick
+1392,2025-06-25,16,Floating Holiday
+1393,2025-02-16,16,Sick
+1393,2025-05-13,8,Bereavement
+1393,2025-05-14,4,Vacation
+1393,2025-09-22,8,Bereavement
+1395,2025-08-28,16,Personal
+1395,2025-07-10,16,Bereavement
+1395,2025-12-04,16,Vacation
+1396,2025-12-26,4,Personal
+1396,2026-03-22,4,Sick
+1396,2025-08-04,8,Personal
+1396,2025-06-22,4,Sick
+1397,2025-06-06,8,Bereavement
+1397,2025-10-07,8,Vacation
+1397,2025-08-13,16,Bereavement
+1397,2025-10-31,16,Bereavement
+1399,2025-08-31,8,Personal
+1399,2026-01-06,8,Floating Holiday
+1399,2025-06-22,8,Bereavement
+1399,2025-06-03,4,Sick
+1399,2026-01-26,16,Vacation
+1400,2025-08-07,8,Floating Holiday
+1400,2025-07-25,16,Vacation
+1400,2025-03-25,16,Sick
+1400,2025-06-03,16,Floating Holiday
+1400,2025-04-12,16,Sick
+1401,2025-12-06,8,Vacation
+1401,2025-02-16,8,Sick
+1401,2026-02-15,8,Bereavement
+1402,2025-03-26,8,Vacation
+1402,2025-12-04,8,Sick
+1402,2026-03-29,8,Personal
+1402,2025-06-07,4,Sick
+1402,2025-05-01,8,Bereavement
+1403,2026-01-06,8,Sick
+1403,2025-12-17,16,Personal
+1404,2025-09-02,8,Personal
+1404,2025-02-21,8,Floating Holiday
+1406,2025-12-24,8,Bereavement
+1406,2025-12-09,8,Bereavement
+1406,2025-12-28,8,Vacation
+1406,2025-07-18,8,Personal
+1406,2026-01-26,8,Bereavement
+1407,2025-05-25,8,Floating Holiday
+1407,2025-07-21,16,Vacation
+1407,2025-06-27,8,Floating Holiday
+1407,2025-01-14,8,Floating Holiday
+1408,2026-01-29,8,Personal
+1408,2025-07-05,8,Floating Holiday
+1408,2026-02-26,4,Floating Holiday
+1410,2026-01-20,8,Vacation
+1410,2025-11-27,8,Sick
+1410,2025-09-13,8,Vacation
+1410,2025-04-19,8,Bereavement
+1410,2025-02-17,8,Bereavement
+1410,2025-12-01,8,Bereavement
+1411,2025-05-26,8,Bereavement
+1411,2025-12-12,8,Vacation
+1411,2025-05-14,8,Sick
+1413,2025-07-23,16,Vacation
+1413,2025-08-27,4,Personal
+1413,2025-12-18,4,Bereavement
+1414,2025-03-24,8,Sick
+1414,2025-10-22,16,Bereavement
+1415,2025-01-06,8,Bereavement
+1415,2025-08-05,4,Personal
+1415,2025-08-06,8,Vacation
+1415,2025-11-06,8,Floating Holiday
+1415,2025-07-10,8,Personal
+1416,2025-07-06,4,Sick
+1416,2025-08-06,16,Bereavement
+1416,2026-03-22,4,Sick
+1416,2025-01-04,8,Floating Holiday
+1416,2025-05-13,8,Floating Holiday
+1416,2026-02-21,16,Bereavement
+1418,2025-01-25,8,Personal
+1418,2025-01-21,4,Bereavement
+1418,2025-08-24,8,Vacation
+1418,2025-11-03,8,Personal
+1418,2025-08-06,8,Personal
+1419,2025-10-05,8,Sick
+1419,2025-05-31,8,Bereavement
+1420,2025-08-17,8,Personal
+1420,2025-11-22,4,Floating Holiday
+1421,2025-07-02,4,Floating Holiday
+1421,2026-01-14,8,Sick
+1422,2025-02-13,16,Vacation
+1422,2025-03-06,8,Bereavement
+1422,2025-08-09,8,Personal
+1423,2025-12-19,16,Sick
+1423,2026-02-27,16,Floating Holiday
+1423,2025-08-23,4,Vacation
+1423,2025-06-17,8,Vacation
+1423,2025-03-17,16,Vacation
+1424,2025-09-20,4,Personal
+1424,2025-11-23,8,Bereavement
+1424,2025-07-25,4,Sick
+1424,2026-01-18,8,Vacation
+1424,2026-03-05,8,Vacation
+1425,2025-10-20,8,Personal
+1425,2025-11-12,16,Floating Holiday
+1425,2026-03-14,8,Vacation
+1426,2025-10-21,8,Sick
+1426,2026-01-25,8,Personal
+1426,2026-01-18,8,Personal
+1426,2025-09-14,4,Floating Holiday
+1428,2025-04-03,8,Personal
+1428,2025-01-03,8,Sick
+1428,2025-01-10,8,Sick
+1428,2025-05-21,8,Bereavement
+1428,2025-11-03,8,Vacation
+1429,2025-04-26,4,Personal
+1429,2025-04-24,4,Floating Holiday
+1429,2025-05-28,16,Bereavement
+1430,2025-08-04,16,Personal
+1430,2025-10-05,8,Bereavement
+1430,2025-10-13,4,Personal
+1430,2025-06-24,8,Personal
+1430,2026-02-26,8,Sick
+1430,2025-08-25,8,Sick
+1431,2025-12-24,8,Bereavement
+1431,2025-05-11,8,Vacation
+1431,2025-12-05,16,Vacation
+1431,2025-11-20,8,Floating Holiday
+1431,2025-06-26,4,Sick
+1431,2026-01-18,16,Personal
+1432,2025-05-30,8,Bereavement
+1432,2025-12-12,8,Vacation
+1432,2025-03-21,16,Floating Holiday
+1432,2025-03-27,16,Personal
+1433,2025-08-09,8,Vacation
+1433,2026-01-20,8,Floating Holiday
+1433,2026-01-16,8,Sick
+1433,2025-07-12,16,Sick
+1433,2025-07-13,16,Vacation
+1433,2025-02-19,8,Sick
+1434,2025-02-26,16,Personal
+1434,2025-04-02,8,Bereavement
+1434,2025-10-09,8,Personal
+1435,2025-08-03,16,Personal
+1435,2025-06-13,8,Vacation
+1435,2025-12-07,8,Floating Holiday
+1436,2025-09-30,8,Sick
+1436,2026-03-16,8,Bereavement
+1436,2026-01-23,8,Personal
+1436,2026-02-27,8,Sick
+1436,2026-03-24,8,Bereavement
+1436,2025-05-28,4,Floating Holiday
+1437,2026-01-26,8,Sick
+1437,2025-12-16,4,Bereavement
+1437,2025-10-25,8,Bereavement
+1437,2025-07-30,8,Vacation
+1438,2025-04-25,8,Floating Holiday
+1438,2025-11-14,16,Vacation
+1438,2025-11-03,16,Bereavement
+1438,2025-01-12,8,Floating Holiday
+1438,2025-05-08,8,Floating Holiday
+1438,2025-11-17,8,Vacation
+1439,2025-01-12,16,Bereavement
+1439,2025-10-10,16,Sick
+1439,2026-03-12,8,Bereavement
+1439,2025-07-08,8,Sick
+1440,2025-12-31,8,Personal
+1440,2025-03-09,8,Vacation
+1440,2025-01-16,8,Floating Holiday
+1440,2025-08-25,8,Sick
+1440,2025-12-17,16,Bereavement
+1441,2026-02-12,8,Bereavement
+1441,2025-09-14,4,Floating Holiday
+1441,2026-03-05,8,Sick
+1443,2025-08-25,4,Vacation
+1443,2026-01-19,4,Bereavement
+1443,2026-03-20,16,Bereavement
+1444,2025-02-06,8,Personal
+1444,2026-03-29,16,Vacation
+1444,2026-01-02,16,Floating Holiday
+1444,2026-01-01,4,Bereavement
+1444,2025-09-04,4,Personal
+1445,2026-03-01,4,Personal
+1445,2025-07-24,16,Bereavement
+1445,2025-08-08,4,Vacation
+1445,2025-03-16,8,Floating Holiday
+1445,2026-01-21,4,Sick
+1446,2025-07-31,8,Sick
+1446,2025-05-05,8,Sick
+1446,2025-05-16,4,Personal
+1446,2025-11-25,4,Bereavement
+1447,2026-01-21,8,Personal
+1447,2025-06-25,8,Bereavement
+1447,2025-06-19,8,Personal
+1447,2025-10-18,8,Floating Holiday
+1447,2025-01-19,8,Sick
+1448,2025-05-28,4,Sick
+1448,2026-03-27,8,Floating Holiday
+1448,2025-07-05,8,Personal
+1448,2026-01-02,8,Floating Holiday
+1448,2025-11-21,8,Bereavement
+1448,2026-01-01,8,Personal
+1449,2026-01-16,8,Sick
+1449,2025-11-08,8,Bereavement
+1449,2025-05-12,8,Vacation
+1450,2025-10-26,8,Sick
+1450,2025-10-27,4,Personal
+1450,2025-07-06,16,Floating Holiday
+1452,2025-09-02,16,Sick
+1452,2025-06-26,8,Floating Holiday
+1452,2026-03-13,16,Personal
+1452,2025-09-25,8,Bereavement
+1452,2026-03-20,8,Sick
+1453,2025-09-04,8,Bereavement
+1453,2025-07-14,4,Vacation
+1453,2025-06-25,8,Personal
+1453,2025-04-16,8,Sick
+1453,2025-05-23,16,Vacation
+1453,2025-11-29,8,Personal
+1454,2025-08-24,16,Vacation
+1454,2026-03-07,16,Sick
+1454,2026-01-15,8,Personal
+1454,2025-12-07,4,Bereavement
+1454,2025-11-17,4,Personal
+1455,2025-02-04,8,Floating Holiday
+1455,2025-10-01,16,Vacation
+1455,2026-02-13,4,Bereavement
+1455,2025-10-18,16,Sick
+1455,2025-05-06,8,Sick
+1455,2025-12-20,8,Sick
+1456,2025-04-01,4,Floating Holiday
+1456,2025-05-17,16,Personal
+1456,2025-02-16,8,Vacation
+1456,2025-03-09,16,Personal
+1456,2025-02-01,8,Sick
+1457,2025-10-27,16,Bereavement
+1457,2025-08-26,4,Floating Holiday
+1457,2026-03-28,4,Personal
+1458,2025-04-11,8,Vacation
+1458,2025-08-15,4,Bereavement
+1459,2025-02-21,16,Floating Holiday
+1459,2025-04-21,16,Bereavement
+1459,2025-06-03,16,Vacation
+1460,2025-08-09,4,Bereavement
+1460,2026-02-03,8,Floating Holiday
+1460,2026-02-17,16,Bereavement
+1460,2025-01-01,8,Bereavement
+1460,2025-11-04,8,Bereavement
+1460,2025-11-20,8,Personal
+1462,2025-09-05,16,Personal
+1462,2025-11-27,8,Personal
+1462,2026-03-21,16,Sick
+1462,2025-06-24,8,Floating Holiday
+1462,2025-09-15,8,Bereavement
+1462,2025-02-27,8,Bereavement
+1463,2025-06-13,16,Bereavement
+1463,2025-09-11,8,Sick
+1464,2026-01-25,8,Personal
+1464,2025-02-18,8,Personal
+1465,2026-02-26,8,Sick
+1465,2026-02-03,4,Sick
+1465,2025-04-20,8,Floating Holiday
+1465,2025-06-06,8,Floating Holiday
+1465,2025-08-30,4,Personal
+1465,2025-11-09,8,Floating Holiday
+1466,2025-06-15,8,Sick
+1466,2026-01-28,8,Sick
+1466,2026-03-13,8,Floating Holiday
+1467,2025-06-16,16,Bereavement
+1467,2025-12-01,16,Bereavement
+1467,2026-02-04,8,Sick
+1468,2025-08-30,8,Personal
+1468,2025-03-16,8,Personal
+1468,2026-01-08,8,Personal
+1468,2025-08-19,8,Bereavement
+1469,2025-07-21,8,Vacation
+1469,2026-01-26,8,Vacation
+1469,2025-07-29,8,Sick
+1469,2025-08-22,8,Vacation
+1469,2026-02-24,8,Sick
+1469,2025-12-05,8,Personal
+1471,2025-01-13,8,Bereavement
+1471,2026-02-09,8,Personal
+1471,2025-10-13,16,Sick
+1471,2026-02-13,8,Floating Holiday
+1472,2025-08-14,8,Vacation
+1472,2025-02-08,8,Sick
+1472,2025-06-16,8,Floating Holiday
+1472,2025-08-29,4,Bereavement
+1472,2025-12-19,8,Sick
+1472,2025-05-24,16,Floating Holiday
+1473,2025-01-31,4,Vacation
+1473,2025-11-24,8,Personal
+1473,2025-10-03,8,Bereavement
+1473,2025-05-26,4,Bereavement
+1473,2025-03-10,4,Personal
+1474,2026-02-27,8,Sick
+1474,2025-10-29,8,Floating Holiday
+1474,2025-04-13,16,Vacation
+1474,2025-08-13,8,Personal
+1474,2025-10-21,16,Personal
+1475,2025-09-29,8,Vacation
+1475,2025-03-13,4,Personal
+1475,2026-03-13,8,Bereavement
+1475,2026-01-18,8,Sick
+1475,2025-06-14,8,Sick
+1475,2025-08-24,8,Personal
+1476,2025-12-13,8,Personal
+1476,2025-11-06,4,Sick
+1476,2025-03-03,8,Bereavement
+1477,2026-02-17,8,Vacation
+1477,2026-03-02,16,Vacation
+1477,2025-09-20,8,Vacation
+1477,2025-10-17,8,Vacation
+1477,2025-09-16,8,Floating Holiday
+1479,2025-05-25,16,Personal
+1479,2025-11-21,4,Vacation
+1479,2025-10-17,4,Floating Holiday
+1479,2026-02-04,4,Floating Holiday
+1479,2025-03-23,16,Vacation
+1480,2025-08-28,16,Sick
+1480,2026-01-20,4,Bereavement
+1480,2026-02-23,8,Bereavement
+1480,2025-08-20,8,Personal
+1480,2025-02-07,8,Floating Holiday
+1480,2025-06-23,8,Floating Holiday
+1481,2025-01-11,8,Floating Holiday
+1481,2025-05-31,4,Floating Holiday
+1481,2026-03-01,8,Vacation
+1481,2025-01-05,8,Personal
+1481,2025-08-07,8,Personal
+1482,2025-10-27,8,Floating Holiday
+1482,2025-08-23,8,Floating Holiday
+1482,2025-07-01,16,Sick
+1483,2026-01-31,8,Sick
+1483,2025-06-07,8,Vacation
+1483,2025-01-14,16,Floating Holiday
+1485,2026-02-04,8,Floating Holiday
+1485,2025-06-28,4,Personal
+1486,2025-04-28,8,Sick
+1486,2025-06-05,8,Bereavement
+1486,2025-05-19,8,Sick
+1486,2026-01-31,8,Vacation
+1487,2026-03-26,8,Vacation
+1487,2026-03-04,8,Vacation
+1487,2025-08-16,8,Bereavement
+1488,2025-08-17,8,Bereavement
+1488,2025-04-12,8,Bereavement
+1489,2026-02-22,4,Vacation
+1489,2025-03-31,16,Floating Holiday
+1489,2026-01-06,16,Vacation
+1489,2025-03-25,8,Vacation
+1489,2025-09-08,16,Personal
+1489,2026-01-19,8,Bereavement
+1490,2025-04-18,4,Floating Holiday
+1490,2025-07-04,8,Personal
+1490,2025-09-18,4,Bereavement
+1491,2025-01-04,8,Bereavement
+1491,2025-07-24,4,Personal
+1493,2025-06-08,4,Bereavement
+1493,2026-03-11,8,Sick
+1493,2025-12-26,4,Bereavement
+1493,2026-03-25,8,Vacation
+1494,2026-01-09,8,Vacation
+1494,2025-03-14,8,Sick
+1494,2025-10-17,4,Sick
+1494,2025-09-23,8,Sick
+1495,2026-01-26,4,Vacation
+1495,2025-11-02,8,Personal
+1495,2025-07-10,16,Bereavement
+1495,2026-02-26,8,Bereavement
+1495,2025-03-30,8,Floating Holiday
+1496,2026-01-15,8,Personal
+1496,2026-03-27,4,Sick
+1496,2025-01-16,8,Sick
+1497,2025-07-26,8,Personal
+1497,2025-11-15,8,Vacation
+1497,2026-02-06,4,Personal
+1497,2025-01-15,8,Vacation
+1498,2025-07-28,4,Floating Holiday
+1498,2025-07-13,16,Floating Holiday
+1498,2025-03-28,8,Vacation
+1500,2025-06-28,8,Vacation
+1500,2025-08-03,4,Vacation
+1501,2025-08-26,8,Floating Holiday
+1501,2025-08-14,8,Floating Holiday
+1501,2026-02-19,4,Personal
+1501,2025-09-01,8,Personal
+1501,2025-03-07,8,Floating Holiday
+1503,2025-11-11,4,Bereavement
+1503,2025-09-10,16,Sick
+1503,2025-03-06,8,Floating Holiday
+1503,2025-03-08,8,Sick
+1504,2026-01-16,4,Bereavement
+1504,2025-05-25,16,Vacation
+1505,2025-04-26,8,Sick
+1505,2026-01-09,8,Personal
+1505,2025-12-30,8,Floating Holiday
+1507,2025-09-22,16,Personal
+1507,2026-01-25,8,Personal
+1507,2025-08-05,8,Sick
+1507,2025-10-24,4,Bereavement
+1507,2025-11-20,4,Sick
+1507,2025-04-04,4,Sick
+1508,2026-03-04,8,Sick
+1508,2025-07-23,8,Vacation
+1509,2025-09-04,8,Personal
+1509,2025-04-07,16,Bereavement
+1509,2025-08-20,8,Bereavement
+1509,2025-11-15,8,Floating Holiday
+1509,2025-08-14,4,Personal
+1509,2025-12-02,16,Personal
+1512,2025-04-06,8,Personal
+1512,2026-02-18,8,Floating Holiday
+1512,2025-08-22,4,Personal
+1512,2026-01-26,16,Personal
+1514,2026-02-05,8,Bereavement
+1514,2025-11-25,4,Floating Holiday
+1515,2025-02-18,8,Bereavement
+1515,2026-03-01,4,Vacation
+1515,2025-10-09,8,Sick
+1516,2025-06-07,8,Bereavement
+1516,2025-10-11,4,Floating Holiday
+1516,2025-04-04,8,Floating Holiday
+1516,2025-04-10,8,Sick
+1517,2025-04-12,8,Floating Holiday
+1517,2025-11-04,8,Floating Holiday
+1518,2025-09-26,4,Floating Holiday
+1518,2025-07-05,16,Sick
+1518,2025-12-22,16,Sick
+1518,2025-07-11,8,Vacation
+1518,2025-12-15,8,Floating Holiday
+1518,2025-04-26,8,Floating Holiday
+1519,2025-08-06,8,Personal
+1519,2025-01-26,8,Personal
+1519,2025-07-19,16,Bereavement
+1519,2025-09-01,8,Personal
+1519,2025-03-11,8,Vacation
+1519,2025-02-08,8,Floating Holiday
+1520,2025-04-17,16,Floating Holiday
+1520,2025-02-04,4,Bereavement
+1520,2025-03-13,8,Bereavement
+1520,2026-02-26,8,Sick
+1521,2026-02-07,8,Bereavement
+1521,2025-07-20,16,Sick
+1521,2025-05-08,8,Vacation
+1521,2025-04-26,8,Sick
+1521,2025-07-25,4,Floating Holiday
+1522,2025-04-16,8,Sick
+1522,2025-12-11,8,Personal
+1522,2025-01-06,4,Floating Holiday
+1523,2025-09-26,4,Floating Holiday
+1523,2025-08-30,8,Bereavement
+1523,2025-06-02,4,Floating Holiday
+1523,2026-01-16,16,Bereavement
+1525,2025-02-06,8,Personal
+1525,2025-01-21,8,Personal
+1525,2025-02-27,8,Bereavement
+1526,2025-03-28,8,Personal
+1526,2025-04-26,16,Vacation
+1526,2025-02-15,16,Floating Holiday
+1526,2026-03-19,8,Sick
+1526,2026-03-22,8,Bereavement
+1526,2025-08-04,4,Vacation
+1527,2026-03-08,8,Personal
+1527,2025-11-24,16,Personal
+1527,2025-08-03,8,Personal
+1527,2025-02-12,4,Vacation
+1529,2025-05-05,16,Bereavement
+1529,2025-04-24,16,Bereavement
+1529,2025-12-07,8,Vacation
+1529,2026-02-04,8,Floating Holiday
+1529,2025-11-07,16,Bereavement
+1530,2025-09-23,8,Vacation
+1530,2025-11-05,4,Floating Holiday
+1530,2026-03-06,4,Floating Holiday
+1530,2025-02-18,4,Sick
+1530,2025-07-04,16,Floating Holiday
+1530,2025-08-04,8,Vacation
+1531,2025-11-28,8,Bereavement
+1531,2025-10-21,16,Vacation
+1531,2025-07-24,8,Vacation
+1531,2025-04-21,16,Sick
+1533,2025-11-19,8,Vacation
+1533,2025-05-30,8,Vacation
+1534,2026-03-11,8,Personal
+1534,2026-02-24,8,Personal
+1534,2025-05-08,8,Bereavement
+1534,2026-02-06,4,Personal
+1534,2025-08-23,8,Sick
+1535,2025-10-13,16,Personal
+1535,2026-01-15,8,Personal
+1535,2026-02-04,8,Bereavement
+1536,2025-06-20,8,Floating Holiday
+1536,2025-10-03,8,Personal
+1537,2025-02-21,4,Bereavement
+1537,2025-06-10,16,Bereavement
+1537,2025-11-24,8,Bereavement
+1537,2025-04-14,8,Bereavement
+1538,2025-06-22,8,Personal
+1538,2026-01-22,8,Sick
+1538,2025-06-15,4,Vacation
+1538,2025-04-08,16,Personal
+1539,2025-12-25,16,Personal
+1539,2026-01-23,16,Floating Holiday
+1539,2025-04-02,8,Floating Holiday
+1539,2025-12-23,4,Sick
+1539,2025-02-17,4,Floating Holiday
+1539,2026-03-25,8,Personal
+1540,2026-01-02,8,Floating Holiday
+1540,2025-07-01,8,Sick
+1540,2025-07-17,4,Personal
+1541,2025-10-19,4,Personal
+1541,2025-04-26,8,Vacation
+1541,2025-05-06,16,Sick
+1541,2025-12-08,8,Vacation
+1541,2025-09-11,8,Sick
+1541,2025-05-06,8,Bereavement
+1542,2025-03-16,4,Personal
+1542,2025-05-05,4,Floating Holiday
+1542,2025-09-05,8,Bereavement
+1543,2025-10-10,16,Sick
+1543,2025-07-31,8,Floating Holiday
+1543,2025-10-25,8,Floating Holiday
+1543,2026-03-31,8,Personal
+1543,2025-12-28,8,Personal
+1543,2025-08-09,8,Personal
+1544,2025-06-13,16,Personal
+1544,2025-02-09,8,Personal
+1544,2026-03-17,8,Floating Holiday
+1545,2025-03-07,4,Floating Holiday
+1545,2025-12-29,8,Floating Holiday
+1545,2025-06-10,4,Floating Holiday
+1545,2025-04-27,8,Floating Holiday
+1545,2026-02-25,8,Bereavement
+1545,2025-05-18,16,Vacation
+1546,2025-11-13,8,Bereavement
+1546,2025-10-30,8,Vacation
+1546,2025-03-29,4,Floating Holiday
+1546,2025-08-18,16,Vacation
+1546,2025-06-27,8,Sick
+1547,2025-12-16,8,Vacation
+1547,2026-01-04,8,Floating Holiday
+1548,2026-01-08,4,Floating Holiday
+1548,2025-09-09,8,Sick
+1548,2025-07-22,8,Bereavement
+1548,2025-06-08,16,Personal
+1549,2025-04-30,16,Floating Holiday
+1549,2025-07-28,8,Floating Holiday
+1549,2025-12-15,16,Personal
+1549,2026-03-18,4,Floating Holiday
+1550,2025-12-31,8,Floating Holiday
+1550,2025-03-03,4,Floating Holiday
+1551,2025-09-29,8,Sick
+1551,2026-01-11,8,Sick
+1552,2026-02-01,8,Sick
+1552,2025-01-16,8,Vacation
+1552,2025-06-19,4,Vacation
+1552,2025-07-26,16,Bereavement
+1552,2026-02-17,8,Bereavement
+1552,2025-12-23,8,Sick
+1553,2025-04-04,4,Personal
+1553,2025-07-01,8,Bereavement
+1553,2026-03-27,8,Bereavement
+1553,2025-02-16,8,Personal
+1554,2025-04-13,8,Personal
+1554,2025-11-28,4,Personal
+1554,2025-08-20,4,Floating Holiday
+1554,2025-05-12,4,Floating Holiday
+1554,2025-02-01,16,Vacation
+1555,2025-02-18,8,Vacation
+1555,2025-09-28,4,Vacation
+1555,2025-06-17,8,Personal
+1555,2025-01-15,16,Floating Holiday
+1556,2026-03-16,4,Sick
+1556,2025-04-07,16,Bereavement
+1556,2025-04-04,16,Sick
+1556,2025-06-26,4,Sick
+1558,2025-07-11,16,Sick
+1558,2025-08-14,8,Floating Holiday
+1558,2025-03-18,8,Vacation
+1558,2025-11-15,4,Floating Holiday
+1558,2026-03-31,4,Personal
+1558,2025-05-30,4,Personal
+1559,2025-10-30,16,Sick
+1559,2025-02-21,8,Sick
+1559,2025-11-05,8,Floating Holiday
+1560,2025-08-21,16,Bereavement
+1560,2026-02-06,8,Vacation
+1560,2025-12-09,16,Vacation
+1560,2025-06-23,8,Personal
+1561,2025-05-03,8,Sick
+1561,2026-02-11,8,Vacation
+1561,2025-07-03,4,Bereavement
+1562,2025-02-20,16,Vacation
+1562,2025-12-06,8,Floating Holiday
+1562,2025-10-16,16,Floating Holiday
+1562,2025-09-25,8,Floating Holiday
+1562,2025-11-26,8,Personal
+1562,2025-06-14,8,Bereavement
+1563,2025-05-30,8,Bereavement
+1563,2025-08-11,8,Vacation
+1563,2025-09-09,4,Bereavement
+1564,2025-06-14,16,Bereavement
+1564,2025-11-09,8,Personal
+1565,2026-02-07,8,Vacation
+1565,2025-09-28,4,Sick
+1565,2025-02-15,8,Floating Holiday
+1565,2026-01-18,16,Floating Holiday
+1565,2025-03-30,8,Vacation
+1566,2025-01-15,4,Personal
+1566,2025-07-17,8,Personal
+1566,2025-10-03,4,Bereavement
+1566,2026-01-14,16,Floating Holiday
+1566,2026-03-11,8,Floating Holiday
+1566,2025-07-09,4,Sick
+1567,2025-08-23,8,Sick
+1567,2025-12-31,8,Vacation
+1568,2025-09-11,8,Floating Holiday
+1568,2025-11-24,16,Vacation
+1568,2025-01-24,8,Sick
+1569,2025-05-29,4,Sick
+1569,2025-12-04,8,Sick
+1570,2026-02-28,8,Personal
+1570,2026-03-05,8,Vacation
+1570,2025-03-21,8,Floating Holiday
+1570,2025-05-07,16,Personal
+1570,2026-03-28,8,Floating Holiday
+1571,2025-04-15,8,Bereavement
+1571,2025-12-20,4,Bereavement
+1571,2026-02-26,8,Bereavement
+1571,2025-05-23,8,Bereavement
+1573,2025-11-04,4,Bereavement
+1573,2025-01-22,8,Sick
+1573,2025-12-06,8,Vacation
+1573,2025-11-23,4,Vacation
+1574,2026-02-10,8,Vacation
+1574,2025-04-04,16,Personal
+1574,2025-03-27,8,Bereavement
+1575,2025-10-02,8,Personal
+1575,2026-03-15,16,Personal
+1575,2025-02-25,4,Bereavement
+1575,2026-02-26,8,Vacation
+1576,2026-03-10,8,Sick
+1576,2025-03-07,16,Vacation
+1576,2025-08-29,8,Vacation
+1576,2025-02-27,8,Vacation
+1576,2026-03-03,8,Sick
+1576,2025-02-12,4,Sick
+1577,2025-11-12,8,Bereavement
+1577,2026-01-14,8,Bereavement
+1577,2025-11-02,4,Floating Holiday
+1577,2026-01-28,8,Sick
+1577,2026-01-07,8,Vacation
+1578,2025-01-08,8,Personal
+1578,2026-03-17,8,Sick
+1578,2025-06-29,8,Sick
+1578,2025-11-26,4,Bereavement
+1578,2025-07-14,8,Personal
+1578,2025-09-16,4,Sick
+1579,2025-11-18,8,Personal
+1579,2025-12-03,8,Vacation
+1579,2026-03-23,8,Vacation
+1580,2025-11-05,16,Personal
+1580,2025-10-13,8,Sick
+1580,2025-10-08,8,Vacation
+1581,2025-12-17,4,Bereavement
+1581,2025-09-23,16,Vacation
+1582,2026-01-04,8,Personal
+1582,2025-07-09,4,Sick
+1582,2025-02-23,8,Vacation
+1582,2025-07-15,4,Floating Holiday
+1582,2025-01-30,8,Floating Holiday
+1582,2025-03-03,8,Vacation
+1583,2025-10-07,4,Vacation
+1583,2025-11-29,8,Floating Holiday
+1583,2025-11-27,8,Personal
+1583,2025-12-18,16,Bereavement
+1583,2025-08-19,8,Bereavement
+1583,2025-11-10,8,Personal
+1585,2025-09-03,8,Bereavement
+1585,2025-10-02,8,Sick
+1585,2025-03-15,8,Sick
+1585,2025-07-18,8,Sick
+1585,2025-07-08,4,Bereavement
+1587,2025-03-15,4,Bereavement
+1587,2025-07-30,16,Sick
+1587,2025-07-25,8,Personal
+1587,2025-04-17,8,Bereavement
+1588,2025-08-24,8,Bereavement
+1588,2025-07-18,8,Personal
+1588,2025-06-22,8,Bereavement
+1588,2025-03-10,16,Sick
+1588,2025-05-06,8,Sick
+1589,2025-04-10,16,Personal
+1589,2025-08-26,16,Bereavement
+1589,2025-07-11,8,Sick
+1589,2025-07-21,8,Bereavement
+1589,2025-02-25,16,Bereavement
+1589,2025-06-03,16,Bereavement
+1591,2025-04-13,8,Personal
+1591,2025-10-10,8,Bereavement
+1592,2025-08-10,8,Bereavement
+1592,2025-01-13,8,Bereavement
+1592,2025-10-18,8,Personal
+1592,2026-01-17,16,Sick
+1592,2025-11-25,8,Floating Holiday
+1592,2026-02-05,8,Sick
+1593,2025-06-12,8,Sick
+1593,2026-03-21,8,Bereavement
+1593,2025-06-11,16,Floating Holiday
+1593,2025-09-29,4,Vacation
+1593,2026-02-07,4,Vacation
+1594,2025-01-05,4,Personal
+1594,2026-03-13,4,Personal
+1595,2025-04-14,8,Sick
+1595,2025-06-07,4,Personal
+1595,2025-11-16,8,Floating Holiday
+1595,2026-03-01,8,Bereavement
+1596,2025-12-27,8,Personal
+1596,2025-06-05,4,Floating Holiday
+1596,2025-03-23,8,Sick
+1596,2025-08-01,4,Floating Holiday
+1597,2025-07-29,8,Floating Holiday
+1597,2025-10-10,8,Personal
+1597,2025-12-20,8,Vacation
+1597,2025-12-06,8,Bereavement
+1597,2025-02-19,4,Sick
+1597,2026-03-27,8,Bereavement
+1598,2025-09-02,8,Vacation
+1598,2025-10-28,8,Bereavement
+1598,2025-10-27,16,Sick
+1598,2025-08-18,4,Bereavement
+1598,2025-12-10,16,Personal
+1601,2025-02-13,8,Vacation
+1601,2025-04-01,8,Floating Holiday
+1601,2025-06-03,8,Sick
+1601,2025-02-26,8,Personal
+1602,2025-12-31,4,Personal
+1602,2025-11-05,8,Vacation
+1602,2025-11-15,16,Bereavement
+1602,2025-03-28,8,Personal
+1603,2025-09-20,8,Floating Holiday
+1603,2025-01-13,8,Personal
+1603,2025-03-27,4,Sick
+1604,2025-05-15,8,Bereavement
+1604,2025-06-22,4,Personal
+1604,2026-01-19,8,Vacation
+1604,2025-06-20,16,Vacation
+1605,2026-03-23,16,Vacation
+1605,2026-01-12,16,Vacation
+1605,2025-06-04,8,Sick
+1607,2025-07-14,8,Vacation
+1607,2025-12-22,8,Bereavement
+1607,2025-06-21,8,Floating Holiday
+1607,2026-03-14,8,Bereavement
+1607,2025-12-29,8,Sick
+1608,2026-01-04,8,Floating Holiday
+1608,2025-04-09,8,Personal
+1608,2025-05-17,4,Bereavement
+1608,2025-12-10,4,Personal
+1609,2025-02-28,4,Sick
+1609,2026-02-17,4,Sick
+1609,2025-02-08,8,Personal
+1609,2025-02-03,8,Floating Holiday
+1609,2026-02-15,8,Vacation
+1609,2026-03-19,4,Vacation
+1610,2026-01-13,8,Floating Holiday
+1610,2025-02-06,8,Floating Holiday
+1611,2025-11-20,8,Vacation
+1611,2025-11-10,4,Vacation
+1611,2025-12-27,8,Sick
+1611,2026-01-17,4,Sick
+1611,2025-02-16,4,Vacation
+1612,2026-02-10,8,Sick
+1612,2025-01-26,4,Bereavement
+1612,2025-06-14,16,Sick
+1612,2025-09-01,8,Bereavement
+1612,2025-11-06,8,Bereavement
+1613,2026-01-10,16,Vacation
+1613,2025-08-15,8,Floating Holiday
+1613,2025-01-04,4,Sick
+1613,2025-04-12,8,Sick
+1614,2025-10-22,8,Vacation
+1614,2025-12-26,4,Sick
+1614,2025-04-06,8,Sick
+1614,2025-03-25,8,Floating Holiday
+1614,2025-06-01,16,Bereavement
+1614,2025-09-17,8,Sick
+1615,2025-05-09,8,Sick
+1615,2025-09-29,4,Personal
+1615,2025-05-25,8,Vacation
+1615,2025-02-01,4,Bereavement
+1615,2025-06-26,4,Floating Holiday
+1616,2025-02-10,8,Vacation
+1616,2026-01-17,4,Personal
+1616,2025-10-29,8,Floating Holiday
+1616,2025-12-14,4,Floating Holiday
+1616,2025-05-15,8,Bereavement
+1617,2026-01-16,8,Personal
+1617,2025-09-13,8,Bereavement
+1617,2025-06-10,16,Sick
+1617,2025-04-27,16,Sick
+1618,2025-12-20,8,Bereavement
+1618,2025-08-27,8,Personal
+1619,2025-08-26,8,Bereavement
+1619,2025-03-20,8,Bereavement
+1619,2025-08-03,4,Sick
+1619,2026-02-08,8,Bereavement
+1619,2026-03-22,8,Bereavement
+1622,2025-01-08,8,Sick
+1622,2025-03-19,16,Sick
+1622,2025-04-22,4,Vacation
+1622,2025-07-20,8,Sick
+1623,2025-06-22,8,Vacation
+1623,2025-09-12,8,Sick
+1623,2025-06-05,16,Personal
+1623,2025-04-27,8,Bereavement
+1624,2026-01-06,8,Bereavement
+1624,2025-08-11,8,Bereavement
+1624,2025-12-07,4,Personal
+1624,2025-02-24,4,Personal
+1624,2025-12-28,8,Floating Holiday
+1624,2025-05-29,8,Sick
+1625,2025-09-11,8,Bereavement
+1625,2025-09-09,4,Personal
+1625,2025-11-20,8,Personal
+1625,2025-11-19,8,Floating Holiday
+1625,2025-08-08,16,Vacation
+1625,2025-11-03,8,Floating Holiday
+1626,2025-06-24,8,Sick
+1626,2025-07-09,16,Bereavement
+1626,2025-02-02,4,Bereavement
+1626,2025-07-09,8,Sick
+1627,2025-06-17,8,Personal
+1627,2025-11-21,8,Personal
+1627,2025-10-12,8,Floating Holiday
+1628,2025-12-24,8,Sick
+1628,2025-06-14,16,Sick
+1628,2025-12-29,16,Floating Holiday
+1628,2025-05-02,8,Bereavement
+1629,2025-08-29,4,Personal
+1629,2025-09-19,4,Bereavement
+1629,2026-01-20,8,Floating Holiday
+1629,2025-06-14,4,Floating Holiday
+1629,2025-09-09,8,Floating Holiday
+1629,2026-01-08,8,Vacation
+1631,2025-07-19,8,Personal
+1631,2025-12-31,8,Personal
+1631,2026-03-11,4,Bereavement
+1631,2025-05-07,8,Vacation
+1631,2025-06-17,8,Floating Holiday
+1633,2025-10-15,8,Personal
+1633,2025-06-13,8,Personal
+1633,2025-11-06,16,Sick
+1633,2026-02-26,8,Floating Holiday
+1633,2025-11-06,4,Personal
+1634,2026-01-12,8,Floating Holiday
+1634,2026-02-14,16,Personal
+1635,2026-02-09,8,Bereavement
+1635,2025-12-25,4,Personal
+1635,2025-05-14,8,Sick
+1636,2025-01-13,4,Bereavement
+1636,2025-02-10,8,Bereavement
+1636,2026-02-02,8,Bereavement
+1636,2025-11-17,8,Floating Holiday
+1638,2025-11-01,8,Personal
+1638,2025-02-25,8,Bereavement
+1638,2025-05-22,8,Floating Holiday
+1639,2025-05-26,8,Floating Holiday
+1639,2025-03-07,8,Vacation
+1639,2025-03-05,4,Personal
+1639,2025-10-10,8,Personal
+1639,2025-03-14,8,Bereavement
+1640,2025-01-14,8,Personal
+1640,2025-07-22,8,Personal
+1640,2025-11-10,4,Personal
+1640,2025-06-15,16,Floating Holiday
+1640,2025-01-21,16,Vacation
+1640,2026-01-06,8,Bereavement
+1641,2025-02-04,8,Sick
+1641,2025-02-22,16,Sick
+1642,2025-02-17,8,Personal
+1642,2025-06-23,4,Bereavement
+1642,2025-06-25,4,Bereavement
+1643,2025-10-07,4,Floating Holiday
+1643,2025-08-02,8,Sick
+1643,2025-10-08,4,Sick
+1643,2025-08-18,8,Vacation
+1643,2026-01-26,8,Sick
+1644,2025-01-29,16,Vacation
+1644,2025-01-27,8,Bereavement
+1644,2025-01-22,4,Sick
+1645,2025-03-20,8,Floating Holiday
+1645,2025-06-13,8,Bereavement
+1645,2026-01-23,8,Vacation
+1646,2026-01-27,8,Bereavement
+1646,2025-01-13,8,Floating Holiday
+1646,2025-02-04,4,Sick
+1646,2025-10-29,4,Sick
+1646,2025-04-28,16,Bereavement
+1646,2025-01-04,8,Vacation
+1647,2026-03-28,8,Floating Holiday
+1647,2026-03-01,8,Bereavement
+1647,2025-04-19,8,Floating Holiday
+1647,2025-01-04,16,Personal
+1647,2025-05-17,16,Personal
+1647,2025-09-19,8,Sick
+1648,2026-01-22,16,Personal
+1648,2025-06-21,8,Personal
+1648,2025-05-14,8,Vacation
+1649,2025-08-20,4,Bereavement
+1649,2025-11-05,16,Bereavement
+1649,2025-04-15,8,Vacation
+1649,2025-01-22,8,Vacation
+1650,2025-04-13,16,Personal
+1650,2026-03-03,8,Floating Holiday
+1650,2026-02-23,8,Personal
+1651,2025-01-28,8,Floating Holiday
+1651,2026-03-29,8,Sick
+1651,2025-09-19,4,Personal
+1651,2025-01-07,8,Sick
+1651,2026-03-17,8,Sick
+1652,2026-01-04,8,Personal
+1652,2025-08-23,8,Floating Holiday
+1652,2026-01-21,8,Bereavement
+1652,2025-09-03,16,Floating Holiday
+1652,2025-05-27,8,Vacation
+1653,2025-02-24,4,Vacation
+1653,2025-11-14,4,Vacation
+1653,2025-05-21,4,Personal
+1653,2025-08-16,8,Floating Holiday
+1653,2025-03-23,4,Vacation
+1653,2025-07-08,8,Sick
+1654,2026-01-15,8,Vacation
+1654,2025-05-24,8,Vacation
+1654,2025-06-02,4,Vacation
+1654,2025-06-04,8,Personal
+1654,2025-08-22,8,Vacation
+1655,2026-03-27,8,Sick
+1655,2025-01-08,4,Vacation
+1656,2025-08-22,16,Floating Holiday
+1656,2025-05-20,8,Vacation
+1656,2025-12-26,16,Bereavement
+1657,2026-01-10,8,Sick
+1657,2025-02-03,8,Bereavement
+1659,2025-01-20,8,Bereavement
+1659,2026-03-02,8,Bereavement
+1662,2025-01-07,16,Vacation
+1662,2025-12-03,4,Personal
+1662,2025-12-30,8,Bereavement
+1663,2026-02-15,8,Vacation
+1663,2025-12-10,8,Sick
+1663,2025-05-01,8,Vacation
+1664,2026-03-24,16,Bereavement
+1664,2025-10-14,8,Sick
+1665,2025-05-27,8,Vacation
+1665,2025-11-03,8,Bereavement
+1666,2025-10-06,8,Personal
+1666,2025-12-04,8,Floating Holiday
+1666,2025-10-04,8,Personal
+1666,2026-01-12,8,Bereavement
+1666,2025-03-31,16,Bereavement
+1667,2025-08-28,8,Personal
+1667,2025-03-17,8,Floating Holiday
+1667,2025-07-28,8,Bereavement
+1667,2025-02-14,16,Personal
+1668,2025-06-20,8,Bereavement
+1668,2025-08-19,16,Sick
+1668,2025-01-22,8,Floating Holiday
+1670,2025-11-03,8,Floating Holiday
+1670,2025-11-20,8,Floating Holiday
+1670,2025-03-13,8,Bereavement
+1671,2026-02-26,8,Vacation
+1671,2025-09-14,16,Vacation
+1672,2025-02-23,16,Vacation
+1672,2025-05-11,16,Sick
+1672,2026-01-14,8,Personal
+1672,2025-09-08,4,Personal
+1672,2026-01-10,8,Floating Holiday
+1672,2025-07-22,16,Bereavement
+1673,2025-10-23,8,Bereavement
+1673,2025-12-19,4,Sick
+1673,2025-11-24,8,Sick
+1674,2026-01-02,4,Floating Holiday
+1674,2026-02-14,4,Bereavement
+1674,2025-03-15,4,Personal
+1675,2026-01-22,8,Personal
+1675,2026-02-27,8,Floating Holiday
+1675,2025-11-23,4,Sick
+1676,2025-01-09,4,Personal
+1676,2025-03-03,8,Sick
+1678,2025-02-04,8,Bereavement
+1678,2025-03-02,8,Personal
+1679,2025-01-06,16,Personal
+1679,2025-06-25,8,Personal
+1679,2025-04-17,8,Bereavement
+1679,2025-11-14,16,Bereavement
+1679,2025-11-22,16,Floating Holiday
+1680,2025-12-14,8,Vacation
+1680,2025-09-13,8,Personal
+1684,2025-05-11,8,Bereavement
+1684,2026-01-21,16,Vacation
+1685,2025-12-19,16,Floating Holiday
+1685,2026-03-27,8,Bereavement
+1685,2025-01-14,8,Vacation
+1685,2025-09-07,4,Bereavement
+1685,2025-05-10,16,Vacation
+1686,2025-05-06,4,Bereavement
+1686,2025-07-14,8,Sick
+1687,2025-08-29,4,Personal
+1687,2025-06-08,16,Bereavement
+1687,2025-04-21,16,Bereavement
+1687,2025-02-18,4,Sick
+1687,2025-10-31,4,Floating Holiday
+1687,2025-08-16,4,Floating Holiday
+1689,2025-08-26,8,Floating Holiday
+1689,2025-07-18,16,Vacation
+1689,2025-05-10,16,Vacation
+1691,2025-09-09,8,Bereavement
+1691,2025-05-31,8,Vacation
+1691,2025-05-29,16,Personal
+1691,2025-08-07,4,Sick
+1691,2026-03-05,4,Sick
+1691,2025-09-04,8,Sick
+1692,2025-07-18,8,Bereavement
+1692,2025-01-23,8,Sick
+1693,2025-06-24,16,Bereavement
+1693,2025-04-28,8,Vacation
+1693,2025-02-21,8,Sick
+1694,2026-01-15,16,Floating Holiday
+1694,2025-01-13,8,Bereavement
+1694,2025-07-07,8,Vacation
+1695,2025-12-22,8,Floating Holiday
+1695,2025-02-24,8,Bereavement
+1695,2025-01-18,8,Bereavement
+1695,2025-10-13,8,Vacation
+1695,2025-02-03,4,Personal
+1695,2026-03-26,8,Bereavement
+1696,2025-09-17,8,Sick
+1696,2025-03-03,4,Sick
+1696,2025-02-14,16,Sick
+1696,2025-12-07,8,Bereavement
+1696,2025-12-04,16,Personal
+1697,2025-05-15,8,Vacation
+1697,2026-02-09,8,Floating Holiday
+1697,2025-07-31,4,Floating Holiday
+1697,2025-01-21,8,Sick
+1697,2025-03-17,8,Sick
+1697,2026-01-18,8,Vacation
+1698,2025-01-31,16,Vacation
+1698,2025-02-27,16,Personal
+1698,2025-10-27,16,Vacation
+1698,2025-06-05,8,Personal
+1699,2026-03-17,8,Sick
+1699,2025-04-07,8,Bereavement
+1699,2025-09-03,8,Vacation
+1700,2025-07-18,16,Floating Holiday
+1700,2026-03-16,4,Sick
+1700,2025-12-08,8,Floating Holiday
+1702,2026-03-17,4,Bereavement
+1702,2025-09-20,4,Floating Holiday
+1702,2025-03-26,8,Bereavement
+1703,2025-04-26,8,Bereavement
+1703,2025-01-31,8,Vacation
+1703,2026-03-22,8,Bereavement
+1703,2025-01-15,8,Personal
+1704,2025-08-19,16,Sick
+1704,2026-01-19,8,Bereavement
+1704,2025-11-11,16,Bereavement
+1704,2025-11-27,8,Sick
+1704,2025-11-03,16,Personal
+1707,2026-01-31,4,Bereavement
+1707,2025-11-04,4,Bereavement
+1707,2025-02-03,16,Vacation
+1707,2025-12-27,8,Vacation
+1707,2025-07-09,8,Bereavement
+1708,2025-08-26,8,Personal
+1708,2026-03-05,16,Floating Holiday
+1708,2025-06-17,8,Bereavement
+1708,2025-09-19,8,Bereavement
+1709,2025-12-22,16,Floating Holiday
+1709,2025-11-03,16,Sick
+1709,2025-08-29,8,Vacation
+1709,2025-12-21,8,Personal
+1709,2025-09-30,16,Floating Holiday
+1709,2025-11-20,4,Personal
+1710,2025-05-19,8,Floating Holiday
+1710,2025-09-20,8,Personal
+1710,2025-06-15,8,Floating Holiday
+1710,2025-04-08,8,Personal
+1711,2026-02-27,8,Floating Holiday
+1711,2025-12-13,8,Personal
+1711,2025-05-16,16,Bereavement
+1712,2026-01-29,16,Sick
+1712,2026-02-15,8,Sick
+1712,2025-12-18,8,Floating Holiday
+1714,2025-06-14,8,Bereavement
+1714,2025-10-25,16,Sick
+1714,2025-03-02,8,Sick
+1714,2025-04-16,16,Personal
+1714,2025-04-04,8,Personal
+1714,2025-05-06,8,Bereavement
+1715,2025-10-18,8,Floating Holiday
+1715,2025-06-24,8,Personal
+1715,2025-11-07,4,Personal
+1715,2025-03-05,8,Floating Holiday
+1716,2025-01-02,4,Sick
+1716,2026-02-20,8,Bereavement
+1716,2025-08-21,16,Floating Holiday
+1716,2026-02-25,8,Floating Holiday
+1716,2025-10-18,8,Sick
+1717,2025-01-27,8,Bereavement
+1717,2025-11-01,4,Bereavement
+1717,2025-08-12,8,Personal
+1717,2025-03-03,8,Sick
+1719,2025-07-05,4,Vacation
+1719,2026-03-10,4,Personal
+1721,2025-10-08,16,Personal
+1721,2025-03-07,4,Bereavement
+1722,2025-01-21,16,Vacation
+1722,2025-01-06,4,Personal
+1722,2025-11-16,8,Personal
+1723,2025-05-04,8,Sick
+1723,2025-11-13,16,Floating Holiday
+1723,2026-01-20,8,Floating Holiday
+1723,2025-07-01,8,Sick
+1723,2025-01-12,16,Floating Holiday
+1724,2026-01-26,8,Sick
+1724,2026-02-17,8,Sick
+1724,2025-10-05,16,Vacation
+1724,2025-03-24,4,Floating Holiday
+1725,2025-05-19,8,Vacation
+1725,2025-02-18,8,Bereavement
+1725,2025-04-24,8,Bereavement
+1725,2025-11-09,8,Sick
+1725,2025-04-23,8,Vacation
+1725,2025-01-02,8,Personal
+1726,2025-10-24,16,Bereavement
+1726,2025-08-17,8,Sick
+1726,2025-02-21,4,Bereavement
+1726,2025-12-31,8,Bereavement
+1726,2025-03-18,8,Floating Holiday
+1727,2025-01-12,16,Personal
+1727,2025-04-16,8,Bereavement
+1727,2026-02-09,16,Personal
+1727,2025-06-14,4,Bereavement
+1727,2025-09-17,16,Bereavement
+1729,2025-11-07,8,Personal
+1729,2025-03-15,4,Floating Holiday
+1729,2026-03-05,8,Sick
+1729,2026-02-08,8,Sick
+1729,2025-04-22,8,Personal
+1730,2025-05-21,8,Personal
+1730,2025-04-29,8,Floating Holiday
+1730,2026-03-26,8,Vacation
+1730,2025-12-18,16,Sick
+1730,2025-11-27,4,Bereavement
+1731,2025-07-19,16,Personal
+1731,2025-07-04,8,Vacation
+1732,2025-08-12,8,Bereavement
+1732,2025-02-15,8,Personal
+1732,2025-06-28,8,Personal
+1732,2025-07-07,8,Bereavement
+1732,2025-03-22,8,Sick
+1733,2025-11-27,16,Floating Holiday
+1733,2025-09-29,8,Vacation
+1733,2025-07-15,8,Vacation
+1733,2026-01-25,8,Vacation
+1733,2025-12-29,8,Vacation
+1733,2025-11-12,16,Vacation
+1734,2025-02-10,16,Personal
+1734,2025-08-20,8,Personal
+1734,2025-03-14,8,Personal
+1734,2026-03-22,8,Sick
+1736,2025-06-09,8,Floating Holiday
+1736,2025-02-04,8,Vacation
+1736,2025-11-14,4,Floating Holiday
+1736,2025-12-02,8,Personal
+1736,2025-10-08,8,Bereavement
+1737,2025-05-01,4,Sick
+1737,2025-11-05,4,Vacation
+1737,2026-01-31,4,Personal
+1738,2025-10-01,4,Bereavement
+1738,2025-10-11,8,Sick
+1738,2025-03-20,16,Sick
+1739,2026-02-07,4,Personal
+1739,2026-03-14,8,Personal
+1739,2025-09-20,4,Floating Holiday
+1740,2025-01-30,8,Sick
+1740,2025-03-27,4,Bereavement
+1740,2025-03-21,8,Sick
+1740,2026-03-18,16,Personal
+1740,2025-10-21,8,Bereavement
+1740,2025-05-06,8,Sick
+1742,2026-01-01,8,Sick
+1742,2025-11-24,16,Vacation
+1743,2025-07-13,8,Vacation
+1743,2025-05-28,8,Floating Holiday
+1744,2025-12-13,8,Floating Holiday
+1744,2025-10-05,8,Floating Holiday
+1744,2025-08-27,16,Personal
+1744,2026-02-07,16,Floating Holiday
+1744,2026-01-03,8,Personal
+1745,2025-07-28,8,Floating Holiday
+1745,2026-03-16,8,Sick
+1745,2026-02-17,4,Sick
+1745,2025-02-07,16,Personal
+1745,2026-03-08,8,Vacation
+1745,2025-11-06,8,Bereavement
+1746,2025-06-03,8,Vacation
+1746,2025-06-11,8,Sick
+1746,2026-01-20,4,Sick
+1746,2025-08-11,8,Bereavement
+1746,2026-03-19,16,Sick
+1747,2025-07-22,8,Sick
+1747,2025-01-09,8,Bereavement
+1747,2025-05-10,8,Bereavement
+1747,2025-08-27,8,Personal
